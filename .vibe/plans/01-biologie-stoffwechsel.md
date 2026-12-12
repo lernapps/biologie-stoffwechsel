@@ -203,8 +203,8 @@ page, which a link. -->
       skill `lernapps-explainer` names for this app's content.
 - [x] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-- [ ] Bilder für die Musterseite besorgen: freie Bilder und Zeichnungen aus der Bilderliste (iNaturalist, Commons über Web-Fetch, Servier) ansehen, ins Repo mit Nachweis; Fable-Aufträge (Bilanz-Kasten Blatt, Versuchsaufbau Wasserpest, Stärkenachweis-Schema, Figuren Klasse 6b) mit Vermerk der geprüften Vorlagen. Zeigt: Bilder bei 360 und 1280 px geprüft.
-- [ ] Musterseite fotosynthese bauen (Komponente WasserpestVersuch mit Test, Bilanz-Kasten, Bau-Funktion von Blatt, Spaltöffnung, Chloroplast, Wurzelhaar, Stärkenachweis mit Sicherheitshinweis, 5 Übungen, Struktur-Funktion-Tabelle) und Prüftabelle Übung nach Antworten per Skript. Zeigt: komplette Seite mit Ziel, Einstieg, Erklärung, Merke, Übungen, Ausblick.
+- [x] Bilder für die Musterseite besorgen: freie Bilder und Zeichnungen aus der Bilderliste (iNaturalist, Commons über Web-Fetch, Servier) ansehen, ins Repo mit Nachweis; Fable-Aufträge (Bilanz-Kasten Blatt, Versuchsaufbau Wasserpest, Stärkenachweis-Schema, Figuren Klasse 6b) mit Vermerk der geprüften Vorlagen. Zeigt: Bilder bei 360 und 1280 px geprüft.
+- [x] Musterseite fotosynthese bauen (Komponente WasserpestVersuch mit Test, Bilanz-Kasten, Bau-Funktion von Blatt, Spaltöffnung, Chloroplast, Wurzelhaar, Stärkenachweis mit Sicherheitshinweis, 5 Übungen, Struktur-Funktion-Tabelle) und Prüftabelle Übung nach Antworten per Skript. Zeigt: komplette Seite mit Ziel, Einstieg, Erklärung, Merke, Übungen, Ausblick.
 <!-- tasks: pattern (2 added): the one page or screen that is the pattern for the others -->
 - [ ] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
 - [ ] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
