@@ -43,7 +43,7 @@ Das Mitochondrium als Ort der Zellatmung benennen und erklären, wie sein Bau zu
 
 ### Wo läuft die Zellatmung ab?
 
-Die Zellatmung läuft in jeder Zelle, aber nicht überall in ihr. Danach kannst du sagen, wie ihr Ort gebaut ist und warum
+Die Zellatmung läuft in den Zellen von Tieren und Pflanzen, aber nicht überall in ihnen. Danach kannst du sagen, wie ihr Ort gebaut ist und warum
 Muskelzellen besonders viele davon haben.
 
 ### Zwei Zellen im Vergleich

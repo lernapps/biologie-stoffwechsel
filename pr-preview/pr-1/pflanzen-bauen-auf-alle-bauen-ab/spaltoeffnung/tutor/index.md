@@ -54,7 +54,7 @@ Bild: Querschnitt durch ein Blatt. Oben liegt die obere Haut, darunter das Palis
 
 - **Untere Haut:** eine Schicht flacher Zellen, die das Blatt von unten abdeckt und Wasser zurückhält. *Warum so?*
   In der Sonne würde ein Blatt sonst schnell austrocknen.
-- **Spaltöffnung:** ein winziger Spalt in der Haut. Zwei bohnenförmige **Schließzellen** umgeben ihn. Nehmen sie Wasser auf, biegen sie sich auseinander und der Spalt öffnet sich. Aus der Luft geht
+- **Spaltöffnung:** ein winziger Spalt in der Haut. Zwei bohnenförmige **Schließzellen** umgeben ihn. Nehmen sie Wasser auf, biegen sie sich auseinander und der Spalt öffnet sich. Gase und Wasserdampf gehen hindurch. Im Licht geht aus der Luft
   Kohlenstoffdioxid hinein, Sauerstoff und Wasserdampf gehen hinaus. *Warum so?* Die Haut ist sonst dicht. Nur kleine
   Spalte lassen Gase durch und halten viel Wasser im Blatt zurück. Bei Trockenheit schließen die Schließzellen den
   Spalt: Es verdunstet weniger Wasser, aber es kommt auch kein Kohlenstoffdioxid hinein. Meist liegen die Spalte
@@ -70,7 +70,7 @@ Bild: Querschnitt durch ein Blatt. Oben liegt die obere Haut, darunter das Palis
 
 **Merke: Gase im Blatt**
 
-Durch die Spaltöffnungen gehen Kohlenstoffdioxid hinein und Sauerstoff hinaus. Im Schwammgewebe verteilen sie sich.
+Durch die Spaltöffnungen gehen im Licht Kohlenstoffdioxid hinein und Sauerstoff hinaus. Im Schwammgewebe verteilen sie sich.
 
 ### Übung
 

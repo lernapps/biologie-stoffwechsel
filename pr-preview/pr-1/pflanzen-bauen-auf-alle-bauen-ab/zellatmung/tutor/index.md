@@ -55,7 +55,7 @@ Jona pumpt Raumluft in das andere. Was fällt dir auf?
 
 **Merke: Zum Mitmachen, nur mit der Lehrkraft**
 
-Kalkwasser ätzt. Trage eine Schutzbrille und mache den Versuch nur mit der Lehrkraft. Atme mit dem Strohhalm nur aus,
+Kalkwasser reizt Haut und Augen, im Auge sind schwere Schäden möglich. Trage eine Schutzbrille und mache den Versuch nur mit der Lehrkraft. Atme mit dem Strohhalm nur aus,
 nie ein. Trinke nichts davon und wasche danach die Hände.
 
 ### Der Kasten dreht sich um
@@ -69,7 +69,7 @@ Bild: Ein gelber Kasten, eine Zelle, mit violettem Zellkern und einem orangen K�
 - **Heraus:** Kohlenstoffdioxid und Wasser. Das Kohlenstoffdioxid geht ins Blut und wird ausgeatmet.
 - **Energie:** Sie steckt im Traubenzucker und wird frei. Die Zelle nutzt sie für Bewegung und Wärme. Energie entsteht nicht
   neu, sie wird umgewandelt.
-- **Atmen und Zellatmung:** Atmen mit der Lunge bringt Sauerstoff in den Körper. Die Zellatmung läuft in jeder Zelle.
+- **Atmen und Zellatmung:** Atmen mit der Lunge bringt Sauerstoff in den Körper. Die Zellatmung läuft in den Zellen von Tieren und Pflanzen.
 
 - **Zellatmung**: Der Vorgang in der Zelle, bei dem aus Traubenzucker und Sauerstoff Energie frei wird.
 

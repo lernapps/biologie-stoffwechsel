@@ -54,7 +54,7 @@ Schalte das Licht aus und wieder an. Was läuft, und was ruht? Beachte, was von 
 
 ### Zwei Vorgänge in einer Zelle
 
-- **Zellatmung** läuft Tag und Nacht in jeder lebenden Zelle, auch in Pflanzen. Auch ein Blatt, eine Wurzel und eine Blüte
+- **Zellatmung** läuft Tag und Nacht in den Zellen von Tieren und Pflanzen. Auch ein Blatt, eine Wurzel und eine Blüte
   atmen. Auch Pflanzen brauchen Energie zum Wachsen.
 - **Fotosynthese** läuft nur im Licht und nur in Zellen mit Chloroplasten. *Warum so?* Nur dort fängt Blattgrün Licht ein.
 - **Am Tag** ist die Fotosynthese in grünen Blättern meist stärker. Die Pflanze gibt insgesamt Sauerstoff ab. **Nachts** läuft nur
