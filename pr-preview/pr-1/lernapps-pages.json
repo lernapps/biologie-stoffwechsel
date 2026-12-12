@@ -18,6 +18,20 @@
       "competencies": [
         "fotosynthese"
       ]
+    },
+    {
+      "path": "pflanzen-bauen-auf-alle-bauen-ab/blatt-bau/",
+      "title": "Das Blatt von innen",
+      "competencies": [
+        "fotosynthese"
+      ]
+    },
+    {
+      "path": "pflanzen-bauen-auf-alle-bauen-ab/spaltoeffnung/",
+      "title": "Wie kommen die Gase hinein?",
+      "competencies": [
+        "fotosynthese"
+      ]
     }
   ]
 }

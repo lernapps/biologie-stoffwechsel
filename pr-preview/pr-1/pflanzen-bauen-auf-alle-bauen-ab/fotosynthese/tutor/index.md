@@ -45,8 +45,7 @@ Die Fotosynthese als Wortgleichung angeben: was ein Blatt braucht und was es her
 
 Bild: Die Klasse 6b steht hinter einem Tisch mit einem Aquarium. Darin wächst Wasserpest, kleine Bläschen steigen auf. Links richtet Jona eine Schreibtischlampe auf das Becken, rechts beugt sich Mia vor, ganz rechts hält Selin ein Notizheft, hinter Mia und Selin steht Frau Berg. Bildunterschrift: Die Klasse 6b beobachtet die Wasserpest im Aquarium.
 
-Aus den Blättern der Wasserpest steigen Bläschen auf. Was ist das? Danach kannst du die Fotosynthese als
-Wortgleichung aufschreiben.
+Was sind die Bläschen? Danach kannst du die Fotosynthese als Wortgleichung aufschreiben.
 
 ### Bläschen zählen
 
@@ -54,7 +53,7 @@ Bild: Mehrere Sprosse der Wasserpest liegen unter klarem Wasser auf hellem Sand.
 
 Bild: Zeichnung des Versuchs. Links steht eine Lampe, ein Doppelpfeil unter ihr zeigt den Abstand zum Glas. Im Glas mit Wasser liegt ein Spross Wasserpest, darüber steht ein umgedrehter Trichter und über dessen Rohr ein umgedrehtes Reagenzglas. Aus der Pflanze steigen Bläschen auf. Marken: 1 Lampe, 2 Abstand, 3 Wasserpest, 4 Trichter, 5 Reagenzglas, 6 Gasblase. Bildunterschrift: So misst die Klasse 6b. Der Trichter hat unten eine weite Öffnung, die alle Bläschen fängt, und oben ein enges Rohr. Das Reagenzglas steht mit Wasser gefüllt auf dem Kopf: Das Gas verdrängt das Wasser, so sieht man, wie viel es ist. Beschriftungen: 1 Lampe, 2 Abstand zwischen Lampe und Glas, 3 Wasserpest, 4 Trichter, 5 Reagenzglas, 6 Gasblase
 
-Jona stellt eine Lampe neben das Aquarium, Selin zählt die Bläschen einer Minute.
+Jona stellt eine Lampe neben das Aquarium, Selin zählt die Bläschen einer Minute. Gleiches Wasser, gleiche Pflanze, nur der Abstand ändert sich. Die Zahlen hier sind ausgedacht, aber so ähnlich misst man es.
 
 **Merke: Zum Mitmachen, in der Klasse oder zu Hause**
 
@@ -122,8 +121,7 @@ Bild: Ein grüner Kasten mit einem Blatt in der Mitte. Von links gehen drei Pfei
 
 **Merke: Als Nächstes**
 
-Du weißt, was ein Blatt braucht und herstellt. Aber wie kommen Kohlenstoffdioxid und Sauerstoff durch ein flaches
-Blatt, und wo sitzt das Blattgrün? Das siehst du auf der nächsten Seite.
+Wo sitzt das Blattgrün, und wie ist ein flaches Blatt von innen gebaut? Das siehst du auf der nächsten Seite.
 
 ### Aufgabe kasten-benennen
 
@@ -140,9 +138,9 @@ Blatt, und wo sitzt das Blattgrün? Das siehst du auf der nächsten Seite.
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Ab 40 cm Abstand findet in der Wasserpest keine Fotosynthese mehr statt. – Bei 40 cm sind es noch 8, bei 80 cm noch 3 Bläschen. Mit wenig Licht läuft sie langsamer.
   - ✗ Im Dunkeln steigen mehr Bläschen auf als im Licht, denn dann ruht die Pflanze und gibt Gas ab. – Bei ausgeschalteter Lampe steigt keins auf.
-  - ✓ Je mehr Licht ankommt, desto mehr Bläschen. Ohne Licht gibt es keine. – Näher an der Lampe sind es mehr, ohne Lampe 0.
+  - ✓ Je mehr Licht ankommt, desto mehr Bläschen. Ohne Licht steigt keins auf. – Näher an der Lampe sind es mehr, ohne Lampe 0.
   - ✗ Von 10 bis 80 cm sinkt die Zahl bei jedem Schritt um gleich viele Bläschen. – Die Schritte sind 16, 7 und 5 Bläschen.
-- Lösung: Je mehr Licht ankommt, desto mehr Bläschen. Ohne Licht gibt es keine.
+- Lösung: Je mehr Licht ankommt, desto mehr Bläschen. Ohne Licht steigt keins auf.
 - Erklärung: Weniger Licht, weniger Fotosynthese, weniger Sauerstoff.
 - Link: [../?via=tutor#messreihe-gruppe-2](../?via=tutor#messreihe-gruppe-2)
 
@@ -151,11 +149,11 @@ Blatt, und wo sitzt das Blattgrün? Das siehst du auf der nächsten Seite.
 - Aufgabe: Jona bemerkt: Bei 10 cm Abstand wird das Wasser warm. Er fragt sich, ob die Bläschen vom Licht kommen oder von der Wärme. Wie kann er das prüfen?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Er zählt noch einmal mit einer Lampe, die kaum wärmt. – So ändert sich nur die Wärme, das Licht bleibt gleich.
+  - ✓ Er zählt noch einmal mit einer Lampe, die das Wasser kaum erwärmt. – So ändert sich nur die Wärme, das Licht bleibt gleich.
   - ✗ Er lässt die Lampe weg und zählt stattdessen in einem warmen Zimmer. – Dann ändert er Licht und Wärme zugleich.
   - ✗ Er gibt der Wasserpest mehr Wasser im Glas und zählt noch einmal. – Mehr Wasser ändert weder Licht noch Wärme.
   - ✗ Er wertet die Zahlen aus und lässt die Wärme einfach außer Acht. – Dann bleibt offen, woran es liegt.
-- Lösung: Er zählt noch einmal mit einer Lampe, die kaum wärmt.
+- Lösung: Er zählt noch einmal mit einer Lampe, die das Wasser kaum erwärmt.
 - Erklärung: Man ändert nur eine Sache. Dann zeigt das Ergebnis, woran es liegt.
 - Link: [../?via=tutor#jona-waerme](../?via=tutor#jona-waerme)
 
@@ -164,9 +162,9 @@ Blatt, und wo sitzt das Blattgrün? Das siehst du auf der nächsten Seite.
 - Aufgabe: Drei gleiche Gläser mit Wasserpest stehen gleich weit vor gleich hellen Lampen. Vor jeder Lampe hängt eine Folie: grün, rot oder blau. Sie lässt nur Licht ihrer Farbe durch. In welchem Glas steigen die wenigsten Bläschen auf?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Im Glas mit roter Folie, denn rotes Licht ist das Licht der Wärme, nicht der Pflanzen. – Rotes Licht nimmt das Blattgrün gut auf.
-  - ✗ Im Glas mit blauer Folie, denn blaues Licht ist kalt und treibt die Pflanze nicht an. – Blaues Licht nimmt das Blattgrün gut auf.
-  - ✗ In allen gleich viele, denn die Lampen sind gleich hell und die Gläser gleich. – Das Blattgrün nutzt nicht jede Farbe gleich gut.
+  - ✗ Im Glas mit roter Folie, denn rotes Licht ist das Licht der Wärme. – Rotes Licht nimmt das Blattgrün gut auf.
+  - ✗ Im Glas mit blauer Folie, denn blaues Licht ist kalt und treibt nicht an. – Blaues Licht nimmt das Blattgrün gut auf.
+  - ✗ In allen gleich viele, denn alle Lampen sind gleich hell. – Das Blattgrün nutzt nicht jede Farbe gleich gut.
   - ✓ Im Glas mit grüner Folie, denn das Blattgrün wirft grünes Licht zurück. – Grünes Licht nimmt das Blattgrün kaum auf.
 - Lösung: Im Glas mit grüner Folie, denn das Blattgrün wirft grünes Licht zurück.
 - Erklärung: Das Blattgrün nimmt rotes und blaues Licht auf und wirft grünes zurück.
@@ -178,10 +176,10 @@ Blatt, und wo sitzt das Blattgrün? Das siehst du auf der nächsten Seite.
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Genauso viele Bläschen wie vorher, denn Licht und Wasser sind da. – Ein Pfeil fehlt jetzt im Kasten.
-  - ✓ Kaum Bläschen, denn im Wasser fehlt Kohlenstoffdioxid. – Ohne Kohlenstoffdioxid kann das Blatt nur wenig Zucker herstellen.
+  - ✓ Kaum Bläschen, denn im Wasser fehlt jetzt das Kohlenstoffdioxid. – Ohne Kohlenstoffdioxid kann das Blatt nur wenig Zucker herstellen.
   - ✗ Mehr Bläschen, denn im abgekochten Wasser wird die Pflanze nicht gestört. – Es fehlt ein Stoff, den das Blatt braucht.
   - ✗ Keine Bläschen, denn die Pflanze ist im abgekochten Wasser abgestorben. – Das Wasser ist abgekühlt, die Pflanze lebt.
-- Lösung: Kaum Bläschen, denn im Wasser fehlt Kohlenstoffdioxid.
+- Lösung: Kaum Bläschen, denn im Wasser fehlt jetzt das Kohlenstoffdioxid.
 - Erklärung: Fehlt ein Pfeil im Kasten, läuft die Fotosynthese nicht richtig.
 - Link: [../?via=tutor#abgekocht](../?via=tutor#abgekocht)
 
