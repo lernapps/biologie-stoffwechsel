@@ -1,0 +1,23 @@
+{
+  "format": 1,
+  "strand": "biologie/zellen",
+  "recapSkip": true,
+  "pages": [
+    {
+      "path": "pflanzen-bauen-auf-alle-bauen-ab/das-brauchst-du/",
+      "title": "Das brauchst du hier",
+      "recap": [
+        "biologie/tierzelle-pflanzenzelle",
+        "biologie/pflanzenorgane",
+        "biologie/naehrstoffe"
+      ]
+    },
+    {
+      "path": "pflanzen-bauen-auf-alle-bauen-ab/fotosynthese/",
+      "title": "Fotosynthese",
+      "competencies": [
+        "fotosynthese"
+      ]
+    }
+  ]
+}
