@@ -54,12 +54,12 @@ Zähle grob: In welcher Zelle liegen mehr Mitochondrien?
 
 ### Bau und Aufgabe
 
-Bild: Ein Mitochondrium im Längsschnitt, stark vergrößert. Außen eine glatte Hülle, innen eine stark gefaltete Haut mit fingerförmigen Falten. Links gehen zwei Pfeile hinein, einer mit rotem Ring und einer mit rosa Sechseck, rechts gehen zwei Pfeile heraus, ein Wellenpfeil mit Blitz und einer mit grauem Kreis. Marken: 1 äußere Hülle, 2 innere Haut mit Falten, 3 Innenraum. Bildunterschrift: Ein Mitochondrium, stark vergrößert. Es ist etwa 1 µm groß. Beschriftungen: 1 Äußere Hülle, 2 Innere Haut mit Falten, 3 Innenraum
+Bild: Ein Mitochondrium im Längsschnitt, stark vergrößert. Außen eine glatte Hülle, innen eine stark gefaltete Haut mit fingerförmigen Falten. Links gehen zwei Pfeile hinein, einer mit rotem Ring und einer mit rosa Sechseck, rechts gehen zwei Pfeile heraus, ein Wellenpfeil mit Blitz und einer mit grauem Kreis. Marken: 1 äußere Hülle, 2 innere Haut mit Falten, 3 Innenraum. Unten links steht ein Maßstrich. Bildunterschrift: Ein Mitochondrium, stark vergrößert. Es ist etwa 1 µm groß. Beschriftungen: 1 Äußere Hülle, 2 Innere Haut mit Falten, 3 Innenraum
 
-- **Mitochondrium:** ein Körperchen in der Zelle, außen eine Hülle, innen eine stark gefaltete Haut. Hier läuft die Zellatmung
-  ab: Aus Traubenzucker und Sauerstoff wird Energie frei. *Warum so?* Die Falten machen die Fläche groß. Auf viel Fläche kann
+- **Mitochondrium:** ein Körperchen in der Zelle, außen eine Hülle, innen eine stark gefaltete Haut. Im Innenraum zwischen den Falten
+  läuft die Zellatmung ab: Aus Traubenzucker und Sauerstoff wird Energie frei. Die Hülle hält alles zusammen. *Warum so?* Die Falten machen die Fläche groß. Auf viel Fläche kann
   viel gleichzeitig umgesetzt werden, so wie ein Handtuch mit Schlaufen viel Wasser aufnimmt (der Vergleich passt nur zur Fläche).
-- **Viele oder wenige:** Eine Muskelzelle braucht viel Energie, darum liegen in ihr sehr viele Mitochondrien. Eine Hautzelle
+- **Viele oder wenige:** Eine Muskelzelle braucht viel Energie, darum liegen in ihr sehr viele Mitochondrien. Auch Nervenzellen und Insektenflügel-Muskeln brauchen viel. Eine Hautzelle
   braucht weniger, darum hat sie wenige. *Warum so?* Ein Mitochondrium setzt nur eine begrenzte Menge um. Mehr Energie
   heißt mehr Mitochondrien.
 
@@ -82,7 +82,7 @@ Mitochondrien hat sie.
 
 - Aufgabe `viele-mitos` (unten)
 
-- Aufgabe `mitos-pro-mm` (unten)
+- Aufgabe `mitos-pro-zelle` (unten)
 
 ### Wie geht es weiter?
 
@@ -101,7 +101,7 @@ nächsten Seite.
 
 ### Aufgabe zaehlung
 
-- Aufgabe: Mia zählt in drei Zellen die Mitochondrien: Zelle A hat 25, Zelle B hat 410, Zelle C hat 40. Eine ist eine Herzmuskelzelle, die anderen sind Hautzellen. Welche ist die Herzmuskelzelle, und warum?
+- Aufgabe: Mia zählt in drei Zellen die Mitochondrien (ausgedachte Zahlen): Zelle A hat 25, Zelle B hat 410, Zelle C hat 40. Eine ist eine Herzmuskelzelle, die anderen sind Hautzellen. Welche ist die Herzmuskelzelle, und warum?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Zelle A, denn je weniger Mitochondrien, desto stärker ist die Zelle. – Es ist umgekehrt: Wer viel Energie braucht, hat viele Mitochondrien.
@@ -116,10 +116,10 @@ nächsten Seite.
 - Aufgabe: Forscher untersuchen Mitochondrien, deren innere Haut kaum Falten hat. Was erwartest du von so einer Zelle?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Sie bildet mehr Kohlenstoffdioxid als andere Zellen. – Mit weniger Fläche wird eher weniger umgesetzt, nicht mehr.
-  - ✓ Sie setzt weniger Traubenzucker und Sauerstoff um und gewinnt weniger Energie. – Weniger Falten heißt weniger Fläche. Dann kann weniger gleichzeitig umgesetzt werden.
+  - ✗ Sie bildet mehr Kohlenstoffdioxid und Wasser als andere Zellen. – Mit weniger Fläche wird eher weniger umgesetzt, nicht mehr.
+  - ✓ Sie setzt weniger Traubenzucker um und gewinnt weniger Energie. – Weniger Falten heißt weniger Fläche. Dann kann weniger gleichzeitig umgesetzt werden.
   - ✗ Nichts ändert sich, denn die Falten sind nur Verzierung. – Der Bau passt zur Aufgabe. Die Falten machen die Fläche groß.
-- Lösung: Sie setzt weniger Traubenzucker und Sauerstoff um und gewinnt weniger Energie.
+- Lösung: Sie setzt weniger Traubenzucker um und gewinnt weniger Energie.
 - Erklärung: Weniger Fläche, weniger Umsatz, weniger Energie.
 - Link: [../?via=tutor#wenige-falten](../?via=tutor#wenige-falten)
 
@@ -136,14 +136,14 @@ nächsten Seite.
 - Erklärung: Viele Mitochondrien haben Zellen mit hohem Energiebedarf.
 - Link: [../?via=tutor#viele-mitos](../?via=tutor#viele-mitos)
 
-### Aufgabe mitos-pro-mm
+### Aufgabe mitos-pro-zelle
 
-- Aufgabe: Ein Mitochondrium ist etwa 1 µm groß. Wie viele passen nebeneinander auf 1 mm? Tippe die Zahl.
+- Aufgabe: Ein Mitochondrium ist etwa 1 µm groß. Eine Muskelzelle ist 100 µm lang. Wie viele Mitochondrien passen höchstens hintereinander in sie? Tippe die Zahl.
 - Antwortformat: eine Zahl eintippen
-- Lösung: 1000
-- Erklärung: 1 mm = 1000 µm. 1000 : 1 = 1000 Mitochondrien nebeneinander.
-- Tipp der App: 1 mm sind 1000 µm. Wie oft passt 1 µm hinein?
+- Lösung: 100
+- Erklärung: 100 : 1 = 100 Mitochondrien in einer Reihe. In der Zelle liegen viel mehr, sie liegen auch nebeneinander.
+- Tipp der App: Wie oft passt 1 µm in 100 µm?
 - Typische Fehler und was die App sagt:
   - 1: Das ist die Größe eines Mitochondriums in µm, nicht die Anzahl.
-  - 100: 1 mm sind 1000 µm, nicht 100 µm.
-- Link: [../?via=tutor#mitos-pro-mm](../?via=tutor#mitos-pro-mm)
+  - 1000: Die Zelle ist nur 100 µm lang, nicht 1 mm.
+- Link: [../?via=tutor#mitos-pro-zelle](../?via=tutor#mitos-pro-zelle)

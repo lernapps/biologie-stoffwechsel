@@ -69,7 +69,7 @@ Bild: Querschnitt durch ein Blatt. Oben liegt die dünne obere Haut mit Wachssch
   Austrocknen. *Warum so?* Wäre sie undurchsichtig, käme kein Licht zu den Zellen darunter.
 - **Palisadengewebe:** lange, schmale Zellen dicht an dicht wie Zaunpfähle, voller Chloroplasten. Hier entsteht der
   meiste Traubenzucker. *Warum so?* Dort kommt das meiste Licht an, und viele Chloroplasten fangen viel davon ein.
-- **Chloroplast:** ein grünes Körperchen. In ihm sitzt das Blattgrün. Er fängt Licht ein und baut Traubenzucker.
+- **Chloroplast:** ein grünes Körperchen. In ihm sitzt das Blattgrün. Er fängt Licht ein und baut Traubenzucker. *Warum so?* Viele Chloroplasten in einer Zelle fangen mehr Licht ein als wenige.
 - **Leitbündel:** die Adern des Blattes, feine Röhrchen. Sie bringen Wasser zu den Zellen und führen Zucker ab.
   *Warum so?* Röhrchen leiten schnell, und jede Zelle liegt nah an einer Ader.
 
@@ -89,7 +89,7 @@ Die Chloroplasten im Palisadengewebe fangen das Licht ein. Das Leitbündel bring
 
 - Aufgabe `blattader` (unten)
 
-- Aufgabe `chloroplasten-pro-mm` (unten)
+- Aufgabe `chloroplasten-pro-zelle` (unten)
 
 ### Wie geht es weiter?
 
@@ -142,14 +142,14 @@ der nächsten Seite.
 - Erklärung: Wer eine Leitung durchtrennt, kappt die Versorgung dahinter.
 - Link: [../?via=tutor#blattader](../?via=tutor#blattader)
 
-### Aufgabe chloroplasten-pro-mm
+### Aufgabe chloroplasten-pro-zelle
 
-- Aufgabe: Ein Chloroplast ist etwa 5 µm groß. Wie viele passen nebeneinander auf 1 mm? Tippe die Zahl.
+- Aufgabe: Ein Chloroplast ist etwa 5 µm groß. Eine Palisadenzelle ist 60 µm lang. Wie viele Chloroplasten passen höchstens hintereinander in sie? Tippe die Zahl.
 - Antwortformat: eine Zahl eintippen
-- Lösung: 200
-- Erklärung: 1 mm = 1000 µm. 1000 : 5 = 200 Chloroplasten.
-- Tipp der App: 1 mm sind 1000 µm. Wie oft passen 5 µm hinein?
+- Lösung: 12
+- Erklärung: 60 : 5 = 12 Chloroplasten in einer Reihe. Es liegen viel mehr in der Zelle, denn sie liegen auch nebeneinander.
+- Tipp der App: Wie oft passen 5 µm in 60 µm?
 - Typische Fehler und was die App sagt:
-  - 1000: Du hast 1 mm in µm umgerechnet, aber nicht durch die Größe geteilt.
+  - 60: Das ist die Länge der Zelle in µm, nicht die Anzahl.
   - 5: Das ist die Größe eines Chloroplasten in µm, nicht die Anzahl.
-- Link: [../?via=tutor#chloroplasten-pro-mm](../?via=tutor#chloroplasten-pro-mm)
+- Link: [../?via=tutor#chloroplasten-pro-zelle](../?via=tutor#chloroplasten-pro-zelle)

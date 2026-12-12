@@ -43,8 +43,8 @@ Die Zellatmung als Wortgleichung angeben und erklären, wozu Zellen Sauerstoff u
 
 ### Wohin geht der Sauerstoff?
 
-Du atmest Sauerstoff ein und Kohlenstoffdioxid aus. Was passiert mit dem Sauerstoff in deinem Körper? Danach kannst du
-die Zellatmung als Wortgleichung aufschreiben und sagen, wozu Zellen Sauerstoff und Nährstoffe brauchen.
+Auch du lebst von Traubenzucker, wie die Pflanze. Du atmest Sauerstoff ein und Kohlenstoffdioxid aus. Was passiert mit dem
+Sauerstoff in deinem Körper? Danach kannst du sagen, wozu Zellen Sauerstoff und Nährstoffe wie Traubenzucker brauchen.
 
 ### Kalkwasser und Atemluft
 
@@ -63,7 +63,7 @@ nie ein. Trinke nichts davon und wasche danach die Hände.
 In der Ausatemluft steckt etwa 4 von 100 Teilen Kohlenstoffdioxid, in der Raumluft nur 0,04. Das Gas entsteht in den
 Zellen deines Körpers. Dort passiert das Gegenstück zur Fotosynthese.
 
-Bild: Ein gelber Kasten, eine Zelle, mit violettem Zellkern und einem orangen Körperchen, dem Mitochondrium. Von links gehen zwei Pfeile hinein: oben einer mit rosa Sechseck, unten einer mit rotem Ring. Nach rechts gehen drei Pfeile heraus: oben ein Wellenpfeil mit Blitz, in der Mitte einer mit grauem Kreis, unten einer mit Tropfen. Marken: 1 Traubenzucker, 2 Sauerstoff, 3 Energie, 4 Kohlenstoffdioxid, 5 Wasser. Bildunterschrift: Der Kasten Zelle. Die Pfeile sind gegenüber dem Kasten Blatt umgedreht. Beschriftungen: 1 Traubenzucker, 2 Sauerstoff, 3 Energie, 4 Kohlenstoffdioxid, 5 Wasser
+Bild: Ein gelber Kasten, eine Zelle, mit violettem Zellkern und einem orangen Körperchen, dem Mitochondrium. Von links gehen zwei Pfeile hinein: oben einer mit rosa Sechseck, unten einer mit rotem Ring. Nach rechts gehen drei Pfeile heraus: oben ein Wellenpfeil mit Blitz, in der Mitte einer mit grauem Kreis, unten einer mit Tropfen. Marken: 1 Traubenzucker, 2 Sauerstoff, 3 Energie, 4 Kohlenstoffdioxid, 5 Wasser. Bildunterschrift: Der Kasten Zelle. Die Pfeile sind gegenüber dem Kasten Blatt umgedreht. Das orange Körperchen ist ein Mitochondrium, mehr dazu auf der nächsten Seite. Beschriftungen: 1 Traubenzucker, 2 Sauerstoff, 3 Energie, 4 Kohlenstoffdioxid, 5 Wasser
 
 - **Hinein:** Traubenzucker aus der Nahrung und Sauerstoff aus der Lunge. Das Blut bringt beide zu jeder Zelle.
 - **Heraus:** Kohlenstoffdioxid und Wasser. Das Kohlenstoffdioxid geht ins Blut und wird ausgeatmet.
@@ -128,21 +128,20 @@ Wo in der Zelle läuft die Zellatmung ab, und warum haben Muskelzellen besonders
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Atmen bringt nur den Sauerstoff. Die Zellatmung läuft in den Zellen. – Die Lunge bringt Sauerstoff ins Blut. In den Zellen wird er mit Traubenzucker umgesetzt.
   - ✗ Man atmet nur ein, denn ausgeatmet wird gar nichts davon. – Ausgeatmet wird auch Kohlenstoffdioxid.
-  - ✗ Zellatmung gibt es nur bei Menschen, nicht bei Tieren und Pflanzen. – Alle Tiere haben Zellatmung, und alle Pflanzen auch.
+  - ✗ Zellatmung gibt es nur bei Menschen, nicht bei Tieren und Pflanzen. – Alle Tiere haben Zellatmung.
 - Lösung: Atmen bringt nur den Sauerstoff. Die Zellatmung läuft in den Zellen.
 - Erklärung: Das Atmen bringt den Sauerstoff zu den Zellen, die Zellatmung findet in ihnen statt.
 - Link: [../?via=tutor#selin-atmen](../?via=tutor#selin-atmen)
 
 ### Aufgabe zell-gleichung
 
-- Aufgabe: Welche Wortgleichung gehört zur Zellatmung?
+- Aufgabe: Jona schreibt die Wortgleichung der Zellatmung so auf: Traubenzucker + Kohlenstoffdioxid → Sauerstoff + Wasser. Was hat er falsch gemacht?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Kohlenstoffdioxid + Wasser → Traubenzucker + Sauerstoff – Das ist die Fotosynthese. Bei der Zellatmung sind die Pfeile umgedreht.
-  - ✗ Traubenzucker + Kohlenstoffdioxid → Sauerstoff + Wasser – Die Gase sind vertauscht. Sauerstoff geht hinein, Kohlenstoffdioxid kommt heraus.
-  - ✓ Traubenzucker + Sauerstoff → Kohlenstoffdioxid + Wasser – Traubenzucker und Sauerstoff gehen hinein. Dabei wird Energie frei.
-  - ✗ Sauerstoff + Wasser → Energie + Kohlenstoffdioxid – Der Traubenzucker fehlt. Aus ihm kommt die Energie.
-- Lösung: Traubenzucker + Sauerstoff → Kohlenstoffdioxid + Wasser
+  - ✗ Der Traubenzucker gehört auf die rechte Seite des Pfeils. – Er geht hinein, also steht er links.
+  - ✗ Wasser kommt nicht heraus, es geht bei der Zellatmung hinein. – Bei der Zellatmung entsteht Wasser. Es steht rechts.
+  - ✓ Er hat die Gase vertauscht: Sauerstoff geht hinein. – Die Zellatmung verbraucht Sauerstoff und gibt Kohlenstoffdioxid ab.
+- Lösung: Er hat die Gase vertauscht: Sauerstoff geht hinein.
 - Erklärung: Die Zellatmung ist die Fotosynthese in umgekehrter Richtung.
 - Link: [../?via=tutor#zell-gleichung](../?via=tutor#zell-gleichung)
 

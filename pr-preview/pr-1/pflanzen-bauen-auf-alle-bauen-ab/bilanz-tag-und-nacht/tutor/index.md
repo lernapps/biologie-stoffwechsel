@@ -57,7 +57,7 @@ Schalte das Licht aus und wieder an. Was läuft, und was ruht? Beachte, was von 
 - **Zellatmung** läuft Tag und Nacht in jeder lebenden Zelle, auch in Pflanzen. Auch ein Blatt, eine Wurzel und eine Blüte
   atmen. Auch Pflanzen brauchen Energie zum Wachsen.
 - **Fotosynthese** läuft nur im Licht und nur in Zellen mit Chloroplasten. *Warum so?* Nur dort fängt Blattgrün Licht ein.
-- **Am Tag** ist die Fotosynthese in grünen Blättern meist stärker. Die Pflanze gibt netto Sauerstoff ab. **Nachts** läuft nur
+- **Am Tag** ist die Fotosynthese in grünen Blättern meist stärker. Die Pflanze gibt insgesamt Sauerstoff ab. **Nachts** läuft nur
   die Zellatmung: Sie nimmt Sauerstoff auf und gibt Kohlenstoffdioxid ab.
 
 Welche Zelle hat welchen Vorgang?:
@@ -87,13 +87,13 @@ Fotosynthese baut Traubenzucker auf, die Zellatmung baut ihn ab. Die Pfeile des 
 
 - Aufgabe `drei-tage-dunkel` (unten)
 
-- Aufgabe `fuchs` (unten)
+- Aufgabe `see-im-winter` (unten)
 
 ### Das hast du geschafft
 
 **Merke: Rückblick auf das Kapitel**
 
-Du kannst jetzt die Fotosynthese und die Zellatmung als Wortgleichung aufschreiben. Der Kasten mit den Pfeilen zeigt, was
+Zurück zur ersten Frage: Die Bläschen der Wasserpest sind Sauerstoff aus der Fotosynthese. Du erkennst die Wortgleichungen von Fotosynthese und Zellatmung. Der Kasten mit den Pfeilen zeigt, was
 hineingeht und was herauskommt. Die beiden Vorgänge sind Gegenstücke. Du weißt, wie Blatt, Chloroplast und
 Mitochondrium gebaut sind und wozu.
 
@@ -111,10 +111,10 @@ Mitochondrium gebaut sind und wozu.
 
 ### Aufgabe tag-nacht-zuordnen
 
-- Aufgabe: Jona sagt: Pflanzen machen am Tag Fotosynthese und atmen nachts. Das stimmt nicht ganz. Ordne jede Aussage der richtigen Zeit zu.
+- Aufgabe: Jona sagt: Pflanzen machen am Tag Fotosynthese und atmen nachts. Das stimmt nicht ganz. Ordne jede Aussage der richtigen Bedingung zu.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Die Fotosynthese läuft – nur im Licht; Die Zellatmung läuft – bei Licht und im Dunkeln; Die Pflanze gibt netto Sauerstoff ab – am Tag; Die Pflanze nimmt Sauerstoff auf – in der Nacht
-- Erklärung: Die Zellatmung läuft immer. Am Tag kommt die Fotosynthese dazu und ist meist stärker.
+- Lösung: Die Fotosynthese läuft – nur bei Licht; Die Zellatmung läuft – auch im Dunkeln; Die Pflanze gibt insgesamt Sauerstoff ab – wenn viel Licht da ist; Die Pflanze nimmt insgesamt Sauerstoff auf – wenn es dunkel ist
+- Erklärung: Die Zellatmung läuft immer. Bei Licht kommt die Fotosynthese dazu und ist meist stärker.
 - Link: [../?via=tutor#tag-nacht-zuordnen](../?via=tutor#tag-nacht-zuordnen)
 
 ### Aufgabe drei-tage-dunkel
@@ -129,14 +129,14 @@ Mitochondrium gebaut sind und wozu.
 - Erklärung: Ohne Licht nimmt der Zuckervorrat ab, weil die Zellatmung weiterläuft.
 - Link: [../?via=tutor#drei-tage-dunkel](../?via=tutor#drei-tage-dunkel)
 
-### Aufgabe fuchs
+### Aufgabe see-im-winter
 
-- Aufgabe: Ein Fuchs frisst Mäuse, aber keine Pflanzen. Hängt er trotzdem von der Fotosynthese ab?
+- Aufgabe: Ein See ist im Winter unter Eis und dichtem Schnee begraben. Nach Wochen fehlt den Fischen der Sauerstoff. Wie erklärst du das?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Nein, er frisst keine Pflanzen, also braucht er die Fotosynthese nicht. – Die Mäuse fressen Pflanzen, und der Fuchs atmet den Sauerstoff der Pflanzen.
-  - ✗ Ja, aber nur wegen des Sauerstoffs. Sein Futter hat damit nichts zu tun. – Sein Futter, die Mäuse, lebt von Pflanzen.
-  - ✓ Ja, die Mäuse leben von Pflanzen und der Fuchs atmet deren Sauerstoff. – Der Fuchs hängt auf zwei Wegen von der Fotosynthese ab.
-- Lösung: Ja, die Mäuse leben von Pflanzen und der Fuchs atmet deren Sauerstoff.
-- Erklärung: Tiere sind Verbraucher. Zucker und Sauerstoff der Pflanzen erreichen sie über die Nahrung und die Luft.
-- Link: [../?via=tutor#fuchs](../?via=tutor#fuchs)
+  - ✗ Das kalte Eis verbraucht den Sauerstoff aus dem Wasser und gibt ihn nicht zurück. – Eis verbraucht keinen Sauerstoff. Es hält nur Licht und Luft vom Wasser ab.
+  - ✗ Fische können im Winter nicht mehr atmen, weil das Wasser dann viel zu kalt ist. – Fische atmen auch bei Kälte. Es fehlt der Sauerstoff im Wasser.
+  - ✓ Ohne Licht bilden Wasserpflanzen keinen Sauerstoff, doch alle verbrauchen ihn weiter. – Die Fotosynthese braucht Licht. Die Zellatmung läuft ohne Licht weiter und verbraucht Sauerstoff.
+- Lösung: Ohne Licht bilden Wasserpflanzen keinen Sauerstoff, doch alle verbrauchen ihn weiter.
+- Erklärung: Ohne Licht ruht die Fotosynthese, während die Zellatmung weiter Sauerstoff verbraucht.
+- Link: [../?via=tutor#see-im-winter](../?via=tutor#see-im-winter)

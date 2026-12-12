@@ -185,13 +185,12 @@ Wo sitzt das Blattgrün, und wie ist ein flaches Blatt von innen gebaut? Das sie
 
 ### Aufgabe gleichung
 
-- Aufgabe: Welche Wortgleichung gehört zur Fotosynthese?
+- Aufgabe: Mia schreibt die Wortgleichung der Fotosynthese so auf: Kohlenstoffdioxid + Wasser → Traubenzucker + Wärme. Was hat sie falsch gemacht?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Sauerstoff + Wasser → Traubenzucker + Kohlenstoffdioxid – Die Gase sind vertauscht.
-  - ✗ Traubenzucker + Sauerstoff → Kohlenstoffdioxid + Wasser – Das ist die andere Richtung.
-  - ✓ Kohlenstoffdioxid + Wasser → Traubenzucker + Sauerstoff – Mit Licht und Blattgrün.
-  - ✗ Wasser + Traubenzucker → Kohlenstoffdioxid + Sauerstoff – Traubenzucker kommt heraus.
-- Lösung: Kohlenstoffdioxid + Wasser → Traubenzucker + Sauerstoff
-- Erklärung: Hinein gehen zwei Stoffe, heraus kommen zwei.
+  - ✗ Kohlenstoffdioxid gehört auf die rechte Seite des Pfeils. – Es geht hinein, also steht es links.
+  - ✓ Es kommt Sauerstoff heraus, denn Wärme ist kein Stoff. – Rechts stehen Traubenzucker und Sauerstoff.
+  - ✗ Traubenzucker gehört auf die linke Seite des Pfeils. – Traubenzucker kommt heraus, er steht rechts.
+- Lösung: Es kommt Sauerstoff heraus, denn Wärme ist kein Stoff.
+- Erklärung: Hinein gehen Kohlenstoffdioxid und Wasser, heraus kommen Traubenzucker und Sauerstoff.
 - Link: [../?via=tutor#gleichung](../?via=tutor#gleichung)

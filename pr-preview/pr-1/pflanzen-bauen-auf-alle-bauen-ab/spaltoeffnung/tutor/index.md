@@ -52,13 +52,13 @@ Bild: Querschnitt durch ein Blatt. Oben liegt die obere Haut, darunter das Palis
 
 ### Haut, Spalt und Schwamm
 
-- **Untere Haut:** eine Schicht flacher Zellen mit wasserdichter Wachsschicht. Sie hält das Wasser im Blatt. *Warum so?*
+- **Untere Haut:** eine Schicht flacher Zellen, die das Blatt von unten abdeckt und Wasser zurückhält. *Warum so?*
   In der Sonne würde ein Blatt sonst schnell austrocknen.
-- **Spaltöffnung:** ein winziger Spalt in der Haut. Zwei bohnenförmige **Schließzellen** umgeben ihn. Aus der Luft geht
+- **Spaltöffnung:** ein winziger Spalt in der Haut. Zwei bohnenförmige **Schließzellen** umgeben ihn. Nehmen sie Wasser auf, biegen sie sich auseinander und der Spalt öffnet sich. Aus der Luft geht
   Kohlenstoffdioxid hinein, Sauerstoff und Wasserdampf gehen hinaus. *Warum so?* Die Haut ist sonst dicht. Nur kleine
-  Spalte lassen Gase durch und halten fast alles Wasser im Blatt. Bei Trockenheit schließen die Schließzellen den
+  Spalte lassen Gase durch und halten viel Wasser im Blatt zurück. Bei Trockenheit schließen die Schließzellen den
   Spalt: Es verdunstet weniger Wasser, aber es kommt auch kein Kohlenstoffdioxid hinein. Meist liegen die Spalte
-  unten, denn dort ist es schattiger und kühler.
+  unten, denn dort ist es schattiger und kühler. Sie müssen an der Luft liegen.
 - **Schwammgewebe:** lockere, rundliche Zellen mit Lufträumen. Die Gase verteilen sich dort zu allen Zellen. *Warum so?*
   In Luft kommen Gase viel schneller voran als im Wasser der Zellen.
 
@@ -88,7 +88,7 @@ Durch die Spaltöffnungen gehen Kohlenstoffdioxid hinein und Sauerstoff hinaus. 
 
 **Merke: Als Nächstes**
 
-Das Blatt hat Zucker gebaut. Was machen Zellen damit? Das siehst du auf den nächsten Seiten.
+Das Blatt hat Zucker gebaut. Was machen Zellen damit? Das siehst du auf der nächsten Seite.
 
 ### Aufgabe gase-benennen
 
