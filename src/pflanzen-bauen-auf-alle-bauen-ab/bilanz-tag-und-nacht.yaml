@@ -1,7 +1,7 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Bilanz bei Tag und Nacht
 description: "Fotosynthese und Zellatmung in einer Pflanzenzelle verbinden und erklären, warum Pflanzen, Tiere und Menschen auf sie angewiesen sind."
-competencies: [fotosynthese]
+competencies: [fotosynthese, zellatmung]
 blocks:
   - type: section
     id: ziel
@@ -148,6 +148,20 @@ blocks:
             correct: true
             info: "Die Fotosynthese braucht Licht. Die Zellatmung läuft ohne Licht weiter und verbraucht Sauerstoff."
         explanation: Ohne Licht ruht die Fotosynthese, während die Zellatmung weiter Sauerstoff verbraucht.
+      - type: single-choice
+        id: meise-kette
+        text: "Eine Meise frisst Raupen. Die Raupen fressen Kohlblätter. Wenn du der Kette bis zum Anfang folgst: Wovon lebt die Meise am Ende?"
+        options:
+          - text: "Von den Mineralstoffen in der Erde, die der Kohl aufgenommen hat."
+            correct: false
+            info: "Mineralstoffe liefern keine Energie. Die Energie kommt vom Licht."
+          - text: "Vom Kohlenstoffdioxid, das die Meise einatmet und in Zucker umbaut."
+            correct: false
+            info: "Tiere können Kohlenstoffdioxid nicht in Zucker umbauen. Das können nur Erzeuger."
+          - text: "Von der Energie des Lichts, die der Kohl als Zucker gespeichert hat."
+            correct: true
+            info: "Der Kohl hat Licht in Zucker umgewandelt. Die Raupe frisst ihn, die Meise frisst die Raupe."
+        explanation: Die Kette beginnt bei einem Erzeuger. Der Kohl ist der Erzeuger, Raupe und Meise sind Verbraucher.
   - type: section
     id: ausblick
     title: Das hast du geschafft
