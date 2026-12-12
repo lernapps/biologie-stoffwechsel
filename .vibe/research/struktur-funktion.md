@@ -18,9 +18,9 @@ Nach den Prüfern: Mias Plan, bunte-blaetter, wasserpest-zuwachs und der Chlorop
 | Teil | Bau | Funktion | Grund | Stelle im Text | Übung |
 |---|---|---|---|---|---|
 | Obere Haut | eine Schicht flacher, durchsichtiger Zellen mit dünner Wachsschicht | lässt Licht durch, schützt vor Austrocknen | wäre sie undurchsichtig, käme kein Licht zu den Zellen darunter | Aufzählung „Vier Teile des Blattes“ | blatt-benennen, **jonas-satz** (Fehler finden) |
-| Palisadengewebe | lange, schmale Zellen dicht an dicht, voller Chloroplasten, gleich unter der Haut | hier entsteht der meiste Traubenzucker | dort kommt das meiste Licht an, viele Chloroplasten fangen viel davon ein | Aufzählung, Definition | **querschnitt-mia** (Bau → Funktion am neuen Fall), blatt-benennen |
+| Palisadengewebe | lange, schmale Zellen dicht an dicht, voller Chloroplasten, gleich unter der Haut | hier entsteht der meiste Traubenzucker | dort kommt das meiste Licht an, viele Chloroplasten fangen viel davon ein | Aufzählung, Definition | blatt-benennen (Zuordnung); Hinweis: Frage querschnitt-mia entfernt, sie setzte Schwammgewebe voraus |
 | Chloroplast | grünes Körperchen, etwa 5 µm, viele je Zelle, enthält Blattgrün | fängt Licht ein, baut Traubenzucker | viele Chloroplasten fangen mehr Licht | Foto Wasserpest, Aufzählung, Definition | chloroplasten-pro-mm, blatt-benennen |
-| Leitbündel | Adern aus feinen Röhrchen | bringt Wasser zu den Zellen, führt Zucker ab | Röhrchen leiten schnell, jede Zelle liegt nah an einer Ader | Aufzählung, Definition | **blattader** (Bau → Funktion am neuen Fall) |
+| Leitbündel | Adern aus feinen Röhrchen | bringt Wasser zu den Zellen, führt Zucker ab | Röhrchen leiten schnell, jede Zelle liegt nah an einer Ader | Aufzählung, Definition | **blattader** und **tinte** (Bau → Funktion am neuen Fall) |
 | Schwammgewebe, Spaltöffnung (nur sichtbar) | – | – | – | Ausblick: „kommen auf der nächsten Seite“ | – (Seite spaltoeffnung) |
 
 ## spaltoeffnung (Wie kommen die Gase hinein?)

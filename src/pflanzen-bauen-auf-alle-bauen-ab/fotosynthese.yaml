@@ -58,7 +58,7 @@ blocks:
               - Die **Kontrolle** ist der abgedunkelte Ansatz (Karton darüber).
               - Das **Ergebnis** hältst du in einer Tabelle fest.
 
-              Die Lehrkraft prüft das Gas mit einem glimmenden Holzspan: Er flammt auf, ein Zeichen für Sauerstoff. Halte den
+              Die Lehrkraft prüft das Gas nach einem Tag mit einem glimmenden Holzspan: Er flammt auf, ein Zeichen für Sauerstoff. Halte den
               Stecker trocken. Wasserpest gehört in den Hausmüll, nie in einen Teich.
       - type: vue-component
         component: WasserpestVersuch
@@ -236,7 +236,7 @@ blocks:
             info: "Ein Pfeil fehlt jetzt im Kasten."
           - text: "Kaum Bläschen, denn im Wasser fehlt jetzt das Kohlenstoffdioxid."
             correct: true
-            info: "Ohne Kohlenstoffdioxid kann das Blatt nur wenig Zucker herstellen."
+            info: "Fast kein Kohlenstoffdioxid, also fast keine Fotosynthese."
           - text: "Mehr Bläschen, denn im abgekochten Wasser wird die Pflanze nicht gestört."
             correct: false
             info: "Es fehlt ein Stoff, den das Blatt braucht."

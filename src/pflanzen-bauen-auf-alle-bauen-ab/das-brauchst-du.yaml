@@ -16,12 +16,12 @@ blocks:
   - type: self-test
     question: "Mia sieht im Blatt der Wasserpest viele grüne Körperchen, in einer Zwiebelhaut aber keine. Was erklärt das?"
     options:
-      - text: Zwiebelzellen sind keine Pflanzenzellen.
+      - text: Zwiebelzellen sind nur Zellen einer Pflanze, die gar keinen Zellkern haben.
         correct: false
         info: Die Zwiebel ist eine Pflanze. Ihre Zellen haben Zellwand und Zellkern wie andere Pflanzenzellen.
-      - text: Die Zwiebel wächst im Dunkeln der Erde, dort bilden sich keine Chloroplasten.
+      - text: Die Zwiebelhaut ist eine Hautschicht und fängt kein Licht ein.
         correct: true
-        info: Chloroplasten fangen Licht ein, darum bilden sie sich dort, wo Licht hinkommt.
+        info: Chloroplasten fangen Licht ein. Sie sitzen in Zellen, die Licht nutzen, nicht in einer Hautschicht.
       - text: Die Zellen der Zwiebelhaut sind abgestorben.
         correct: false
         info: Fehlende Chloroplasten sagen nichts darüber, ob eine Zelle lebt.
