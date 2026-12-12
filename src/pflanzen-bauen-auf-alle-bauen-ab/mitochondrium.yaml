@@ -48,8 +48,9 @@ blocks:
         licence: CC-BY-SA-4.0
       - type: text
         text: |
-          - **Mitochondrium:** ein Körperchen in der Zelle, außen eine Hülle, innen eine stark gefaltete Haut. Im Innenraum zwischen den Falten
-            läuft die Zellatmung ab: Aus Traubenzucker und Sauerstoff wird Energie frei. Die Hülle hält alles zusammen. *Warum so?* Die Falten machen die Fläche groß. Auf viel Fläche kann
+          - **Mitochondrium:** ein Körperchen in der Zelle, außen eine Hülle, innen eine stark gefaltete Haut. An der gefalteten Haut läuft
+            die Zellatmung ab: Aus Traubenzucker und Sauerstoff wird Energie frei. Die Hülle trennt das Mitochondrium vom Rest der Zelle und lässt Stoffe
+            hinein und hinaus. Der Innenraum ist der Raum, den die Haut umgibt. *Warum so?* Die Falten machen die Fläche groß. Auf viel Fläche kann
             viel gleichzeitig umgesetzt werden, so wie ein Handtuch mit Schlaufen viel Wasser aufnimmt (der Vergleich passt nur zur Fläche).
           - **Viele oder wenige:** Eine Muskelzelle braucht viel Energie, darum liegen in ihr sehr viele Mitochondrien. Auch Nervenzellen und Insektenflügel-Muskeln brauchen viel. Eine Hautzelle
             braucht weniger, darum hat sie wenige. *Warum so?* Ein Mitochondrium setzt nur eine begrenzte Menge um. Mehr Energie
@@ -137,7 +138,7 @@ blocks:
         explanation: Viele Mitochondrien haben Zellen mit hohem Energiebedarf.
       - type: number
         id: mitos-pro-zelle
-        text: "Ein Mitochondrium ist etwa 1 µm groß. Eine Muskelzelle ist 100 µm lang. Wie viele Mitochondrien passen höchstens hintereinander in sie? Tippe die Zahl."
+        text: "Ein Mitochondrium ist etwa 1 µm groß. Eine Muskelzelle ist, sagen wir, 100 µm lang. Wie viele Mitochondrien passen höchstens hintereinander in sie? Tippe die Zahl."
         answer: 100
         tolerance: 0
         mistakes:

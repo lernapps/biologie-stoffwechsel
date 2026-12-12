@@ -145,7 +145,7 @@ blocks:
         explanation: Wer eine Leitung durchtrennt, kappt die Versorgung dahinter.
       - type: number
         id: chloroplasten-pro-zelle
-        text: "Ein Chloroplast ist etwa 5 µm groß. Eine Palisadenzelle ist 60 µm lang. Wie viele Chloroplasten passen höchstens hintereinander in sie? Tippe die Zahl."
+        text: "Ein Chloroplast ist etwa 5 µm groß. Eine Palisadenzelle ist, sagen wir, 60 µm lang. Wie viele Chloroplasten passen höchstens hintereinander in sie? Tippe die Zahl."
         answer: 12
         tolerance: 0
         mistakes:
