@@ -124,14 +124,10 @@ Das Blatt hat Zucker gebaut. Was machen Zellen damit? Das siehst du auf den näc
 
 ### Aufgabe selins-satz
 
-- Aufgabe: Selin schreibt: Durch die Spaltöffnungen trinkt das Blatt sein Wasser. Was stimmt daran nicht?
-- Antwortformat: eine Antwort wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Durch den Spalt gehen nur Gase, die Wurzel nimmt das Wasser auf. – Das Wasser kommt über die Wurzeln. Die Spalte sind für Gase da.
-  - ✗ Das Wasser geht nur durch die obere Haut hinein, nicht durch die untere. – Beide Häute halten Wasser zurück. Das Wasser kommt aus der Wurzel.
-  - ✗ Der Spalt ist so klein, dass nur einzelne Tropfen hindurchgehen. – Durch den Spalt gehen Gase, keine Tropfen.
-- Lösung: Durch den Spalt gehen nur Gase, die Wurzel nimmt das Wasser auf.
-- Erklärung: Wasser nimmt die Wurzel auf. Die Spalte lassen Gase durch.
+- Aufgabe: Selin sagt: Durch die Spaltöffnungen trinkt das Blatt sein Wasser. Stimmt das?
+- Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
+- Lösung: Die Aussage stimmt nicht.
+- Erklärung: Das Wasser nimmt die Wurzel auf. Durch die Spaltöffnungen gehen Gase hinein und hinaus, dazu Wasserdampf.
 - Link: [../?via=tutor#selins-satz](../?via=tutor#selins-satz)
 
 ### Aufgabe spalt-messreihe

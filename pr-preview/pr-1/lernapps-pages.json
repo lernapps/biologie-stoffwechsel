@@ -32,6 +32,27 @@
       "competencies": [
         "fotosynthese"
       ]
+    },
+    {
+      "path": "pflanzen-bauen-auf-alle-bauen-ab/zellatmung/",
+      "title": "Zellatmung",
+      "competencies": [
+        "zellatmung"
+      ]
+    },
+    {
+      "path": "pflanzen-bauen-auf-alle-bauen-ab/mitochondrium/",
+      "title": "Das Mitochondrium",
+      "competencies": [
+        "zellatmung"
+      ]
+    },
+    {
+      "path": "pflanzen-bauen-auf-alle-bauen-ab/bilanz-tag-und-nacht/",
+      "title": "Bilanz bei Tag und Nacht",
+      "competencies": [
+        "fotosynthese"
+      ]
     }
   ]
 }
