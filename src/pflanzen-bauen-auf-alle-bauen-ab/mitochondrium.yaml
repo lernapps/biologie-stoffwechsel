@@ -48,11 +48,11 @@ blocks:
         licence: CC-BY-SA-4.0
       - type: text
         text: |
-          - **Mitochondrium:** ein Körperchen in der Zelle, außen eine Hülle, innen eine stark gefaltete Haut. An der gefalteten Haut läuft
-            die Zellatmung ab: Aus Traubenzucker und Sauerstoff wird Energie frei. Die Hülle trennt das Mitochondrium vom Rest der Zelle und lässt Stoffe
+          - **Mitochondrium:** ein Körperchen in der Zelle, außen eine Hülle, innen eine stark gefaltete Haut. Hier läuft der wichtigste Teil
+            der Zellatmung ab, vor allem an der gefalteten Haut: Aus Traubenzucker und Sauerstoff wird Energie frei. Die Hülle trennt das Mitochondrium vom Rest der Zelle und lässt Stoffe
             hinein und hinaus. Der Innenraum ist der Raum, den die Haut umgibt. *Warum so?* Die Falten machen die Fläche groß. Auf viel Fläche kann
             viel gleichzeitig umgesetzt werden, so wie ein Handtuch mit Schlaufen viel Wasser aufnimmt (der Vergleich passt nur zur Fläche).
-          - **Viele oder wenige:** Eine Muskelzelle braucht viel Energie, darum liegen in ihr sehr viele Mitochondrien. Auch Nervenzellen und Insektenflügel-Muskeln brauchen viel. Eine Hautzelle
+          - **Viele oder wenige:** Eine Muskelzelle braucht viel Energie, darum liegen in ihr sehr viele Mitochondrien. Auch Nervenzellen brauchen viel. Eine Hautzelle
             braucht weniger, darum hat sie wenige. *Warum so?* Ein Mitochondrium setzt nur eine begrenzte Menge um. Mehr Energie
             heißt mehr Mitochondrien.
       - type: definition
@@ -90,7 +90,7 @@ blocks:
             source: eigene Zeichnung
             author: Oliver Jägle
             licence: CC-BY-SA-4.0
-        explanation: Außen liegt die glatte Hülle, innen die Haut mit den Falten.
+        explanation: Außen liegt die glatte Hülle, innen die Haut mit den Falten. Der Raum, den sie umgibt, heißt Innenraum.
       - type: single-choice
         id: zaehlung
         text: "Mia zählt in drei Zellen die Mitochondrien (ausgedachte Zahlen): Zelle A hat 25, Zelle B hat 410, Zelle C hat 40. Eine ist eine Herzmuskelzelle, die anderen sind Hautzellen. Welche ist die Herzmuskelzelle, und warum?"
