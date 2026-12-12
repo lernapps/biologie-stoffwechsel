@@ -30,3 +30,24 @@ Nach den Prüfern: Mias Plan, bunte-blaetter, wasserpest-zuwachs und der Chlorop
 | Spaltöffnung | winziger Spalt in der Haut, von zwei Schließzellen umgeben | Kohlenstoffdioxid hinein, Sauerstoff und Wasserdampf hinaus | die Haut ist sonst dicht; kleine Spalte halten fast alles Wasser zurück; meist unten, weil dort schattiger und kühler | Aufzählung, Definition | **vaseline** (Bau → Funktion am neuen Fall), **seerose**, selins-satz, spalt-messreihe |
 | Schließzellen | zwei bohnenförmige Zellen | öffnen und schließen den Spalt | bei Trockenheit zu: weniger Wasserverlust, aber auch kein Kohlenstoffdioxid | Aufzählung, Definition Spaltöffnung | spalt-messreihe |
 | Schwammgewebe | lockere, rundliche Zellen mit Lufträumen | Gase verteilen sich zu allen Zellen | Gase kommen in Luft viel schneller voran als im Wasser der Zellen | Aufzählung, Definition | gase-benennen |
+
+## zellatmung (Wohin geht der Sauerstoff?)
+| Teil | Bau | Funktion | Grund | Stelle im Text | Übung |
+|---|---|---|---|---|---|
+| Zelle (Kasten) | Pfeile hinein: Traubenzucker, Sauerstoff; heraus: Kohlenstoffdioxid, Wasser, Energie | wandelt die Energie des Traubenzuckers um | Energie entsteht nicht neu, sie wird umgewandelt | Aufzählung „Hinein / Heraus / Energie“, Merke | zell-kasten-benennen, zell-gleichung, nach-dem-sport |
+| Lunge | – (nur genannt) | bringt Sauerstoff in den Körper | Zellatmung läuft in den Zellen, nicht in der Lunge | Aufzählung „Atmen und Zellatmung“ | **selin-atmen** (Fehler finden) |
+| Blut | – (nur genannt) | bringt Traubenzucker und Sauerstoff zu jeder Zelle, nimmt Kohlenstoffdioxid mit | – (Kreislauf: #411) | Aufzählung „Hinein“ | – |
+| Kalkwasser, Strohhalm, Pumpe | klare Lösung, wird trüb mit Kohlenstoffdioxid; Pumpe liefert Raumluft zum Vergleich (Kontrolle) | weist Kohlenstoffdioxid nach | trüb heißt Kohlenstoffdioxid | Text „Kalkwasser ist klar …“ | **nach-dem-sport**, co2-faktor |
+Offene Lücken: Lunge und Blut nur genannt (Aufgabe #411). Pflanzen atmen auch: Seite bilanz-tag-und-nacht.
+
+## mitochondrium (Wo läuft die Zellatmung ab?)
+| Teil | Bau | Funktion | Grund | Stelle im Text | Übung |
+|---|---|---|---|---|---|
+| Mitochondrium | Hülle außen, stark gefaltete Haut innen, etwa 1 µm | Ort der Zellatmung | Falten machen die Fläche groß, viel kann gleichzeitig umgesetzt werden (Handtuch-Vergleich, passt nur zur Fläche) | Aufzählung „Bau und Aufgabe“, Definition | mito-benennen, **wenige-falten** (Bau → Funktion am neuen Fall), mitos-pro-mm |
+| Muskelzelle, Hautzelle | viele bzw. wenige Mitochondrien | Muskelzelle braucht viel Energie | ein Mitochondrium setzt nur begrenzt um | Aufzählung „Viele oder wenige“ | **zaehlung**, **viele-mitos** |
+
+## bilanz-tag-und-nacht (Atmet eine Pflanze?)
+| Teil | Bau | Funktion | Grund | Stelle im Text | Übung |
+|---|---|---|---|---|---|
+| Pflanzenzelle mit Chloroplasten | beide Vorgänge in einer Zelle | Fotosynthese im Licht, Zellatmung immer | Nur dort fängt Blattgrün Licht ein; jede lebende Zelle braucht Energie | Komponente BilanzKasten, Aufzählung | tag-nacht-zuordnen, gewaechshaus, drei-tage-dunkel |
+| Erzeuger, Verbraucher | – | Pflanzen stellen Nahrung her, Tiere und Menschen verbrauchen sie | Tiere können kein Licht in Zucker verwandeln | Absatz „Tiere und Menschen …“ | **fuchs** |

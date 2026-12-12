@@ -2,3 +2,25 @@
 title: Pflanzen bauen auf, alle bauen ab
 summary: Du erklärst, wie ein Blatt mit Licht Traubenzucker und Sauerstoff herstellt und wie Zellen daraus Energie gewinnen.
 pages: [das-brauchst-du, fotosynthese, blatt-bau, spaltoeffnung, zellatmung, mitochondrium, bilanz-tag-und-nacht]
+selfAssessment:
+  pages:
+    - exercises:
+        - /pflanzen-bauen-auf-alle-bauen-ab/fotosynthese/#messreihe-gruppe-2
+        - /pflanzen-bauen-auf-alle-bauen-ab/fotosynthese/#abgekocht
+        - /pflanzen-bauen-auf-alle-bauen-ab/fotosynthese/#gleichung
+    - exercises:
+        - /pflanzen-bauen-auf-alle-bauen-ab/blatt-bau/#jonas-satz
+        - /pflanzen-bauen-auf-alle-bauen-ab/blatt-bau/#blattader
+        - /pflanzen-bauen-auf-alle-bauen-ab/spaltoeffnung/#vaseline
+    - exercises:
+        - /pflanzen-bauen-auf-alle-bauen-ab/spaltoeffnung/#seerose
+        - /pflanzen-bauen-auf-alle-bauen-ab/spaltoeffnung/#spalt-messreihe
+        - /pflanzen-bauen-auf-alle-bauen-ab/zellatmung/#nach-dem-sport
+    - exercises:
+        - /pflanzen-bauen-auf-alle-bauen-ab/zellatmung/#zell-gleichung
+        - /pflanzen-bauen-auf-alle-bauen-ab/zellatmung/#co2-faktor
+        - /pflanzen-bauen-auf-alle-bauen-ab/mitochondrium/#zaehlung
+    - exercises:
+        - /pflanzen-bauen-auf-alle-bauen-ab/mitochondrium/#wenige-falten
+        - /pflanzen-bauen-auf-alle-bauen-ab/bilanz-tag-und-nacht/#gewaechshaus
+        - /pflanzen-bauen-auf-alle-bauen-ab/bilanz-tag-und-nacht/#drei-tage-dunkel
