@@ -2,7 +2,7 @@
 # Read by the hooks, the review, the evals. Schema: @lernapps/tooling/guidance/plan-front-matter.v1.schema.json
 # Written by `lernapps plan` and the hooks: never change a key or a value by hand.
 archetype: explainer
-phase: explore
+phase: plan
 prePushFailures: 0
 failedChecks: {}
 ---
@@ -60,6 +60,22 @@ Lernende (Klasse 5-6) bauen das Bilanz-Bild auf: Ein Blatt-Kasten bekommt Pfeile
 
 **Bilder (Stand):** Commons über den Proxy gesperrt (HTTP 429), siehe Key decisions. Offen sind: Wasserpest mit Bläschen, Elodea-Zellen mit Chloroplasten, Blattquerschnitt, Spaltöffnungen, Stärkenachweis im Blatt, Kalkwasser, Mitochondrium, Muskelzelle, Wurzelhaare, Kartoffelkeim im Dunkeln. Pfeile des Bilanz-Bildes: eigene Zeichnung durch Fable (gibt es nicht frei).
 
+**Bilderliste (Stand Plan).** Quellen laut Nachtrag 8. „Gelesen“ = Dateiseite vom Web-Fetch-Agenten gelesen; ich sehe jedes Bild vor dem Einbau selbst an.
+| Seite | Bild | Quelle | Lizenz | Urheber | Warum |
+|---|---|---|---|---|---|
+| fotosynthese | Wasserpest-Spross im flachen Wasser | iNaturalist-Beobachtung 414052917 (Foto 762163434) | CC0-1.0 | ohne (CC0) | Zeigt die Pflanze des Versuchs, kräftig grün, scharf |
+| fotosynthese | Wasserpest-Spross, Detail | iNaturalist 413321215 (Foto 760694197) | CC0-1.0 | ohne (CC0) | Blattkränze gut zu erkennen |
+| fotosynthese | Elodea-Zellen mit Chloroplasten | Commons `Elodea cells under microscope.jpg` (gelesen) | CC-BY-SA-4.0 | ~delta | Chloroplasten sichtbar; im Bild unbeschriftet, Marker setze ich selbst; Größe 2,9 MB, wird verkleinert |
+| fotosynthese | Blattquerschnitt mit Spaltöffnung | Commons `Leaf anatomy universal.svg` (gelesen; Beschriftung mehrsprachig im Bild, Nummern 1-10) | CC-BY-3.0 | Agnieszka Kwiecień | Nummern per Legende deuten; Text im SVG muss geprüft werden (Regeln: kein Text im SVG), sonst Servier |
+| fotosynthese | Spaltöffnung, Mikrofoto | Commons `Artemisia absinthium sl18.jpg` (gelesen) oder `Guard cells surrounding open stoma ...(35229486166).jpg` (CC0, gelesen) | CC-BY-SA-4.0 / CC0-1.0 | Stefan.lefnaer / Berkshire Community College | echte Spaltöffnung |
+| fotosynthese | Stärkenachweis im Blatt | Commons `GinkgoLeaf1.jpg` (gelesen) | CC-BY-4.0 | DariaWi | Iod-Test am Blatt; Ginkgo, nicht Versuch der Klasse; sonst Schema (Fable) |
+| zellatmung | Mitochondrium (EM) | Commons `Mitochondrion 186.jpg` (gelesen, nur 186 × 189 px) | PD (NIH) | NIH | zu klein; besser Servier-Zeichnung (ungeprüft) |
+| zellatmung | Kalkwasser | Commons `Limewater.jpg` (gelesen, nur Glas) | CC-BY-2.0 | Rick Bradley | zeigt kein Trüb-Werden; Lücke, Schema (Fable) |
+| fotosynthese | Wurzelhaare | Lücke (Commons ohne Foto) | | | iNaturalist/Servier prüfen, sonst Zeichnung |
+| fotosynthese | Wasserpest mit Sauerstoffbläschen / Trichter-Versuch | Lücke | | | Schema durch Fable, Vorlagen geprüft: Commons-Suche (kein Foto, nur Buchscans) |
+| bilanz | Kartoffelkeim im Dunkeln | Lücke, iNaturalist prüfen | | | |
+Lücken ohne Vorlage: Bilanz-Kasten mit Pfeilen (eigener Entwurf, siehe Content method), Versuchsaufbau, Stärkenachweis-Schema, Kalkwasser-Schema.
+
 **Scope:** In: Wortgleichungen ohne Formeln, Kasten-Bilanz, Versuche, Bau-Funktion von Blatt, Chloroplast, Wurzelhaar, Mitochondrium. Aus: ATP, Formeln, Enzyme (Kapitel 3), Nahrungsnetz und Kohlenstoffkreislauf (#415), Verdauung (#410), Transport im Körper (#411). Nur Deutsch.
 
 **Quellen geöffnet:** Karte; Klexikon „Photosynthese“ (CC BY-SA 4.0; Fakten, mit Fehlern, siehe Key decisions); Klexikon „Atmung“ (nur gefunden, noch zu lesen). Ungeprüft: Lehrbuch und Fachseiten (Behörden, Universitäten) zu Spaltöffnung, Mitochondrium, Kalkwasser-Versuch.
@@ -98,9 +114,10 @@ Lernende (Klasse 5-6) bauen das Bilanz-Bild auf: Ein Blatt-Kasten bekommt Pfeile
       off), and which misconception the feedback catches.
 - [x] Write under "Notes" the scope: what is in, what is out and why, the data range (for example "all main-group
       elements", never a silent "1–20"), the languages.
-- [ ] **Checkpoint:** research. Show in plain words: the strand or why none, the competencies by chapter, the didactic
+- [x] **Checkpoint:** research. Show in plain words: the strand or why none, the competencies by chapter, the didactic
       approach, the scope, every "(guess)", the sources and what is unchecked, the archetype and its reason. Stop and
       wait. Changes: change them, then ask again.
+      Creator: Orchestrator: Ja, weiter so. Bilder nach Nachtrag 8: Servier (Blattquerschnitt, Chloroplast, Mitochondrium, Muskelzelle), NIH BioArt, iNaturalist mit Lizenzfilter, Commons über den Web-Fetch-Agenten eine Datei nach der anderen; Fable nur für den Rest (Bilanz-Kasten, Stärkenachweis als Schema) mit Vermerk der geprüften Quellen. Dritte Seite 'Bilanz Tag und Nacht': ja (Pflanzen atmen nicht, Messreihe deuten); die ersten zwei Seiten bekommen 4-5 gute Übungen. Fachwissen zu Spaltöffnung, Mitochondrium, Kalkwasser vor dem Schreiben mit geöffneter Quelle belegen. Pfeile des Bilanz-Kastens am Checkpoint Musterseite melden.
 
 ### Answers
 
@@ -144,17 +161,17 @@ Lernende (Klasse 5-6) bauen das Bilanz-Bild auf: Ein Blatt-Kasten bekommt Pfeile
 
 ### Tasks
 
-- [ ] Map the content as "Map the content" of skill `lernapps-explainer-design` says, and write the result under
+- [x] Map the content as "Map the content" of skill `lernapps-explainer-design` says, and write the result under
       "Content method".
-- [ ] Choose a pattern per competency as skill `lernapps-exercise-patterns` says, and add it to "Content method".
-- [ ] Add to "Content method" one line per page, as "Engagement" of skill `lernapps-explainer-design` says: the
+- [x] Choose a pattern per competency as skill `lernapps-exercise-patterns` says, and add it to "Content method".
+- [x] Add to "Content method" one line per page, as "Engagement" of skill `lernapps-explainer-design` says: the
       opening task, the change of activity, the reward, the story.
-- [ ] Add the tasks of Code, each one a piece of work that ends in a commit. First the pattern: one complete page or
+- [x] Add the tasks of Code, each one a piece of work that ends in a commit. First the pattern: one complete page or
       screen, `npx --no -- lernapps plan add --at pattern "<task>"`. Then the others, one call each:
       `npx --no -- lernapps plan add --at pages "<task>"`. Each task says what it builds and what it shows.
-- [ ] Draw a sketch of each screen, component or interactive exercise: a static SVG or image, or the steps with what
+- [x] Draw a sketch of each screen, component or interactive exercise: a static SVG or image, or the steps with what
       learners see after each. Keep the files in `.vibe/sketches/`.
-- [ ] Show the creator, short: goal, competencies by chapter, the Code tasks, the sketches, and the content method in
+- [x] Show the creator, short: goal, competencies by chapter, the Code tasks, the sketches, and the content method in
       plain words (what learners see and do, what the app cannot do). At most 2 questions.
 - [ ] **Checkpoint:** confirm the plan and the content method. Stop and wait for an explicit yes. Changes: change
       them, then ask again.
@@ -185,12 +202,20 @@ page, which a link. -->
       skill `lernapps-explainer` names for this app's content.
 - [ ] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-<!-- tasks: pattern: the one page or screen that is the pattern for the others -->
+- [ ] Bilder für die Musterseite besorgen: freie Bilder und Zeichnungen aus der Bilderliste (iNaturalist, Commons über Web-Fetch, Servier) ansehen, ins Repo mit Nachweis; Fable-Aufträge (Bilanz-Kasten Blatt, Versuchsaufbau Wasserpest, Stärkenachweis-Schema, Figuren Klasse 6b) mit Vermerk der geprüften Vorlagen. Zeigt: Bilder bei 360 und 1280 px geprüft.
+- [ ] Musterseite fotosynthese bauen (Komponente WasserpestVersuch mit Test, Bilanz-Kasten, Bau-Funktion von Blatt, Spaltöffnung, Chloroplast, Wurzelhaar, Stärkenachweis mit Sicherheitshinweis, 5 Übungen, Struktur-Funktion-Tabelle) und Prüftabelle Übung nach Antworten per Skript. Zeigt: komplette Seite mit Ziel, Einstieg, Erklärung, Merke, Übungen, Ausblick.
+<!-- tasks: pattern (2 added): the one page or screen that is the pattern for the others -->
 - [ ] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
 - [ ] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
 - [ ] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
       and wait. A change: change the pattern first.
-<!-- tasks: pages: the other pages or screens, after the pattern -->
+- [ ] Kapitel und App anlegen (app.yaml, chapter.yaml mit Selbsteinschätzung), recap-Seite das-brauchst-du (tierzelle-pflanzenzelle, pflanzenorgane, naehrstoffe), LICENSE, LICENSE-CONTENT.md, README mit Lizenzsatz, Urheber Oliver Jägle, Inhaltsleitfaden.
+- [ ] Seite zellatmung bauen: Kalkwasser-Versuch, Kasten mit umgedrehten Pfeilen, Muskelzelle und Mitochondrium (Bau, Grund, Aufgabe), 5 Übungen, Struktur-Funktion-Tabelle.
+- [ ] Seite bilanz-tag-und-nacht bauen: Komponente BilanzKasten mit Test, Messreihe Gewächshaus, Vergleich Pflanzen- und Tierzelle, Fehlvorstellung 'Pflanzen atmen nicht', 4 Übungen, Kapitelrückblick.
+- [ ] Medienübersicht und Nachweise aller Bilder (author, licence als SPDX), Glossar (Fachwörter beim ersten Vorkommen je Seite), Struktur-Funktion-Tabelle .vibe/research/struktur-funktion.md vollständig, keine leere Zelle.
+- [ ] Prüfer über die Musterseite und später über die ganze App: Lernende (page.md) und Fachprüfer (subject.md), beide mit dem Prüfauftrag aus Nachtrag 4 und der Frage aus Nachtrag 7; Funde und Änderungen in den PR; nach jeder Überarbeitung neu messen.
+- [ ] Alle Übungen per Skript durchprobieren (falsche Antworten aus der richtigen ableiten, typische Fehler paarweise unterscheidbar); Seiten bei 360 und 1280 px ansehen.
+<!-- tasks: pages (6 added): the other pages or screens, after the pattern -->
 - [ ] Update the content guide so that it describes the app as built (`app-content-matches`).
 - [ ] Run `npx --no -- lernapps check` until it passes.
 - [ ] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
