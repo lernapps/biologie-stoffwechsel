@@ -199,9 +199,9 @@ page, which a link. -->
 - [x] Fill the content guide `.agents/skills/app-content/SKILL.md` from "Notes" and "Content method": every heading,
       no "FILL IN" left. Commit it before any content.
 - [x] Load skill `lernapps-explainer`.
-- [ ] Load skill `lernapps-content-questions`. Read whole, with your file tool, each reference that "Read when" of
+- [x] Load skill `lernapps-content-questions`. Read whole, with your file tool, each reference that "Read when" of
       skill `lernapps-explainer` names for this app's content.
-- [ ] Decide whether the app needs `scope`, as "`scope`" in
+- [x] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
 - [ ] Bilder für die Musterseite besorgen: freie Bilder und Zeichnungen aus der Bilderliste (iNaturalist, Commons über Web-Fetch, Servier) ansehen, ins Repo mit Nachweis; Fable-Aufträge (Bilanz-Kasten Blatt, Versuchsaufbau Wasserpest, Stärkenachweis-Schema, Figuren Klasse 6b) mit Vermerk der geprüften Vorlagen. Zeigt: Bilder bei 360 und 1280 px geprüft.
 - [ ] Musterseite fotosynthese bauen (Komponente WasserpestVersuch mit Test, Bilanz-Kasten, Bau-Funktion von Blatt, Spaltöffnung, Chloroplast, Wurzelhaar, Stärkenachweis mit Sicherheitshinweis, 5 Übungen, Struktur-Funktion-Tabelle) und Prüftabelle Übung nach Antworten per Skript. Zeigt: komplette Seite mit Ziel, Einstieg, Erklärung, Merke, Übungen, Ausblick.

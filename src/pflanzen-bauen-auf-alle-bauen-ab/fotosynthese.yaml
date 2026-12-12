@@ -16,8 +16,8 @@ blocks:
         licence: CC-BY-SA-4.0
       - type: text
         text: |
-          Aus den Blättern der Wasserpest steigen Bläschen auf. Was ist das? Danach kannst du sagen, was ein Blatt braucht und
-          herstellt, und die Fotosynthese als Wortgleichung aufschreiben.
+          Aus den Blättern der Wasserpest steigen Bläschen auf. Was ist das? Danach kannst du die Fotosynthese als
+          Wortgleichung aufschreiben.
   - type: section
     id: einstieg
     title: Bläschen zählen
@@ -32,7 +32,7 @@ blocks:
       - type: labelled-figure
         image: images/versuch-wasserpest.svg
         alt: "Zeichnung des Versuchs. Links steht eine Lampe, ein Doppelpfeil unter ihr zeigt den Abstand zum Glas. Im Glas mit Wasser liegt ein Spross Wasserpest, darüber steht ein umgedrehter Trichter und über dessen Rohr ein umgedrehtes Reagenzglas. Aus der Pflanze steigen Bläschen auf. Marken: 1 Lampe, 2 Abstand, 3 Wasserpest, 4 Trichter, 5 Reagenzglas, 6 Gasblase."
-        caption: So misst die Klasse 6b. Das Gas steigt durch den Trichter ins Reagenzglas.
+        caption: "So misst die Klasse 6b. Gas ist leichter als Wasser und steigt auf. Der Trichter leitet die Bläschen in das umgedrehte, mit Wasser gefüllte Reagenzglas, dort sammeln sie sich."
         legend: true
         labels:
           - { marker: "1", x: 19, y: 41, text: Lampe }
@@ -46,8 +46,7 @@ blocks:
         licence: CC-BY-SA-4.0
       - type: text
         text: |
-          Jona stellt eine Lampe neben das Aquarium, Selin zählt die Bläschen einer Minute. Zähle mit: Wähle den Abstand der Lampe
-          oder schalte sie aus.
+          Jona stellt eine Lampe neben das Aquarium, Selin zählt die Bläschen einer Minute. Zähle mit.
       - type: note
         title: Zum Mitmachen, in der Klasse oder zu Hause
         blocks:
@@ -90,7 +89,7 @@ blocks:
     blocks:
       - type: text
         text: |
-          Das Blatt der Wasserpest ist wie ein Kasten: Vorne gehen Licht und Stoffe hinein, hinten kommen andere heraus.
+          Das Blatt der Wasserpest ist wie ein Kasten: Vorne gehen Licht und Stoffe hinein, hinten kommen andere heraus. Es ist flach und dünn, denn so trifft viel Licht auf viel Fläche.
       - type: definition
         term: Kohlenstoffdioxid
         explanation: Ein Gas ohne Farbe. Es steckt in der Luft und gelöst im Wasser.
@@ -118,7 +117,7 @@ blocks:
         text: |
           - **Licht** liefert Energie. Das **Blattgrün** fängt sie ein. Es nimmt rotes und blaues Licht auf und wirft grünes
             zurück, darum sind Blätter grün. *Warum so?* Ohne Farbstoff bliebe das Licht ungenutzt.
-          - **Wasser** nimmt die Pflanze mit der Wurzel auf, die Wasserpest ringsum. Mineralstoffe darin braucht sie nur wenig,
+          - **Wasser** nimmt die Pflanze mit den feinen Wurzelhaaren auf, die Wasserpest ringsum. Viele Haare haben viel Fläche. Mineralstoffe darin braucht sie nur wenig,
             sie sind keine Nahrung.
           - **Kohlenstoffdioxid** ist ein Gas aus Luft und Wasser.
           - **Traubenzucker** kommt heraus, Nahrung und Baustoff der Pflanze. Die Energie des Lichts steckt jetzt im Zucker.
