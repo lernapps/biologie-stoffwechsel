@@ -51,9 +51,7 @@ Bilanz-Bild: `bilanz-kasten-blatt.svg` und `bilanz-kasten-zelle.svg` (Kasten mit
 
 ## Sources
 
-Lernlandkarte, KMK 2024, Klexikon "Photosynthese" und "Atmung" (CC BY-SA 4.0; Fehler dort nicht übernommen: "Chlorophyll
-spaltet CO2", "Pflanzen brauchen Sauerstoff gar nicht"). Weitere Fachquellen werden vor dem Schreiben geöffnet und hier
-ergänzt.
+Lernlandkarte, KMK 2024, Klexikon "Photosynthese" und "Atmung" (CC BY-SA 4.0; Fehler dort nicht übernommen: "Chlorophyll spaltet CO2", "Pflanzen brauchen Sauerstoff gar nicht"). Fachaussagen mit zwei geöffneten Quellen: Lernhelfer (Laubblätter, Atembewegungen, Pflanzenzelle und Tierzelle, Mitochondrien), Studyflix (Blattaufbau), Klett Natura (Spaltöffnungen, Chloroplasten, Experimentesammlung Wasserpest, Lehrerband), chemie.de (Kalkwasserprobe, Glimmspanprobe), Schulministerium NRW (Gefährdungsbeurteilung Kalkwasser: reizt Haut und Augen, H318, Schutzbrille), wissen.de (Blätter grün: rotes und blaues Licht aufgenommen). Wikipedia (Wasserpest, Chloroplast, Mitochondrium, Spaltöffnung, Atmung, Kalkwasser) nur als zweite Stimme. Atemluft: Lernhelfer nennt 0,03 % CO₂ in der Einatemluft, Wikipedia 0,04 %; die App sagt "etwa 0,04". Chloroplast: Klett 2 bis 8 µm, Wikipedia 4 bis 8 µm; die App sagt "etwa 5 µm". Nicht belegt, darum vorsichtig formuliert: Gasrichtung an der Spaltöffnung ("im Licht"), Zellatmung "in den Zellen von Tieren und Pflanzen". Lehrplan nicht geöffnet.
 
 ## Adding a chapter or round
 
