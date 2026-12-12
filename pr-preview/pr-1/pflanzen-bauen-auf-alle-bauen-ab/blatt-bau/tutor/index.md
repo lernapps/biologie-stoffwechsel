@@ -50,7 +50,7 @@ Blattes sagen, wie sie gebaut sind und wozu.
 
 Bild: Mikrofoto von Zellen eines Wasserpest-Blattes in einem runden Bildfeld. Die Zellen sind lang und liegen in Reihen. In ihnen liegen viele kleine grüne Körperchen. Bildunterschrift: Zellen aus einem Blatt der Wasserpest unter dem Mikroskop.
 
-Die grünen Punkte sind **Chloroplasten**. Schau, wie viele in einer Zelle liegen. Ein Chloroplast ist etwa 5 µm groß, die
+Das Blatt der Wasserpest ist sehr dünn. Die grünen Punkte sind **Chloroplasten**. Schau, wie viele in einer Zelle liegen. Ein Chloroplast ist etwa 5 µm groß, die
 Zelle ist viel größer.
 
 Bild: Eine Größenleiste mit vier Abschnitten: Zentimeter (orange), Millimeter (blau), Mikrometer (violett, hervorgehoben, mit Zeiger darüber) und, blass gestrichelt, Nanometer (grün). Bildunterschrift: Die Größenleiste. Ein Chloroplast steht beim Mikrometer (µm), einem Tausendstel Millimeter.
@@ -63,13 +63,13 @@ Bild: Eine Größenleiste mit vier Abschnitten: Zentimeter (orange), Millimeter 
 
 ### Vier Teile des Blattes
 
-Bild: Querschnitt durch ein Blatt. Oben liegt die dünne obere Haut mit Wachsschicht, darunter das Palisadengewebe aus langen, schmalen grünen Zellen mit vielen Chloroplasten. Darunter liegt lockeres Schwammgewebe mit Lufträumen, mittendrin ein Leitbündel. Unten liegt die untere Haut mit einer Spaltöffnung. Bildunterschrift: Das Blatt im Querschnitt, stark vergrößert. Sonne und Wellenpfeile zeigen das Licht von oben. Beschriftungen: 1 Obere Haut, 2 Palisadengewebe, 3 Leitbündel, 4 Chloroplast
+Bild: Querschnitt durch ein Blatt. Oben liegt die dünne obere Haut mit Wachsschicht, darunter das Palisadengewebe aus langen, schmalen grünen Zellen mit vielen Chloroplasten. Darunter liegt lockeres Schwammgewebe mit Lufträumen, mittendrin ein Leitbündel. Unten liegt die untere Haut mit einer Spaltöffnung. Bildunterschrift: Querschnitt durch das Blatt einer Landpflanze, stark vergrößert. Sonne und Wellenpfeile zeigen das Licht von oben. Beschriftungen: 1 Obere Haut, 2 Palisadengewebe, 3 Leitbündel, 4 Chloroplast
 
 - **Obere Haut:** flache, durchsichtige Zellen mit dünner Wachsschicht. Sie lässt Licht durch und schützt vor
   Austrocknen. *Warum so?* Wäre sie undurchsichtig, käme kein Licht zu den Zellen darunter.
 - **Palisadengewebe:** lange, schmale Zellen dicht an dicht wie Zaunpfähle, voller Chloroplasten. Hier entsteht der
   meiste Traubenzucker. *Warum so?* Dort kommt das meiste Licht an, und viele Chloroplasten fangen viel davon ein.
-- **Chloroplast:** ein grünes Körperchen mit Blattgrün. Er fängt Licht ein und baut Traubenzucker.
+- **Chloroplast:** ein grünes Körperchen. In ihm sitzt das Blattgrün. Er fängt Licht ein und baut Traubenzucker.
 - **Leitbündel:** die Adern des Blattes, feine Röhrchen. Sie bringen Wasser zu den Zellen und führen Zucker ab.
   *Warum so?* Röhrchen leiten schnell, und jede Zelle liegt nah an einer Ader.
 
@@ -85,7 +85,7 @@ Die Chloroplasten im Palisadengewebe fangen das Licht ein. Das Leitbündel bring
 
 - Aufgabe `jonas-satz` (unten)
 
-- Aufgabe `querschnitt-mia` (unten)
+- Aufgabe `tinte` (unten)
 
 - Aufgabe `blattader` (unten)
 
@@ -118,17 +118,17 @@ der nächsten Seite.
 - Erklärung: Bau und Aufgabe passen zusammen. Die Haut lässt das Licht durch, die Zellen darunter nutzen es.
 - Link: [../?via=tutor#jonas-satz](../?via=tutor#jonas-satz)
 
-### Aufgabe querschnitt-mia
+### Aufgabe tinte
 
-- Aufgabe: Mia sieht im Mikroskop einen Blattquerschnitt. Unter der oberen Haut liegen lange, schmale Zellen dicht an dicht. Weiter unten liegen rundliche Zellen locker. Wo erwartet sie mehr Chloroplasten pro Zelle?
+- Aufgabe: Mia stellt ein weißes Blatt in Wasser mit roter Tinte. Nach einigen Stunden sind nur die Adern des Blattes rot, die Flächen dazwischen noch weiß. Was zeigt das?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ In den langen, schmalen Zellen oben, dort kommt das meiste Licht an. – Das ist das Palisadengewebe. Es liegt gleich unter der Haut und fängt das meiste Licht ein.
-  - ✗ In den rundlichen Zellen unten, denn dort ist mehr Platz für sie. – Platz allein macht keine Chloroplasten. Sie sitzen dort, wo Licht ankommt.
-  - ✗ In beiden gleich viele, denn alle Blattzellen sind grün und gleich gebaut. – Unten kommt weniger Licht an. Dort braucht die Pflanze weniger Chloroplasten.
-- Lösung: In den langen, schmalen Zellen oben, dort kommt das meiste Licht an.
-- Erklärung: Wo das meiste Licht ankommt, sitzen die meisten Chloroplasten.
-- Link: [../?via=tutor#querschnitt-mia](../?via=tutor#querschnitt-mia)
+  - ✓ Die Adern leiten das Wasser durch das Blatt. – Die feinen Röhrchen der Adern bringen das gefärbte Wasser, die Fläche wird später erreicht.
+  - ✗ Die Chloroplasten ziehen die Tinte an. – Das Blatt ist weiß, es hat kaum Chloroplasten. Die Farbe folgt dem Wasser.
+  - ✗ Die obere Haut nimmt die Tinte als Nahrung auf. – Tinte ist keine Nahrung. Die Haut schützt das Blatt, sie leitet nichts.
+- Lösung: Die Adern leiten das Wasser durch das Blatt.
+- Erklärung: Die Röhrchen in den Adern leiten Wasser zu den Zellen.
+- Link: [../?via=tutor#tinte](../?via=tutor#tinte)
 
 ### Aufgabe blattader
 

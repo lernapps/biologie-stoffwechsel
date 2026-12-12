@@ -64,7 +64,7 @@ nahem und fernem Abstand je eine Minute.
 - Die **Kontrolle** ist der abgedunkelte Ansatz (Karton darüber).
 - Das **Ergebnis** hältst du in einer Tabelle fest.
 
-Die Lehrkraft prüft das Gas mit einem glimmenden Holzspan: Er flammt auf, ein Zeichen für Sauerstoff. Halte den
+Die Lehrkraft prüft das Gas nach einem Tag mit einem glimmenden Holzspan: Er flammt auf, ein Zeichen für Sauerstoff. Halte den
 Stecker trocken. Wasserpest gehört in den Hausmüll, nie in einen Teich.
 
 Interaktiv: Ein Messgerät für die Wasserpest. Die Messreihe der Klasse 6b, Bläschen in einer Minute: - Lampe 10 cm entfernt: 30 - Lampe 20 cm entfernt: 16 - Lampe 40 cm entfernt: 8 - Lampe 80 cm entfernt: 5 - Lampe aus, abgedunkelt: 0
@@ -176,7 +176,7 @@ Wo sitzt das Blattgrün, und wie ist ein flaches Blatt von innen gebaut? Das sie
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Genauso viele Bläschen wie vorher, denn Licht und Wasser sind da. – Ein Pfeil fehlt jetzt im Kasten.
-  - ✓ Kaum Bläschen, denn im Wasser fehlt jetzt das Kohlenstoffdioxid. – Ohne Kohlenstoffdioxid kann das Blatt nur wenig Zucker herstellen.
+  - ✓ Kaum Bläschen, denn im Wasser fehlt jetzt das Kohlenstoffdioxid. – Fast kein Kohlenstoffdioxid, also fast keine Fotosynthese.
   - ✗ Mehr Bläschen, denn im abgekochten Wasser wird die Pflanze nicht gestört. – Es fehlt ein Stoff, den das Blatt braucht.
   - ✗ Keine Bläschen, denn die Pflanze ist im abgekochten Wasser abgestorben. – Das Wasser ist abgekühlt, die Pflanze lebt.
 - Lösung: Kaum Bläschen, denn im Wasser fehlt jetzt das Kohlenstoffdioxid.

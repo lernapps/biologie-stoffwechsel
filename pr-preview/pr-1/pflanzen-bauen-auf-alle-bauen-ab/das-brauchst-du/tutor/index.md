@@ -51,6 +51,6 @@ Kannst du das schon? Dann geht es gleich los. Wenn nicht, lies die kurzen Hinwei
   Aufgaben im Körper nennen. Traubenzucker gehört zu den Kohlenhydraten und liefert Energie.
 
 Kurztest: Mia sieht im Blatt der Wasserpest viele grüne Körperchen, in einer Zwiebelhaut aber keine. Was erklärt das?
-- Zwiebelzellen sind keine Pflanzenzellen.: Die Zwiebel ist eine Pflanze. Ihre Zellen haben Zellwand und Zellkern wie andere Pflanzenzellen.
-- Die Zwiebel wächst im Dunkeln der Erde, dort bilden sich keine Chloroplasten. ✓: Chloroplasten fangen Licht ein, darum bilden sie sich dort, wo Licht hinkommt.
+- Zwiebelzellen sind nur Zellen einer Pflanze, die gar keinen Zellkern haben.: Die Zwiebel ist eine Pflanze. Ihre Zellen haben Zellwand und Zellkern wie andere Pflanzenzellen.
+- Die Zwiebelhaut ist eine Hautschicht und fängt kein Licht ein. ✓: Chloroplasten fangen Licht ein. Sie sitzen in Zellen, die Licht nutzen, nicht in einer Hautschicht.
 - Die Zellen der Zwiebelhaut sind abgestorben.: Fehlende Chloroplasten sagen nichts darüber, ob eine Zelle lebt.
