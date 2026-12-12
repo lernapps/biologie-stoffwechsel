@@ -46,20 +46,21 @@ blocks:
         licence: CC-BY-SA-4.0
       - type: text
         text: |
-          Jona stellt eine Lampe neben das Aquarium, Selin zählt die Bläschen einer Minute. Je näher die Lampe steht, desto mehr Licht kommt an. Zähle mit.
+          Jona stellt eine Lampe neben das Aquarium, Selin zählt die Bläschen einer Minute.
       - type: note
         title: Zum Mitmachen, in der Klasse oder zu Hause
         blocks:
           - type: text
             text: |
-              Du brauchst Leitungswasser, Wasserpest (Zoohandel) und eine LED-Lampe, die das Wasser kaum wärmt. Zähle bei
-              nahem und fernem Abstand je eine Minute. Die **Vermutung** sagt, was du glaubst. Die **Kontrolle** ist der
-              abgedunkelte Ansatz (Karton darüber). Das **Ergebnis** hältst du in einer Tabelle fest. Die Lehrkraft prüft das Gas
-              mit einem glimmenden Holzspan: Er flammt auf. Halte den Stecker trocken. Wasserpest gehört in den Hausmüll, nie in
-              einen Teich.
-          - type: definition
-            term: Variable
-            explanation: Das, was du bei einem Versuch änderst. Alles andere bleibt gleich.
+              Du brauchst Leitungswasser, Wasserpest und eine LED-Lampe, die das Wasser kaum wärmt. Zähle bei
+              nahem und fernem Abstand je eine Minute.
+
+              - Die **Vermutung** sagt, was du glaubst.
+              - Die **Kontrolle** ist der abgedunkelte Ansatz (Karton darüber).
+              - Das **Ergebnis** hältst du in einer Tabelle fest.
+
+              Die Lehrkraft prüft das Gas mit einem glimmenden Holzspan: Er flammt auf, ein Zeichen für Sauerstoff. Halte den
+              Stecker trocken. Wasserpest gehört in den Hausmüll, nie in einen Teich.
       - type: vue-component
         component: WasserpestVersuch
         props:
@@ -67,7 +68,7 @@ blocks:
           titel: Wasserpest im Licht
           lampeLabel: Wo steht die Lampe?
           abstandText: "{n} cm entfernt"
-          dunkelText: Lampe aus
+          dunkelText: Lampe aus, abgedunkelt
           zaehlenText: Eine Minute zählen
           ergebnisText: "In einer Minute steigen {n} Bläschen auf."
           startText: Wähle die Lampe und zähle eine Minute lang.
@@ -82,14 +83,14 @@ blocks:
           - Lampe 20 cm entfernt: 16
           - Lampe 40 cm entfernt: 8
           - Lampe 80 cm entfernt: 5
-          - Lampe aus: 0
+          - Lampe aus, abgedunkelt: 0
   - type: section
     id: erklaerung
     title: Was hineingeht und was herauskommt
     blocks:
       - type: text
         text: |
-          Das Blatt der Wasserpest ist wie ein Kasten: Links gehen Licht und Stoffe hinein, rechts kommen andere heraus. Es ist flach und dünn, denn so trifft viel Licht auf viel Fläche.
+          Das Blatt ist wie ein Kasten: Links gehen Licht und Stoffe hinein, rechts kommen andere heraus. Es ist flach und dünn, denn so trifft viel Licht auf viel Fläche.
       - type: definition
         term: Kohlenstoffdioxid
         explanation: Ein Gas ohne Farbe. Es steckt in der Luft und gelöst im Wasser.
@@ -115,16 +116,16 @@ blocks:
         licence: CC-BY-SA-4.0
       - type: text
         text: |
-          - **Licht** liefert Energie. Das **Blattgrün** fängt sie ein. Es nimmt rotes und blaues Licht auf und wirft grünes
+          - **Licht** liefert Energie. Je näher die Lampe, desto mehr Licht kommt an. Das **Blattgrün** fängt es ein. Es nimmt rotes und blaues Licht auf und wirft grünes
             zurück, darum sind Blätter grün. *Warum so?* Ohne Farbstoff bliebe das Licht ungenutzt.
           - **Wasser** nimmt eine Landpflanze mit vielen feinen Wurzelhaaren auf, die zusammen viel Fläche haben. Die Wasserpest ist
-            von Wasser umgeben. Mineralstoffe darin braucht sie nur in kleinen Mengen. Zucker ist ihre Nahrung.
+            von Wasser umgeben. Mineralstoffe (Salze im Wasser) braucht sie nur in kleinen Mengen.
           - **Kohlenstoffdioxid** ist ein Gas.
           - **Traubenzucker** kommt heraus, Nahrung und Baustoff der Pflanze. Die Energie des Lichts steckt jetzt im Zucker.
           - **Sauerstoff** kommt auch heraus: die Bläschen. Im Dunkeln fehlt das Licht, darum steigt nichts auf.
       - type: definition
         term: Blattgrün
-        explanation: Der grüne Farbstoff im Blatt. Er fängt das Licht ein.
+        explanation: Der grüne Farbstoff im Blatt. Er steckt in den Chloroplasten und fängt das Licht ein.
   - type: section
     id: merke
     title: Merke
@@ -134,7 +135,7 @@ blocks:
         blocks:
           - type: definition
             term: Fotosynthese
-            explanation: So heißt der Vorgang im Blatt. Foto heißt Licht, Synthese heißt Zusammensetzen.
+            explanation: So heißt der Vorgang im Blatt. Seine Wortgleichung zeigt mit Wörtern und einem Pfeil, was hineingeht und was herauskommt.
           - type: text
             text: |
               **Kohlenstoffdioxid + Wasser**
@@ -150,7 +151,7 @@ blocks:
         id: kasten-benennen
         text: Ordne jedem Pfeil des Kastens Blatt zu, was hineingeht oder herauskommt.
         pairsFrom: material
-        distractors: [Stickstoff]
+        distractors: [Stickstoff, Wärme, Mineralstoffe]
         material:
           - type: labelled-figure
             image: images/bilanz-kasten-blatt.svg
@@ -165,7 +166,7 @@ blocks:
             source: eigene Zeichnung
             author: Oliver Jägle
             licence: CC-BY-SA-4.0
-        explanation: Hinein gehen Licht, Wasser und Kohlenstoffdioxid, heraus kommen Traubenzucker und Sauerstoff.
+        explanation: Links gehen Licht, Wasser und Kohlenstoffdioxid hinein.
       - type: single-choice
         id: messreihe-gruppe-2
         text: "Die Gruppe 2 hat andere Wasserpest und eine andere Lampe. Sie misst diese Reihe. Was folgt aus den Zahlen?"
@@ -212,7 +213,7 @@ blocks:
         explanation: Man ändert nur eine Sache. Dann zeigt das Ergebnis, woran es liegt.
       - type: single-choice
         id: folien
-        text: "Drei gleiche Gläser mit Wasserpest stehen im selben Abstand vor gleich hellen Lampen. Vor Lampe 1 hängt eine grüne Folie, vor Lampe 2 eine rote, vor Lampe 3 eine blaue. Jede Folie lässt nur Licht ihrer Farbe durch. In welchem Glas steigen die wenigsten Bläschen auf?"
+        text: "Drei gleiche Gläser mit Wasserpest stehen gleich weit vor gleich hellen Lampen. Vor jeder Lampe hängt eine Folie: grün, rot oder blau. Sie lässt nur Licht ihrer Farbe durch. In welchem Glas steigen die wenigsten Bläschen auf?"
         options:
           - text: "Im Glas mit roter Folie, denn rotes Licht ist das Licht der Wärme, nicht der Pflanzen."
             correct: false
@@ -228,22 +229,39 @@ blocks:
             info: "Grünes Licht nimmt das Blattgrün kaum auf."
         explanation: Das Blattgrün nimmt rotes und blaues Licht auf und wirft grünes zurück.
       - type: single-choice
-        id: zwei-aquarien
-        text: "Zwei Aquarien haben nur Sand, keinen Dünger, und gleiche Wasserpest. Aquarium A steht im Licht, Aquarium B im Dunkeln. Was erwartest du nach vier Wochen?"
+        id: abgekocht
+        text: "Selin füllt ein Glas mit abgekochtem Wasser, aus dem die gelösten Gase entwichen sind. Sie hängt Wasserpest hinein und stellt die Lampe nah daneben. Was zählt sie?"
         options:
-          - text: "Beide wachsen gleich, denn die Nahrung der Wasserpest kommt aus dem Sand."
+          - text: "Genauso viele Bläschen wie vorher, denn Licht und Wasser sind da."
             correct: false
-            info: "Sand liefert keine Nahrung."
-          - text: "A bildet neue Sprosse, B kaum, denn B stellt keinen Zucker her."
+            info: "Ein Pfeil fehlt jetzt im Kasten."
+          - text: "Kaum Bläschen, denn im Wasser fehlt Kohlenstoffdioxid."
             correct: true
-            info: "Ohne Licht entsteht kein Zucker."
-          - text: "B wächst stärker, denn im Dunkeln nimmt die Pflanze mehr Mineralstoffe auf."
+            info: "Ohne Kohlenstoffdioxid kann das Blatt nur wenig Zucker herstellen."
+          - text: "Mehr Bläschen, denn im abgekochten Wasser wird die Pflanze nicht gestört."
             correct: false
-            info: "Mineralstoffe ersetzen den Zucker nicht."
-          - text: "Beide wachsen gleich, denn die Mineralstoffe im Wasser sind ihre Nahrung."
+            info: "Es fehlt ein Stoff, den das Blatt braucht."
+          - text: "Keine Bläschen, denn die Pflanze ist im abgekochten Wasser abgestorben."
             correct: false
-            info: "Mineralstoffe sind keine Nahrung."
-        explanation: Pflanzen stellen ihre Nahrung mit Licht selbst her.
+            info: "Das Wasser ist abgekühlt, die Pflanze lebt."
+        explanation: Fehlt ein Pfeil im Kasten, läuft die Fotosynthese nicht richtig.
+      - type: single-choice
+        id: gleichung
+        text: "Welche Wortgleichung gehört zur Fotosynthese?"
+        options:
+          - text: "Sauerstoff + Wasser → Traubenzucker + Kohlenstoffdioxid"
+            correct: false
+            info: "Die Gase sind vertauscht."
+          - text: "Traubenzucker + Sauerstoff → Kohlenstoffdioxid + Wasser"
+            correct: false
+            info: "Das ist die andere Richtung."
+          - text: "Kohlenstoffdioxid + Wasser → Traubenzucker + Sauerstoff"
+            correct: true
+            info: "Mit Licht und Blattgrün."
+          - text: "Wasser + Traubenzucker → Kohlenstoffdioxid + Sauerstoff"
+            correct: false
+            info: "Traubenzucker kommt heraus."
+        explanation: Hinein gehen zwei Stoffe, heraus kommen zwei.
   - type: section
     id: ausblick
     title: Wie geht es weiter?
