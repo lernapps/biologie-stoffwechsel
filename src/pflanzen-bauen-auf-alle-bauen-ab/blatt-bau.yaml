@@ -1,0 +1,166 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das Blatt von innen
+description: "Obere Haut, Palisadengewebe, Chloroplast und Leitbündel benennen und erklären, wie ihr Bau zu ihrer Aufgabe bei der Fotosynthese passt."
+competencies: [fotosynthese]
+blocks:
+  - type: section
+    id: ziel
+    title: Wo sitzt das Blattgrün?
+    blocks:
+      - type: text
+        text: |
+          Ein Blatt ist flach und dünn, und doch bekommt jede Zelle Licht und Wasser. Danach kannst du von vier Teilen des
+          Blattes sagen, wie sie gebaut sind und wozu.
+  - type: section
+    id: einstieg
+    title: Zellen im Blatt
+    blocks:
+      - type: figure
+        image: images/elodea-zellen.jpg
+        alt: "Mikrofoto von Zellen eines Wasserpest-Blattes in einem runden Bildfeld. Die Zellen sind lang und liegen in Reihen. In ihnen liegen viele kleine grüne Körperchen."
+        caption: Zellen aus einem Blatt der Wasserpest unter dem Mikroskop.
+        source: https://commons.wikimedia.org/wiki/File:Elodea_cells_under_microscope.jpg (Foto von ~delta, zugeschnitten und verkleinert)
+        author: ~delta
+        licence: CC-BY-SA-4.0
+      - type: text
+        text: |
+          Das Blatt der Wasserpest ist sehr dünn. Die grünen Punkte sind **Chloroplasten**. Schau, wie viele in einer Zelle liegen. Ein Chloroplast ist etwa 5 µm groß, die
+          Zelle ist viel größer.
+      - type: figure
+        image: images/zoom-leiste-um.svg
+        alt: "Eine Größenleiste mit vier Abschnitten: Zentimeter (orange), Millimeter (blau), Mikrometer (violett, hervorgehoben, mit Zeiger darüber) und, blass gestrichelt, Nanometer (grün)."
+        caption: "Die Größenleiste. Ein Chloroplast steht beim Mikrometer (µm), einem Tausendstel Millimeter."
+        source: eigene Zeichnung (aus lernapps/biologie-zelle)
+        author: Oliver Jägle
+        licence: CC-BY-SA-4.0
+      - type: definition
+        term: Palisadengewebe
+        explanation: Schicht langer Zellen unter der oberen Haut, voller Chloroplasten.
+      - type: definition
+        term: Leitbündel
+        explanation: Bündel feiner Röhrchen in den Blattadern.
+      - type: definition
+        term: Chloroplast
+        explanation: Grünes Körperchen in Pflanzenzellen. In ihm sitzt das Blattgrün.
+  - type: section
+    id: erklaerung
+    title: Vier Teile des Blattes
+    blocks:
+      - type: labelled-figure
+        image: images/blatt-querschnitt.svg
+        alt: "Querschnitt durch ein Blatt. Oben liegt die dünne obere Haut mit Wachsschicht, darunter das Palisadengewebe aus langen, schmalen grünen Zellen mit vielen Chloroplasten. Darunter liegt lockeres Schwammgewebe mit Lufträumen, mittendrin ein Leitbündel. Unten liegt die untere Haut mit einer Spaltöffnung."
+        caption: "Querschnitt durch das Blatt einer Landpflanze, stark vergrößert. Sonne und Wellenpfeile zeigen das Licht von oben."
+        legend: true
+        labels:
+          - { marker: "1", x: 20, y: 23.6, text: Obere Haut }
+          - { marker: "2", x: 72, y: 38.2, text: Palisadengewebe }
+          - { marker: "3", x: 35, y: 55.6, text: Leitbündel }
+          - { marker: "4", x: 50.6, y: 32.9, text: Chloroplast }
+        source: eigene Zeichnung
+        author: Oliver Jägle
+        licence: CC-BY-SA-4.0
+      - type: text
+        text: |
+          - **Obere Haut:** flache, durchsichtige Zellen mit dünner Wachsschicht. Sie lässt Licht durch und schützt vor
+            Austrocknen. *Warum so?* Wäre sie undurchsichtig, käme kein Licht zu den Zellen darunter.
+          - **Palisadengewebe:** lange, schmale Zellen dicht an dicht wie Zaunpfähle, voller Chloroplasten. Hier entsteht der
+            meiste Traubenzucker. *Warum so?* Dort kommt das meiste Licht an, und viele Chloroplasten fangen viel davon ein.
+          - **Chloroplast:** ein grünes Körperchen. In ihm sitzt das Blattgrün. Er fängt Licht ein und baut Traubenzucker. *Warum so?* Viele Chloroplasten in einer Zelle fangen mehr Licht ein als wenige.
+          - **Leitbündel:** die Adern des Blattes, feine Röhrchen. Sie bringen Wasser zu den Zellen und führen Zucker ab.
+            *Warum so?* Röhrchen leiten schnell, und jede Zelle liegt nah an einer Ader.
+  - type: section
+    id: merke
+    title: Merke
+    blocks:
+      - type: note
+        title: Bau und Aufgabe
+        blocks:
+          - type: text
+            text: |
+              Die Chloroplasten im Palisadengewebe fangen das Licht ein. Das Leitbündel bringt Wasser und führt Zucker ab.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: matching
+        id: blatt-benennen
+        text: Ordne jedem Teil im Querschnitt seinen Namen zu.
+        pairsFrom: material
+        distractors: [Wurzelhaar]
+        material:
+          - type: labelled-figure
+            image: images/blatt-querschnitt.svg
+            alt: "Querschnitt durch ein Blatt mit vier Nummern: 1 dünne Schicht ganz oben, 2 Schicht langer grüner Zellen darunter, 3 Bündel feiner Röhrchen in der Mitte, 4 grünes Körperchen in einer langen Zelle."
+            legend: false
+            labels:
+              - { marker: "1", x: 20, y: 23.6, text: Obere Haut }
+              - { marker: "2", x: 72, y: 38.2, text: Palisadengewebe }
+              - { marker: "3", x: 35, y: 55.6, text: Leitbündel }
+              - { marker: "4", x: 50.6, y: 32.9, text: Chloroplast }
+            source: eigene Zeichnung
+            author: Oliver Jägle
+            licence: CC-BY-SA-4.0
+        explanation: Die dünne Haut liegt oben, darunter die langen Zellen mit den Chloroplasten.
+      - type: single-choice
+        id: jonas-satz
+        text: "Jona sagt: Die obere Haut hat die meisten Chloroplasten, denn sie bekommt das meiste Licht. Was stimmt an dem Satz nicht?"
+        options:
+          - text: "Nichts, denn wo das meiste Licht ist, muss das meiste Blattgrün sein."
+            correct: false
+            info: "Das Licht muss erst durch die Haut. Die Zellen darunter fangen es ein."
+          - text: "Die Haut lässt das Licht durch. Die Chloroplasten sitzen darunter."
+            correct: true
+            info: "Durchsichtig sein ist ihre Aufgabe. Das Licht soll bei den Chloroplasten ankommen."
+          - text: "Die Chloroplasten liegen nur in den Adern des Blattes."
+            correct: false
+            info: "Die Adern leiten Wasser. Die Chloroplasten sitzen in den Zellen des Gewebes."
+        explanation: Bau und Aufgabe passen zusammen. Die Haut lässt das Licht durch, die Zellen darunter nutzen es.
+      - type: single-choice
+        id: tinte
+        text: "Mia stellt ein weißes Blatt in Wasser mit roter Tinte. Nach einigen Stunden sind nur die Adern des Blattes rot, die Flächen dazwischen noch weiß. Was zeigt das?"
+        options:
+          - text: "Die Adern leiten das Wasser durch das Blatt."
+            correct: true
+            info: "Die feinen Röhrchen der Adern bringen das gefärbte Wasser, die Fläche wird später erreicht."
+          - text: "Die Chloroplasten ziehen die Tinte an."
+            correct: false
+            info: "Das Blatt ist weiß, es hat kaum Chloroplasten. Die Farbe folgt dem Wasser."
+          - text: "Die obere Haut nimmt die Tinte als Nahrung auf."
+            correct: false
+            info: "Tinte ist keine Nahrung. Die Haut schützt das Blatt, sie leitet nichts."
+        explanation: Die Röhrchen in den Adern leiten Wasser zu den Zellen.
+      - type: single-choice
+        id: blattader
+        text: "Ein Käfer frisst eine Blattader quer durch. Die Blattspitze hinter der Stelle wird welk, der Rest des Blattes bleibt frisch. Was erklärt das?"
+        options:
+          - text: "Die Chloroplasten in der Spitze sind aufgebraucht."
+            correct: false
+            info: "Chloroplasten werden nicht aufgebraucht. Ihnen fehlt hier das Wasser."
+          - text: "Die obere Haut ist an der Stelle verletzt und lässt kein Licht mehr durch."
+            correct: false
+            info: "Dann würde die ganze Fläche um die Wunde leiden, nicht die Spitze hinter der Ader."
+          - text: "Durch die Ader kommt kein Wasser mehr bis in die Spitze."
+            correct: true
+            info: "Die Röhrchen der Ader bringen das Wasser. Sie sind an der Stelle durchtrennt."
+        explanation: Wer eine Leitung durchtrennt, kappt die Versorgung dahinter.
+      - type: number
+        id: chloroplasten-pro-zelle
+        text: "Ein Chloroplast ist etwa 5 µm groß. Eine Palisadenzelle ist, sagen wir, 60 µm lang. Wie viele Chloroplasten passen höchstens hintereinander in sie? Tippe die Zahl."
+        answer: 12
+        tolerance: 0
+        mistakes:
+          - { answer: 60, message: "Das ist die Länge der Zelle in µm, nicht die Anzahl." }
+          - { answer: 5, message: "Das ist die Größe eines Chloroplasten in µm, nicht die Anzahl." }
+        hint: "Wie oft passen 5 µm in 60 µm?"
+        explanation: "60 : 5 = 12 Chloroplasten in einer Reihe. Es liegen viel mehr in der Zelle, denn sie liegen auch nebeneinander."
+  - type: section
+    id: ausblick
+    title: Wie geht es weiter?
+    blocks:
+      - type: note
+        title: Als Nächstes
+        blocks:
+          - type: text
+            text: |
+              Unten im Blatt liegen noch Schwammgewebe und Spaltöffnungen. Wie kommt das Kohlenstoffdioxid hinein? Das siehst du auf
+              der nächsten Seite.

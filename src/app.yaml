@@ -1,0 +1,11 @@
+# yaml-language-server: $schema=../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+format: 2
+strand: biologie/zellen
+title: "Stoffe und Energie in der Zelle"
+intro: |
+  In der Klasse 6b hält die Biologielehrerin Frau Berg Wasserpest in einem Aquarium. Jona, Selin und Mia, alle elf Jahre
+  alt, sehen kleine Bläschen aufsteigen. Du findest mit ihnen heraus, was die Bläschen sind, was ein Blatt aus Licht,
+  Wasser und Kohlenstoffdioxid macht und wie Zellen daraus Energie gewinnen. Mit einem Kasten und Pfeilen hältst du fest, was
+  hineingeht und was herauskommt.
+languages: [de]
+chapters: [pflanzen-bauen-auf-alle-bauen-ab]
