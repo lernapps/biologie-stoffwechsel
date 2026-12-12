@@ -89,6 +89,8 @@ Fotosynthese baut Traubenzucker auf, die Zellatmung baut ihn ab. Die Pfeile des 
 
 - Aufgabe `see-im-winter` (unten)
 
+- Aufgabe `meise-kette` (unten)
+
 ### Das hast du geschafft
 
 **Merke: Rückblick auf das Kapitel**
@@ -140,3 +142,15 @@ Mitochondrium gebaut sind und wozu.
 - Lösung: Ohne Licht bilden Wasserpflanzen keinen Sauerstoff, doch alle verbrauchen ihn weiter.
 - Erklärung: Ohne Licht ruht die Fotosynthese, während die Zellatmung weiter Sauerstoff verbraucht.
 - Link: [../?via=tutor#see-im-winter](../?via=tutor#see-im-winter)
+
+### Aufgabe meise-kette
+
+- Aufgabe: Eine Meise frisst Raupen. Die Raupen fressen Kohlblätter. Wenn du der Kette bis zum Anfang folgst: Wovon lebt die Meise am Ende?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Von den Mineralstoffen in der Erde, die der Kohl aufgenommen hat. – Mineralstoffe liefern keine Energie. Die Energie kommt vom Licht.
+  - ✗ Vom Kohlenstoffdioxid, das die Meise einatmet und in Zucker umbaut. – Tiere können Kohlenstoffdioxid nicht in Zucker umbauen. Das können nur Erzeuger.
+  - ✓ Von der Energie des Lichts, die der Kohl als Zucker gespeichert hat. – Der Kohl hat Licht in Zucker umgewandelt. Die Raupe frisst ihn, die Meise frisst die Raupe.
+- Lösung: Von der Energie des Lichts, die der Kohl als Zucker gespeichert hat.
+- Erklärung: Die Kette beginnt bei einem Erzeuger. Der Kohl ist der Erzeuger, Raupe und Meise sind Verbraucher.
+- Link: [../?via=tutor#meise-kette](../?via=tutor#meise-kette)
