@@ -1,0 +1,176 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Zellatmung
+description: "Die Zellatmung als Wortgleichung angeben und erklären, wozu Zellen Sauerstoff und Nährstoffe brauchen."
+competencies: [zellatmung]
+blocks:
+  - type: section
+    id: ziel
+    title: Wohin geht der Sauerstoff?
+    blocks:
+      - type: text
+        text: |
+          Du atmest Sauerstoff ein und Kohlenstoffdioxid aus. Was passiert mit dem Sauerstoff in deinem Körper? Danach kannst du
+          die Zellatmung als Wortgleichung aufschreiben und sagen, wozu Zellen Sauerstoff und Nährstoffe brauchen.
+  - type: section
+    id: einstieg
+    title: Kalkwasser und Atemluft
+    blocks:
+      - type: labelled-figure
+        image: images/versuch-kalkwasser.svg
+        alt: "Zwei Reagenzgläser mit Kalkwasser. Links ist das Kalkwasser klar, ein Strohhalm führt zu einer Handpumpe für Raumluft. Rechts ist das Kalkwasser trüb und weißlich, durch einen Strohhalm kommt Atemluft hinein. Marken: 1 Pumpe mit Raumluft, 2 Atemluft, 3 klares Kalkwasser, 4 trübes Kalkwasser."
+        caption: "Zwei Gläser mit Kalkwasser. Links wird Raumluft hineingepumpt, rechts Atemluft geblasen."
+        legend: true
+        labels:
+          - { marker: "1", x: 10, y: 49, text: Pumpe mit Raumluft }
+          - { marker: "2", x: 72, y: 8, text: Atemluft }
+          - { marker: "3", x: 34, y: 61, text: Klares Kalkwasser }
+          - { marker: "4", x: 68, y: 61, text: Trübes Kalkwasser }
+        source: eigene Zeichnung
+        author: Oliver Jägle
+        licence: CC-BY-SA-4.0
+      - type: text
+        text: |
+          Kalkwasser ist klar. Wird es trüb, steckt Kohlenstoffdioxid in der Luft. Mia atmet durch einen Strohhalm in ein Glas,
+          Jona pumpt Raumluft in das andere. Was fällt dir auf?
+      - type: note
+        title: Zum Mitmachen, nur mit der Lehrkraft
+        blocks:
+          - type: text
+            text: |
+              Kalkwasser ätzt. Trage eine Schutzbrille und mache den Versuch nur mit der Lehrkraft. Atme mit dem Strohhalm nur aus,
+              nie ein. Trinke nichts davon und wasche danach die Hände.
+  - type: section
+    id: erklaerung
+    title: Der Kasten dreht sich um
+    blocks:
+      - type: text
+        text: |
+          In der Ausatemluft steckt etwa 4 von 100 Teilen Kohlenstoffdioxid, in der Raumluft nur 0,04. Das Gas entsteht in den
+          Zellen deines Körpers. Dort passiert das Gegenstück zur Fotosynthese.
+      - type: labelled-figure
+        image: images/bilanz-kasten-zelle.svg
+        alt: "Ein gelber Kasten, eine Zelle, mit violettem Zellkern und einem orangen Körperchen, dem Mitochondrium. Von links gehen zwei Pfeile hinein: oben einer mit rosa Sechseck, unten einer mit rotem Ring. Nach rechts gehen drei Pfeile heraus: oben ein Wellenpfeil mit Blitz, in der Mitte einer mit grauem Kreis, unten einer mit Tropfen. Marken: 1 Traubenzucker, 2 Sauerstoff, 3 Energie, 4 Kohlenstoffdioxid, 5 Wasser."
+        caption: "Der Kasten Zelle. Die Pfeile sind gegenüber dem Kasten Blatt umgedreht."
+        legend: true
+        labels:
+          - { marker: "1", x: 22, y: 37.5, text: Traubenzucker }
+          - { marker: "2", x: 22, y: 62.5, text: Sauerstoff }
+          - { marker: "3", x: 78, y: 30, text: Energie }
+          - { marker: "4", x: 78, y: 50, text: Kohlenstoffdioxid }
+          - { marker: "5", x: 78, y: 70, text: Wasser }
+        source: eigene Zeichnung
+        author: Oliver Jägle
+        licence: CC-BY-SA-4.0
+      - type: text
+        text: |
+          - **Hinein:** Traubenzucker aus der Nahrung und Sauerstoff aus der Lunge. Das Blut bringt beide zu jeder Zelle.
+          - **Heraus:** Kohlenstoffdioxid und Wasser. Das Kohlenstoffdioxid geht ins Blut und wird ausgeatmet.
+          - **Energie:** Sie steckt im Traubenzucker und wird frei. Die Zelle nutzt sie für Bewegung und Wärme. Energie entsteht nicht
+            neu, sie wird umgewandelt.
+          - **Atmen und Zellatmung:** Atmen mit der Lunge bringt Sauerstoff in den Körper. Die Zellatmung läuft in jeder Zelle.
+      - type: definition
+        term: Zellatmung
+        explanation: Der Vorgang in der Zelle, bei dem aus Traubenzucker und Sauerstoff Energie frei wird.
+  - type: section
+    id: merke
+    title: Merke
+    blocks:
+      - type: note
+        title: Die Wortgleichung der Zellatmung
+        blocks:
+          - type: text
+            text: |
+              **Traubenzucker + Sauerstoff**
+
+              ↓ *in der Zelle, dabei wird Energie frei* ↓
+
+              **Kohlenstoffdioxid + Wasser**
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: matching
+        id: zell-kasten-benennen
+        text: Ordne jedem Pfeil des Kastens Zelle zu, was hineingeht oder herauskommt.
+        pairsFrom: material
+        distractors: [Stickstoff, Licht]
+        material:
+          - type: labelled-figure
+            image: images/bilanz-kasten-zelle.svg
+            alt: "Ein gelber Kasten mit Zellkern und einem orangen Körperchen. Zwei Pfeile gehen von links hinein: 1 oben, 2 unten. Drei Pfeile gehen nach rechts heraus: 3 oben, 4 in der Mitte, 5 unten."
+            legend: false
+            labels:
+              - { marker: "1", x: 22, y: 37.5, text: Traubenzucker }
+              - { marker: "2", x: 22, y: 62.5, text: Sauerstoff }
+              - { marker: "3", x: 78, y: 30, text: Energie }
+              - { marker: "4", x: 78, y: 50, text: Kohlenstoffdioxid }
+              - { marker: "5", x: 78, y: 70, text: Wasser }
+            source: eigene Zeichnung
+            author: Oliver Jägle
+            licence: CC-BY-SA-4.0
+        explanation: Hinein gehen Traubenzucker und Sauerstoff, heraus kommen Energie, Kohlenstoffdioxid und Wasser.
+      - type: single-choice
+        id: nach-dem-sport
+        text: "Mia atmet nach einem Sprint in Kalkwasser. Es wird viel schneller trüb als nach einer Ruhepause. Was erklärt das?"
+        options:
+          - text: "Beim Sprint nimmt ihre Lunge mehr Kohlenstoffdioxid aus der Luft auf und gibt es ab."
+            correct: false
+            info: "Die Lunge nimmt Sauerstoff auf. Das Kohlenstoffdioxid entsteht in den Zellen."
+          - text: "Die Zellen setzen mehr Traubenzucker um, darum entsteht mehr Kohlenstoffdioxid."
+            correct: true
+            info: "Die Muskeln brauchen viel Energie. Dafür setzen die Zellen mehr Traubenzucker und Sauerstoff um."
+          - text: "In ihrer Ausatemluft steckt nach dem Sprint mehr Sauerstoff."
+            correct: false
+            info: "Im Gegenteil: Ihre Zellen haben mehr Sauerstoff verbraucht."
+        explanation: Mehr Energie heißt mehr Zellatmung, und dabei entsteht mehr Kohlenstoffdioxid.
+      - type: single-choice
+        id: selin-atmen
+        text: "Selin sagt: Zellatmung heißt, dass man ein- und ausatmet. Was ist daran nicht richtig?"
+        options:
+          - text: "Atmen bringt nur den Sauerstoff. Die Zellatmung läuft in den Zellen."
+            correct: true
+            info: "Die Lunge bringt Sauerstoff ins Blut. In den Zellen wird er mit Traubenzucker umgesetzt."
+          - text: "Man atmet nur ein, denn ausgeatmet wird gar nichts davon."
+            correct: false
+            info: "Ausgeatmet wird auch Kohlenstoffdioxid."
+          - text: "Zellatmung gibt es nur bei Menschen, nicht bei Tieren und Pflanzen."
+            correct: false
+            info: "Alle Tiere haben Zellatmung, und alle Pflanzen auch."
+        explanation: Das Atmen bringt den Sauerstoff zu den Zellen, die Zellatmung findet in ihnen statt.
+      - type: single-choice
+        id: zell-gleichung
+        text: "Welche Wortgleichung gehört zur Zellatmung?"
+        options:
+          - text: "Kohlenstoffdioxid + Wasser → Traubenzucker + Sauerstoff"
+            correct: false
+            info: "Das ist die Fotosynthese. Bei der Zellatmung sind die Pfeile umgedreht."
+          - text: "Traubenzucker + Kohlenstoffdioxid → Sauerstoff + Wasser"
+            correct: false
+            info: "Die Gase sind vertauscht. Sauerstoff geht hinein, Kohlenstoffdioxid kommt heraus."
+          - text: "Traubenzucker + Sauerstoff → Kohlenstoffdioxid + Wasser"
+            correct: true
+            info: "Traubenzucker und Sauerstoff gehen hinein. Dabei wird Energie frei."
+          - text: "Sauerstoff + Wasser → Energie + Kohlenstoffdioxid"
+            correct: false
+            info: "Der Traubenzucker fehlt. Aus ihm kommt die Energie."
+        explanation: Die Zellatmung ist die Fotosynthese in umgekehrter Richtung.
+      - type: number
+        id: co2-faktor
+        text: "In der Raumluft stecken 0,04 von 100 Teilen Kohlenstoffdioxid, in der Ausatemluft etwa 4 von 100. Wie viel mal so viel Kohlenstoffdioxid steckt in der Ausatemluft? Tippe die Zahl."
+        answer: 100
+        tolerance: 0
+        mistakes:
+          - { answer: 4, message: "Das ist der Anteil in der Ausatemluft, nicht der Faktor." }
+          - { answer: 10, message: "Teile 4 durch 0,04. Du hast die Kommastellen verschoben." }
+        hint: "Wie oft passt 0,04 in 4?"
+        explanation: "4 geteilt durch 0,04 ist 100. In den Zellen entsteht das Kohlenstoffdioxid."
+  - type: section
+    id: ausblick
+    title: Wie geht es weiter?
+    blocks:
+      - type: note
+        title: Als Nächstes
+        blocks:
+          - type: text
+            text: |
+              Wo in der Zelle läuft die Zellatmung ab, und warum haben Muskelzellen besonders viele dieser Orte? Das siehst du auf der nächsten Seite.

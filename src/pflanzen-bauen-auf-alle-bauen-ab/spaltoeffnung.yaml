@@ -108,20 +108,11 @@ blocks:
             correct: false
             info: "Meist liegen sie unten. Bei der Seerose liegt die Unterseite im Wasser."
         explanation: Spaltöffnungen brauchen Luft. Darum liegen sie dort, wo das Blatt die Luft berührt.
-      - type: single-choice
+      - type: true-false
         id: selins-satz
-        text: "Selin schreibt: Durch die Spaltöffnungen trinkt das Blatt sein Wasser. Was stimmt daran nicht?"
-        options:
-          - text: "Durch den Spalt gehen nur Gase, die Wurzel nimmt das Wasser auf."
-            correct: true
-            info: "Das Wasser kommt über die Wurzeln. Die Spalte sind für Gase da."
-          - text: "Das Wasser geht nur durch die obere Haut hinein, nicht durch die untere."
-            correct: false
-            info: "Beide Häute halten Wasser zurück. Das Wasser kommt aus der Wurzel."
-          - text: "Der Spalt ist so klein, dass nur einzelne Tropfen hindurchgehen."
-            correct: false
-            info: "Durch den Spalt gehen Gase, keine Tropfen."
-        explanation: Wasser nimmt die Wurzel auf. Die Spalte lassen Gase durch.
+        text: "Selin sagt: Durch die Spaltöffnungen trinkt das Blatt sein Wasser. Stimmt das?"
+        answer: false
+        explanation: "Das Wasser nimmt die Wurzel auf. Durch die Spaltöffnungen gehen Gase hinein und hinaus, dazu Wasserdampf."
       - type: number
         id: spalt-messreihe
         text: "Eine Pflanze steht in praller Sonne. Eine Gruppe misst (ausgedachte Werte, in Prozent des Höchstwerts), wie sich die Weite der Spalte auswirkt. Um wie viel Prozent sinkt der Wasserverlust von ganz offen auf halb offen? Tippe die Zahl."

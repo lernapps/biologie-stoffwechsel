@@ -4,7 +4,7 @@
 archetype: explainer
 phase: code
 prePushFailures: 0
-failedChecks: {}
+failedChecks: { checks-pass: 2 }
 ---
 
 # Plan: biologie-stoffwechsel, first version
@@ -211,9 +211,10 @@ page, which a link. -->
 - [x] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
       and wait. A change: change the pattern first.
       Creator: Orchestrator: Ja, die anderen Seiten folgen dem Muster, auch mit der zusätzlichen Seite blatt-bau. fotosynthese stellt keine Frage zu Chloroplast/Spaltöffnung, die erst blatt-bau erklärt. Bilanz-Pfeile angenommen (geht an #415). Simulation: im Text ein Satz 'Die Zahlen sind ausgedacht, aber so ähnlich misst man es' und die Messbedingungen nennen (gleiches Wasser, gleiche Pflanze, nur der Abstand ändert sich). Quellen: Wikipedia allein reicht nicht, Fachprüfer bestätigt am Ende mit einer zweiten Quelle. Nach blatt-bau misst der Fachprüfer die Übungen beider Seiten einmal, bevor die Zellatmung gebaut wird. Vorschau-Link prüfen, sobald die CI durch ist.
-- [ ] Kapitel und App anlegen (app.yaml, chapter.yaml mit Selbsteinschätzung), recap-Seite das-brauchst-du (tierzelle-pflanzenzelle, pflanzenorgane, naehrstoffe), LICENSE, LICENSE-CONTENT.md, README mit Lizenzsatz, Urheber Oliver Jägle, Inhaltsleitfaden.
-- [ ] Seite zellatmung bauen: Kalkwasser-Versuch, Kasten mit umgedrehten Pfeilen, Muskelzelle und Mitochondrium (Bau, Grund, Aufgabe), 5 Übungen, Struktur-Funktion-Tabelle.
+- [x] Kapitel und App anlegen (app.yaml, chapter.yaml mit Selbsteinschätzung), recap-Seite das-brauchst-du (tierzelle-pflanzenzelle, pflanzenorgane, naehrstoffe), LICENSE, LICENSE-CONTENT.md, README mit Lizenzsatz, Urheber Oliver Jägle, Inhaltsleitfaden.
+- [x] Seite zellatmung bauen: Kalkwasser-Versuch, Kasten mit umgedrehten Pfeilen, Muskelzelle und Mitochondrium (Bau, Grund, Aufgabe), 5 Übungen, Struktur-Funktion-Tabelle.
 - [ ] Seite bilanz-tag-und-nacht bauen: Komponente BilanzKasten mit Test, Messreihe Gewächshaus, Vergleich Pflanzen- und Tierzelle, Fehlvorstellung 'Pflanzen atmen nicht', 4 Übungen, Kapitelrückblick.
+- [ ] Seite zellatmung bauen: Kalkwasser-Versuch (Sicherheit), Kasten mit umgedrehten Pfeilen (bilanz-kasten-zelle), Muskelzelle und Mitochondrium (Bau, Grund, Aufgabe), Lungenatmung gegen Zellatmung, 5 Übungen, Struktur-Funktion-Tabelle.
 - [ ] Medienübersicht und Nachweise aller Bilder (author, licence als SPDX), Glossar (Fachwörter beim ersten Vorkommen je Seite), Struktur-Funktion-Tabelle .vibe/research/struktur-funktion.md vollständig, keine leere Zelle.
 - [ ] Prüfer über die Musterseite und später über die ganze App: Lernende (page.md) und Fachprüfer (subject.md), beide mit dem Prüfauftrag aus Nachtrag 4 und der Frage aus Nachtrag 7; Funde und Änderungen in den PR; nach jeder Überarbeitung neu messen.
 - [ ] Alle Übungen per Skript durchprobieren (falsche Antworten aus der richtigen ableiten, typische Fehler paarweise unterscheidbar); Seiten bei 360 und 1280 px ansehen.
