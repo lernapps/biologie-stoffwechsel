@@ -2,7 +2,7 @@
 # Read by the hooks, the review, the evals. Schema: @lernapps/tooling/guidance/plan-front-matter.v1.schema.json
 # Written by `lernapps plan` and the hooks: never change a key or a value by hand.
 archetype: explainer
-phase: code
+phase: commit
 prePushFailures: 0
 failedChecks: { checks-pass: 2 }
 ---
@@ -213,20 +213,20 @@ page, which a link. -->
       Creator: Orchestrator: Ja, die anderen Seiten folgen dem Muster, auch mit der zusätzlichen Seite blatt-bau. fotosynthese stellt keine Frage zu Chloroplast/Spaltöffnung, die erst blatt-bau erklärt. Bilanz-Pfeile angenommen (geht an #415). Simulation: im Text ein Satz 'Die Zahlen sind ausgedacht, aber so ähnlich misst man es' und die Messbedingungen nennen (gleiches Wasser, gleiche Pflanze, nur der Abstand ändert sich). Quellen: Wikipedia allein reicht nicht, Fachprüfer bestätigt am Ende mit einer zweiten Quelle. Nach blatt-bau misst der Fachprüfer die Übungen beider Seiten einmal, bevor die Zellatmung gebaut wird. Vorschau-Link prüfen, sobald die CI durch ist.
 - [x] Kapitel und App anlegen (app.yaml, chapter.yaml mit Selbsteinschätzung), recap-Seite das-brauchst-du (tierzelle-pflanzenzelle, pflanzenorgane, naehrstoffe), LICENSE, LICENSE-CONTENT.md, README mit Lizenzsatz, Urheber Oliver Jägle, Inhaltsleitfaden.
 - [x] Seite zellatmung bauen: Kalkwasser-Versuch, Kasten mit umgedrehten Pfeilen, Muskelzelle und Mitochondrium (Bau, Grund, Aufgabe), 5 Übungen, Struktur-Funktion-Tabelle.
-- [ ] Seite bilanz-tag-und-nacht bauen: Komponente BilanzKasten mit Test, Messreihe Gewächshaus, Vergleich Pflanzen- und Tierzelle, Fehlvorstellung 'Pflanzen atmen nicht', 4 Übungen, Kapitelrückblick.
-- [ ] Seite zellatmung bauen: Kalkwasser-Versuch (Sicherheit), Kasten mit umgedrehten Pfeilen (bilanz-kasten-zelle), Muskelzelle und Mitochondrium (Bau, Grund, Aufgabe), Lungenatmung gegen Zellatmung, 5 Übungen, Struktur-Funktion-Tabelle.
-- [ ] Medienübersicht und Nachweise aller Bilder (author, licence als SPDX), Glossar (Fachwörter beim ersten Vorkommen je Seite), Struktur-Funktion-Tabelle .vibe/research/struktur-funktion.md vollständig, keine leere Zelle.
-- [ ] Prüfer über die Musterseite und später über die ganze App: Lernende (page.md) und Fachprüfer (subject.md), beide mit dem Prüfauftrag aus Nachtrag 4 und der Frage aus Nachtrag 7; Funde und Änderungen in den PR; nach jeder Überarbeitung neu messen.
-- [ ] Alle Übungen per Skript durchprobieren (falsche Antworten aus der richtigen ableiten, typische Fehler paarweise unterscheidbar); Seiten bei 360 und 1280 px ansehen.
-- [ ] Seite blatt-bau fertig (Blattquerschnitt, Chloroplast, Leitbündel), dann Fachprüfer misst die Übungen von fotosynthese und blatt-bau einmal (Nachtrag 4), bevor zellatmung gebaut wird; zweite Quelle für Fachaussagen.
-- [ ] Seite spaltoeffnung bauen (Schwammgewebe, untere Haut, Spaltöffnung, Gasaustausch, Vaseline-Versuch, Seerose, 5 Übungen, Struktur-Funktion-Tabelle).
+- [x] Seite bilanz-tag-und-nacht bauen: Komponente BilanzKasten mit Test, Messreihe Gewächshaus, Vergleich Pflanzen- und Tierzelle, Fehlvorstellung 'Pflanzen atmen nicht', 4 Übungen, Kapitelrückblick.
+- [x] Seite zellatmung bauen: Kalkwasser-Versuch (Sicherheit), Kasten mit umgedrehten Pfeilen (bilanz-kasten-zelle), Muskelzelle und Mitochondrium (Bau, Grund, Aufgabe), Lungenatmung gegen Zellatmung, 5 Übungen, Struktur-Funktion-Tabelle.
+- [x] Medienübersicht und Nachweise aller Bilder (author, licence als SPDX), Glossar (Fachwörter beim ersten Vorkommen je Seite), Struktur-Funktion-Tabelle .vibe/research/struktur-funktion.md vollständig, keine leere Zelle.
+- [x] Prüfer über die Musterseite und später über die ganze App: Lernende (page.md) und Fachprüfer (subject.md), beide mit dem Prüfauftrag aus Nachtrag 4 und der Frage aus Nachtrag 7; Funde und Änderungen in den PR; nach jeder Überarbeitung neu messen.
+- [x] Alle Übungen per Skript durchprobieren (falsche Antworten aus der richtigen ableiten, typische Fehler paarweise unterscheidbar); Seiten bei 360 und 1280 px ansehen.
+- [x] Seite blatt-bau fertig (Blattquerschnitt, Chloroplast, Leitbündel), dann Fachprüfer misst die Übungen von fotosynthese und blatt-bau einmal (Nachtrag 4), bevor zellatmung gebaut wird; zweite Quelle für Fachaussagen.
+- [x] Seite spaltoeffnung bauen (Schwammgewebe, untere Haut, Spaltöffnung, Gasaustausch, Vaseline-Versuch, Seerose, 5 Übungen, Struktur-Funktion-Tabelle).
 <!-- tasks: pages (8 added): the other pages or screens, after the pattern -->
-- [ ] Update the content guide so that it describes the app as built (`app-content-matches`).
-- [ ] Run `npx --no -- lernapps check` until it passes.
-- [ ] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
+- [x] Update the content guide so that it describes the app as built (`app-content-matches`).
+- [x] Run `npx --no -- lernapps check` until it passes.
+- [x] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
       Compare each with its sketch.
-- [ ] Do the whole-app check of skill `lernapps-learner-check`. Fix what it finds; write under "Notes" what.
-- [ ] Do the subject check of skill `lernapps-learner-check` on all pages. Fix what it finds; write under "Notes" what.
+- [x] Do the whole-app check of skill `lernapps-learner-check`. Fix what it finds; write under "Notes" what.
+- [x] Do the subject check of skill `lernapps-learner-check` on all pages. Fix what it finds; write under "Notes" what.
 
 ## Commit
 
@@ -238,10 +238,10 @@ page, which a link. -->
 
 ### Tasks
 
-- [ ] Load skill `lernapps-explainer-self-assessment`. Add the self-assessment as it says, or write under "Key
+- [x] Load skill `lernapps-explainer-self-assessment`. Add the self-assessment as it says, or write under "Key
       decisions" why the app has none. Commit.
-- [ ] Load skill `lernapps-github`. Set up the repository and Pages as it says.
-- [ ] Push `work`, open the preview pull request and see its checks to green, as skill `lernapps-github` says.
+- [x] Load skill `lernapps-github`. Set up the repository and Pages as it says.
+- [x] Push `work`, open the preview pull request and see its checks to green, as skill `lernapps-github` says.
 - [ ] **Checkpoint:** publish. Show what the app does and the preview link from the comment "Vorschau der App". Ask
       whether it may go online. Stop and wait for the yes.
 - [ ] Load skill `lernapps-commit`. Publish as skill `lernapps-github` says, and confirm at the address it names that
