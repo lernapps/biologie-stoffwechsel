@@ -1,4 +1,4 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Pflanzen bauen auf, alle bauen ab
 summary: Du erklärst, wie ein Blatt mit Licht Traubenzucker und Sauerstoff herstellt und wie Zellen daraus Energie gewinnen.
-pages: [das-brauchst-du, fotosynthese, blatt-bau]
+pages: [das-brauchst-du, fotosynthese, blatt-bau, spaltoeffnung]

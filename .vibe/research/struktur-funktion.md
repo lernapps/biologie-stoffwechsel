@@ -22,3 +22,11 @@ Nach den Prüfern: Mias Plan, bunte-blaetter, wasserpest-zuwachs und der Chlorop
 | Chloroplast | grünes Körperchen, etwa 5 µm, viele je Zelle, enthält Blattgrün | fängt Licht ein, baut Traubenzucker | viele Chloroplasten fangen mehr Licht | Foto Wasserpest, Aufzählung, Definition | chloroplasten-pro-mm, blatt-benennen |
 | Leitbündel | Adern aus feinen Röhrchen | bringt Wasser zu den Zellen, führt Zucker ab | Röhrchen leiten schnell, jede Zelle liegt nah an einer Ader | Aufzählung, Definition | **blattader** (Bau → Funktion am neuen Fall) |
 | Schwammgewebe, Spaltöffnung (nur sichtbar) | – | – | – | Ausblick: „kommen auf der nächsten Seite“ | – (Seite spaltoeffnung) |
+
+## spaltoeffnung (Wie kommen die Gase hinein?)
+| Teil | Bau | Funktion | Grund | Stelle im Text | Übung |
+|---|---|---|---|---|---|
+| Untere Haut | flache Zellen mit wasserdichter Wachsschicht | hält das Wasser im Blatt | sonst trocknet das Blatt in der Sonne aus | Aufzählung „Haut, Spalt und Schwamm“ | gase-benennen |
+| Spaltöffnung | winziger Spalt in der Haut, von zwei Schließzellen umgeben | Kohlenstoffdioxid hinein, Sauerstoff und Wasserdampf hinaus | die Haut ist sonst dicht; kleine Spalte halten fast alles Wasser zurück; meist unten, weil dort schattiger und kühler | Aufzählung, Definition | **vaseline** (Bau → Funktion am neuen Fall), **seerose**, selins-satz, spalt-messreihe |
+| Schließzellen | zwei bohnenförmige Zellen | öffnen und schließen den Spalt | bei Trockenheit zu: weniger Wasserverlust, aber auch kein Kohlenstoffdioxid | Aufzählung, Definition Spaltöffnung | spalt-messreihe |
+| Schwammgewebe | lockere, rundliche Zellen mit Lufträumen | Gase verteilen sich zu allen Zellen | Gase kommen in Luft viel schneller voran als im Wasser der Zellen | Aufzählung, Definition | gase-benennen |

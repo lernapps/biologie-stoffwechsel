@@ -1,0 +1,153 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Wie kommen die Gase hinein?
+description: "Schwammgewebe, untere Haut und Spaltöffnung benennen und erklären, wie Kohlenstoffdioxid in das Blatt und Sauerstoff aus dem Blatt kommt."
+competencies: [fotosynthese]
+blocks:
+  - type: section
+    id: ziel
+    title: Wie kommen die Gase hinein?
+    blocks:
+      - type: text
+        text: |
+          Die Haut des Blattes ist mit Wachs bedeckt und hält Wasser zurück. Wie kommt dann Kohlenstoffdioxid aus der Luft hinein
+          und Sauerstoff hinaus? Danach kannst du das erklären.
+  - type: section
+    id: einstieg
+    title: Die Haut hat eine Lücke
+    blocks:
+      - type: labelled-figure
+        image: images/blatt-querschnitt.svg
+        alt: "Querschnitt durch ein Blatt. Oben liegt die obere Haut, darunter das Palisadengewebe, darunter lockeres Schwammgewebe mit Lufträumen. Unten liegt die untere Haut mit einer Lücke. Ein grauer Pfeil mit Punkt zeigt von außen in die Lücke, ein roter Pfeil mit Ring zeigt aus ihr heraus. Marken: 1 Schwammgewebe, 2 untere Haut, 3 Spaltöffnung."
+        caption: "Das Blatt im Querschnitt. Suche die Stelle, an der die untere Haut unterbrochen ist. Der graue Punkt steht für Kohlenstoffdioxid, der rote Ring für Sauerstoff."
+        legend: true
+        labels:
+          - { marker: "1", x: 50, y: 55.1, text: Schwammgewebe }
+          - { marker: "2", x: 25, y: 68, text: Untere Haut }
+          - { marker: "3", x: 60, y: 68, text: Spaltöffnung }
+        source: eigene Zeichnung
+        author: Oliver Jägle
+        licence: CC-BY-SA-4.0
+  - type: section
+    id: erklaerung
+    title: Haut, Spalt und Schwamm
+    blocks:
+      - type: text
+        text: |
+          - **Untere Haut:** eine Schicht flacher Zellen mit wasserdichter Wachsschicht. Sie hält das Wasser im Blatt. *Warum so?*
+            In der Sonne würde ein Blatt sonst schnell austrocknen.
+          - **Spaltöffnung:** ein winziger Spalt in der Haut. Zwei bohnenförmige **Schließzellen** umgeben ihn. Aus der Luft geht
+            Kohlenstoffdioxid hinein, Sauerstoff und Wasserdampf gehen hinaus. *Warum so?* Die Haut ist sonst dicht. Nur kleine
+            Spalte lassen Gase durch und halten fast alles Wasser im Blatt. Bei Trockenheit schließen die Schließzellen den
+            Spalt: Es verdunstet weniger Wasser, aber es kommt auch kein Kohlenstoffdioxid hinein. Meist liegen die Spalte
+            unten, denn dort ist es schattiger und kühler.
+          - **Schwammgewebe:** lockere, rundliche Zellen mit Lufträumen. Die Gase verteilen sich dort zu allen Zellen. *Warum so?*
+            In Luft kommen Gase viel schneller voran als im Wasser der Zellen.
+      - type: definition
+        term: Spaltöffnung
+        explanation: Ein winziger Spalt in der Blatthaut, durch den Gase und Wasserdampf gehen. Zwei Schließzellen öffnen und schließen ihn.
+      - type: definition
+        term: Schwammgewebe
+        explanation: Lockere Zellen mit Lufträumen im Blatt.
+  - type: section
+    id: merke
+    title: Merke
+    blocks:
+      - type: note
+        title: Gase im Blatt
+        blocks:
+          - type: text
+            text: |
+              Durch die Spaltöffnungen gehen Kohlenstoffdioxid hinein und Sauerstoff hinaus. Im Schwammgewebe verteilen sie sich.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: matching
+        id: gase-benennen
+        text: Ordne jedem Teil im Querschnitt seinen Namen zu.
+        pairsFrom: material
+        distractors: [Leitbündel]
+        material:
+          - type: labelled-figure
+            image: images/blatt-querschnitt.svg
+            alt: "Querschnitt durch ein Blatt mit drei Nummern: 1 lockere Zellen mit Lufträumen, 2 flache Zellschicht ganz unten, 3 Lücke in der unteren Zellschicht mit zwei bohnenförmigen Zellen."
+            legend: false
+            labels:
+              - { marker: "1", x: 50, y: 55.1, text: Schwammgewebe }
+              - { marker: "2", x: 25, y: 68, text: Untere Haut }
+              - { marker: "3", x: 60, y: 68, text: Spaltöffnung }
+            source: eigene Zeichnung
+            author: Oliver Jägle
+            licence: CC-BY-SA-4.0
+        explanation: Die Spaltöffnung ist die Lücke unten, das Schwammgewebe liegt darüber.
+      - type: single-choice
+        id: vaseline
+        text: "Jona streicht die Unterseite eines Blattes dick mit Vaseline ein. Sie ist gasdicht. Das Blatt hängt weiter an der Pflanze im Licht. Was geschieht mit seiner Fotosynthese?"
+        options:
+          - text: "Sie nimmt zu, denn jetzt verdunstet kein Wasser mehr."
+            correct: false
+            info: "Es kommt auch kein Kohlenstoffdioxid mehr hinein."
+          - text: "Sie bleibt gleich, denn das Licht kommt von oben und nicht von unten."
+            correct: false
+            info: "Licht allein reicht nicht. Es fehlt ein Stoff."
+          - text: "Sie nimmt ab, denn die Spalte unten sind jetzt verschlossen."
+            correct: true
+            info: "Ohne Spalt kommt kein Kohlenstoffdioxid ins Blatt."
+        explanation: Fehlt ein Stoff, kann das Blatt weniger Zucker herstellen.
+      - type: single-choice
+        id: seerose
+        text: "Das Blatt einer Seerose schwimmt auf dem Wasser. Seine Unterseite liegt im Wasser. Wo erwartest du die meisten Spaltöffnungen?"
+        options:
+          - text: "Auf beiden Seiten gleich viele, denn ein Blatt ist überall gleich."
+            correct: false
+            info: "Die Unterseite im Wasser nützt den Spalten nicht."
+          - text: "Auf der Oberseite, denn nur dort berührt das Blatt die Luft."
+            correct: true
+            info: "Die Gase gehen aus der Luft hinein und hinaus. Das gelingt nur an der Oberseite."
+          - text: "Auf der Unterseite, denn dort liegen sie bei jedem Blatt."
+            correct: false
+            info: "Meist liegen sie unten. Bei der Seerose liegt die Unterseite im Wasser."
+        explanation: Spaltöffnungen brauchen Luft. Darum liegen sie dort, wo das Blatt die Luft berührt.
+      - type: single-choice
+        id: selins-satz
+        text: "Selin schreibt: Durch die Spaltöffnungen trinkt das Blatt sein Wasser. Was stimmt daran nicht?"
+        options:
+          - text: "Durch den Spalt gehen nur Gase, die Wurzel nimmt das Wasser auf."
+            correct: true
+            info: "Das Wasser kommt über die Wurzeln. Die Spalte sind für Gase da."
+          - text: "Das Wasser geht nur durch die obere Haut hinein, nicht durch die untere."
+            correct: false
+            info: "Beide Häute halten Wasser zurück. Das Wasser kommt aus der Wurzel."
+          - text: "Der Spalt ist so klein, dass nur einzelne Tropfen hindurchgehen."
+            correct: false
+            info: "Durch den Spalt gehen Gase, keine Tropfen."
+        explanation: Wasser nimmt die Wurzel auf. Die Spalte lassen Gase durch.
+      - type: number
+        id: spalt-messreihe
+        text: "Eine Pflanze steht in praller Sonne. Eine Gruppe misst (ausgedachte Werte, in Prozent des Höchstwerts), wie sich die Weite der Spalte auswirkt. Um wie viel Prozent sinkt der Wasserverlust von ganz offen auf halb offen? Tippe die Zahl."
+        material:
+          - type: table
+            caption: Messreihe zu den Spaltöffnungen
+            header: ["Spalte", "Wasserverlust", "Zuckerbildung"]
+            rows:
+              - ["ganz offen", "100", "100"]
+              - ["halb offen", "45", "80"]
+              - ["ganz zu", "5", "0"]
+        answer: 55
+        tolerance: 0
+        unit: "%"
+        mistakes:
+          - { answer: 45, message: "Das ist der Wasserverlust bei halb offenen Spalten, nicht die Abnahme." }
+          - { answer: 20, message: "Das ist die Abnahme der Zuckerbildung, nicht die des Wasserverlusts." }
+        hint: "Rechne 100 minus den Wert bei halb offen."
+        explanation: "Der Wasserverlust sinkt um 55 Prozent, die Zuckerbildung nur um 20. Die Pflanze wägt ab zwischen Wasser sparen und Zucker bilden."
+  - type: section
+    id: ausblick
+    title: Wie geht es weiter?
+    blocks:
+      - type: note
+        title: Als Nächstes
+        blocks:
+          - type: text
+            text: |
+              Das Blatt hat Zucker gebaut. Was machen Zellen damit? Das siehst du auf den nächsten Seiten.
