@@ -56,11 +56,11 @@ Zähle grob: In welcher Zelle liegen mehr Mitochondrien?
 
 Bild: Ein Mitochondrium im Längsschnitt, stark vergrößert. Außen eine glatte Hülle, innen eine stark gefaltete Haut mit fingerförmigen Falten. Links gehen zwei Pfeile hinein, einer mit rotem Ring und einer mit rosa Sechseck, rechts gehen zwei Pfeile heraus, ein Wellenpfeil mit Blitz und einer mit grauem Kreis. Marken: 1 äußere Hülle, 2 innere Haut mit Falten, 3 Innenraum. Unten links steht ein Maßstrich. Bildunterschrift: Ein Mitochondrium, stark vergrößert. Es ist etwa 1 µm groß. Beschriftungen: 1 Äußere Hülle, 2 Innere Haut mit Falten, 3 Innenraum
 
-- **Mitochondrium:** ein Körperchen in der Zelle, außen eine Hülle, innen eine stark gefaltete Haut. An der gefalteten Haut läuft
-  die Zellatmung ab: Aus Traubenzucker und Sauerstoff wird Energie frei. Die Hülle trennt das Mitochondrium vom Rest der Zelle und lässt Stoffe
+- **Mitochondrium:** ein Körperchen in der Zelle, außen eine Hülle, innen eine stark gefaltete Haut. Hier läuft der wichtigste Teil
+  der Zellatmung ab, vor allem an der gefalteten Haut: Aus Traubenzucker und Sauerstoff wird Energie frei. Die Hülle trennt das Mitochondrium vom Rest der Zelle und lässt Stoffe
   hinein und hinaus. Der Innenraum ist der Raum, den die Haut umgibt. *Warum so?* Die Falten machen die Fläche groß. Auf viel Fläche kann
   viel gleichzeitig umgesetzt werden, so wie ein Handtuch mit Schlaufen viel Wasser aufnimmt (der Vergleich passt nur zur Fläche).
-- **Viele oder wenige:** Eine Muskelzelle braucht viel Energie, darum liegen in ihr sehr viele Mitochondrien. Auch Nervenzellen und Insektenflügel-Muskeln brauchen viel. Eine Hautzelle
+- **Viele oder wenige:** Eine Muskelzelle braucht viel Energie, darum liegen in ihr sehr viele Mitochondrien. Auch Nervenzellen brauchen viel. Eine Hautzelle
   braucht weniger, darum hat sie wenige. *Warum so?* Ein Mitochondrium setzt nur eine begrenzte Menge um. Mehr Energie
   heißt mehr Mitochondrien.
 
@@ -97,7 +97,7 @@ nächsten Seite.
 - Aufgabe: Ordne jedem Teil des Mitochondriums seinen Namen zu.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
 - Lösung: 1 – Äußere Hülle; 2 – Innere Haut mit Falten; 3 – Innenraum
-- Erklärung: Außen liegt die glatte Hülle, innen die Haut mit den Falten.
+- Erklärung: Außen liegt die glatte Hülle, innen die Haut mit den Falten. Der Raum, den sie umgibt, heißt Innenraum.
 - Link: [../?via=tutor#mito-benennen](../?via=tutor#mito-benennen)
 
 ### Aufgabe zaehlung
