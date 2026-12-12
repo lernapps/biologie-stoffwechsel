@@ -9,8 +9,8 @@ blocks:
     blocks:
       - type: text
         text: |
-          Du atmest Sauerstoff ein und Kohlenstoffdioxid aus. Was passiert mit dem Sauerstoff in deinem Körper? Danach kannst du
-          die Zellatmung als Wortgleichung aufschreiben und sagen, wozu Zellen Sauerstoff und Nährstoffe brauchen.
+          Auch du lebst von Traubenzucker, wie die Pflanze. Du atmest Sauerstoff ein und Kohlenstoffdioxid aus. Was passiert mit dem
+          Sauerstoff in deinem Körper? Danach kannst du sagen, wozu Zellen Sauerstoff und Nährstoffe wie Traubenzucker brauchen.
   - type: section
     id: einstieg
     title: Kalkwasser und Atemluft
@@ -50,7 +50,7 @@ blocks:
       - type: labelled-figure
         image: images/bilanz-kasten-zelle.svg
         alt: "Ein gelber Kasten, eine Zelle, mit violettem Zellkern und einem orangen Körperchen, dem Mitochondrium. Von links gehen zwei Pfeile hinein: oben einer mit rosa Sechseck, unten einer mit rotem Ring. Nach rechts gehen drei Pfeile heraus: oben ein Wellenpfeil mit Blitz, in der Mitte einer mit grauem Kreis, unten einer mit Tropfen. Marken: 1 Traubenzucker, 2 Sauerstoff, 3 Energie, 4 Kohlenstoffdioxid, 5 Wasser."
-        caption: "Der Kasten Zelle. Die Pfeile sind gegenüber dem Kasten Blatt umgedreht."
+        caption: "Der Kasten Zelle. Die Pfeile sind gegenüber dem Kasten Blatt umgedreht. Das orange Körperchen ist ein Mitochondrium, mehr dazu auf der nächsten Seite."
         legend: true
         labels:
           - { marker: "1", x: 22, y: 37.5, text: Traubenzucker }
@@ -135,24 +135,21 @@ blocks:
             info: "Ausgeatmet wird auch Kohlenstoffdioxid."
           - text: "Zellatmung gibt es nur bei Menschen, nicht bei Tieren und Pflanzen."
             correct: false
-            info: "Alle Tiere haben Zellatmung, und alle Pflanzen auch."
+            info: "Alle Tiere haben Zellatmung."
         explanation: Das Atmen bringt den Sauerstoff zu den Zellen, die Zellatmung findet in ihnen statt.
       - type: single-choice
         id: zell-gleichung
-        text: "Welche Wortgleichung gehört zur Zellatmung?"
+        text: "Jona schreibt die Wortgleichung der Zellatmung so auf: Traubenzucker + Kohlenstoffdioxid → Sauerstoff + Wasser. Was hat er falsch gemacht?"
         options:
-          - text: "Kohlenstoffdioxid + Wasser → Traubenzucker + Sauerstoff"
+          - text: "Der Traubenzucker gehört auf die rechte Seite des Pfeils."
             correct: false
-            info: "Das ist die Fotosynthese. Bei der Zellatmung sind die Pfeile umgedreht."
-          - text: "Traubenzucker + Kohlenstoffdioxid → Sauerstoff + Wasser"
+            info: "Er geht hinein, also steht er links."
+          - text: "Wasser kommt nicht heraus, es geht bei der Zellatmung hinein."
             correct: false
-            info: "Die Gase sind vertauscht. Sauerstoff geht hinein, Kohlenstoffdioxid kommt heraus."
-          - text: "Traubenzucker + Sauerstoff → Kohlenstoffdioxid + Wasser"
+            info: "Bei der Zellatmung entsteht Wasser. Es steht rechts."
+          - text: "Er hat die Gase vertauscht: Sauerstoff geht hinein."
             correct: true
-            info: "Traubenzucker und Sauerstoff gehen hinein. Dabei wird Energie frei."
-          - text: "Sauerstoff + Wasser → Energie + Kohlenstoffdioxid"
-            correct: false
-            info: "Der Traubenzucker fehlt. Aus ihm kommt die Energie."
+            info: "Die Zellatmung verbraucht Sauerstoff und gibt Kohlenstoffdioxid ab."
         explanation: Die Zellatmung ist die Fotosynthese in umgekehrter Richtung.
       - type: number
         id: co2-faktor

@@ -246,21 +246,18 @@ blocks:
         explanation: Fehlt ein Pfeil im Kasten, läuft die Fotosynthese nicht richtig.
       - type: single-choice
         id: gleichung
-        text: "Welche Wortgleichung gehört zur Fotosynthese?"
+        text: "Mia schreibt die Wortgleichung der Fotosynthese so auf: Kohlenstoffdioxid + Wasser → Traubenzucker + Wärme. Was hat sie falsch gemacht?"
         options:
-          - text: "Sauerstoff + Wasser → Traubenzucker + Kohlenstoffdioxid"
+          - text: "Kohlenstoffdioxid gehört auf die rechte Seite des Pfeils."
             correct: false
-            info: "Die Gase sind vertauscht."
-          - text: "Traubenzucker + Sauerstoff → Kohlenstoffdioxid + Wasser"
-            correct: false
-            info: "Das ist die andere Richtung."
-          - text: "Kohlenstoffdioxid + Wasser → Traubenzucker + Sauerstoff"
+            info: "Es geht hinein, also steht es links."
+          - text: "Es kommt Sauerstoff heraus, denn Wärme ist kein Stoff."
             correct: true
-            info: "Mit Licht und Blattgrün."
-          - text: "Wasser + Traubenzucker → Kohlenstoffdioxid + Sauerstoff"
+            info: "Rechts stehen Traubenzucker und Sauerstoff."
+          - text: "Traubenzucker gehört auf die linke Seite des Pfeils."
             correct: false
-            info: "Traubenzucker kommt heraus."
-        explanation: Hinein gehen zwei Stoffe, heraus kommen zwei.
+            info: "Traubenzucker kommt heraus, er steht rechts."
+        explanation: Hinein gehen Kohlenstoffdioxid und Wasser, heraus kommen Traubenzucker und Sauerstoff.
   - type: section
     id: ausblick
     title: Wie geht es weiter?

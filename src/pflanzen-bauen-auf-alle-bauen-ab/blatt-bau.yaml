@@ -65,7 +65,7 @@ blocks:
             Austrocknen. *Warum so?* Wäre sie undurchsichtig, käme kein Licht zu den Zellen darunter.
           - **Palisadengewebe:** lange, schmale Zellen dicht an dicht wie Zaunpfähle, voller Chloroplasten. Hier entsteht der
             meiste Traubenzucker. *Warum so?* Dort kommt das meiste Licht an, und viele Chloroplasten fangen viel davon ein.
-          - **Chloroplast:** ein grünes Körperchen. In ihm sitzt das Blattgrün. Er fängt Licht ein und baut Traubenzucker.
+          - **Chloroplast:** ein grünes Körperchen. In ihm sitzt das Blattgrün. Er fängt Licht ein und baut Traubenzucker. *Warum so?* Viele Chloroplasten in einer Zelle fangen mehr Licht ein als wenige.
           - **Leitbündel:** die Adern des Blattes, feine Röhrchen. Sie bringen Wasser zu den Zellen und führen Zucker ab.
             *Warum so?* Röhrchen leiten schnell, und jede Zelle liegt nah an einer Ader.
   - type: section
@@ -144,15 +144,15 @@ blocks:
             info: "Die Röhrchen der Ader bringen das Wasser. Sie sind an der Stelle durchtrennt."
         explanation: Wer eine Leitung durchtrennt, kappt die Versorgung dahinter.
       - type: number
-        id: chloroplasten-pro-mm
-        text: "Ein Chloroplast ist etwa 5 µm groß. Wie viele passen nebeneinander auf 1 mm? Tippe die Zahl."
-        answer: 200
+        id: chloroplasten-pro-zelle
+        text: "Ein Chloroplast ist etwa 5 µm groß. Eine Palisadenzelle ist 60 µm lang. Wie viele Chloroplasten passen höchstens hintereinander in sie? Tippe die Zahl."
+        answer: 12
         tolerance: 0
         mistakes:
-          - { answer: 1000, message: "Du hast 1 mm in µm umgerechnet, aber nicht durch die Größe geteilt." }
+          - { answer: 60, message: "Das ist die Länge der Zelle in µm, nicht die Anzahl." }
           - { answer: 5, message: "Das ist die Größe eines Chloroplasten in µm, nicht die Anzahl." }
-        hint: "1 mm sind 1000 µm. Wie oft passen 5 µm hinein?"
-        explanation: "1 mm = 1000 µm. 1000 : 5 = 200 Chloroplasten."
+        hint: "Wie oft passen 5 µm in 60 µm?"
+        explanation: "60 : 5 = 12 Chloroplasten in einer Reihe. Es liegen viel mehr in der Zelle, denn sie liegen auch nebeneinander."
   - type: section
     id: ausblick
     title: Wie geht es weiter?

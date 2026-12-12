@@ -40,7 +40,7 @@ und ATP (kommen in 7-10). Fachwörter beim ersten Vorkommen auf jeder Seite als 
 - Vorhersage mit Begründung und Fehler finden: `single-choice` (Beispiele `abgekocht`, `drei-tage-dunkel`) und `true-false` (`selins-satz`).
 - Kasten oder Querschnitt beschriften: `matching` mit der Abbildung als `material`, `legend: false`, `pairsFrom: material` (`kasten-benennen`, `zell-kasten-benennen`, `blatt-benennen`, `mito-benennen`).
 - Bau → Funktion am neuen Fall: `single-choice` (`folien`, `blattader`, `tinte`, `vaseline`, `seerose`, `wenige-falten`).
-- Zuordnen mit Zeit: `matching` mit `pairs` (`tag-nacht-zuordnen`). Zahl: `number` mit `mistakes` (`chloroplasten-pro-mm`, `mitos-pro-mm`, `co2-faktor`).
+- Zuordnen mit Zeit: `matching` mit `pairs` (`tag-nacht-zuordnen`). Zahl: `number` mit `mistakes` (`chloroplasten-pro-zelle`, `mitos-pro-zelle`, `co2-faktor`).
 - Regeln: richtige Option nicht die längste und nicht die kürzeste, Platz der richtigen Option wechselt, kein Wort der Frage in der richtigen Option, keine Regel im Aufgabentext; jede falsche Antwort mit eigenem Hinweis; mindestens die Hälfte je Seite Anwenden, Erklären, Deuten. Vor jeder Prüferrunde ein Skript über die YAML-Dateien (Länge und Platz der richtigen Option).
 - Komponenten: `WasserpestVersuch` (Lampe wählen, Bläschen zählen; Zahlen sind ein Modell 300 / Abstand ± 1, deterministisch) und `BilanzKasten` (Schalter Licht an und aus, zeigt, welcher Vorgang läuft). Beide Anzeigen, keine Übungen; je mit `nojs`. Namen einer Komponente nie gleich einer importierten Funktion (Fehler "Hydration mismatch").
 - Selbsteinschätzung: `selfAssessment` in `chapter.yaml`, 5 Schritte mit je 3 Übungen.

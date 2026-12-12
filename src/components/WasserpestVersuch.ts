@@ -1,5 +1,5 @@
 // Logic of the virtual Wasserpest experiment: how many bubbles rise in one minute at a given lamp distance. Pure and
-// deterministic, so that a test can run it. The numbers follow a real series: half the light, about half the bubbles.
+// deterministic, so that a test can run it. The numbers are a model, not a real measurement: the nearer the lamp, the more bubbles, about 300 / distance.
 
 /** The lamp distance in cm, or null when the lamp is off (darkness). */
 export type Abstand = number | null;
