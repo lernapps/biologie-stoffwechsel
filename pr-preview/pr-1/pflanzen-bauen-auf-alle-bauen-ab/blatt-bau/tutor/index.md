@@ -144,7 +144,7 @@ der nächsten Seite.
 
 ### Aufgabe chloroplasten-pro-zelle
 
-- Aufgabe: Ein Chloroplast ist etwa 5 µm groß. Eine Palisadenzelle ist 60 µm lang. Wie viele Chloroplasten passen höchstens hintereinander in sie? Tippe die Zahl.
+- Aufgabe: Ein Chloroplast ist etwa 5 µm groß. Eine Palisadenzelle ist, sagen wir, 60 µm lang. Wie viele Chloroplasten passen höchstens hintereinander in sie? Tippe die Zahl.
 - Antwortformat: eine Zahl eintippen
 - Lösung: 12
 - Erklärung: 60 : 5 = 12 Chloroplasten in einer Reihe. Es liegen viel mehr in der Zelle, denn sie liegen auch nebeneinander.

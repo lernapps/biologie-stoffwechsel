@@ -56,8 +56,9 @@ Zähle grob: In welcher Zelle liegen mehr Mitochondrien?
 
 Bild: Ein Mitochondrium im Längsschnitt, stark vergrößert. Außen eine glatte Hülle, innen eine stark gefaltete Haut mit fingerförmigen Falten. Links gehen zwei Pfeile hinein, einer mit rotem Ring und einer mit rosa Sechseck, rechts gehen zwei Pfeile heraus, ein Wellenpfeil mit Blitz und einer mit grauem Kreis. Marken: 1 äußere Hülle, 2 innere Haut mit Falten, 3 Innenraum. Unten links steht ein Maßstrich. Bildunterschrift: Ein Mitochondrium, stark vergrößert. Es ist etwa 1 µm groß. Beschriftungen: 1 Äußere Hülle, 2 Innere Haut mit Falten, 3 Innenraum
 
-- **Mitochondrium:** ein Körperchen in der Zelle, außen eine Hülle, innen eine stark gefaltete Haut. Im Innenraum zwischen den Falten
-  läuft die Zellatmung ab: Aus Traubenzucker und Sauerstoff wird Energie frei. Die Hülle hält alles zusammen. *Warum so?* Die Falten machen die Fläche groß. Auf viel Fläche kann
+- **Mitochondrium:** ein Körperchen in der Zelle, außen eine Hülle, innen eine stark gefaltete Haut. An der gefalteten Haut läuft
+  die Zellatmung ab: Aus Traubenzucker und Sauerstoff wird Energie frei. Die Hülle trennt das Mitochondrium vom Rest der Zelle und lässt Stoffe
+  hinein und hinaus. Der Innenraum ist der Raum, den die Haut umgibt. *Warum so?* Die Falten machen die Fläche groß. Auf viel Fläche kann
   viel gleichzeitig umgesetzt werden, so wie ein Handtuch mit Schlaufen viel Wasser aufnimmt (der Vergleich passt nur zur Fläche).
 - **Viele oder wenige:** Eine Muskelzelle braucht viel Energie, darum liegen in ihr sehr viele Mitochondrien. Auch Nervenzellen und Insektenflügel-Muskeln brauchen viel. Eine Hautzelle
   braucht weniger, darum hat sie wenige. *Warum so?* Ein Mitochondrium setzt nur eine begrenzte Menge um. Mehr Energie
@@ -138,7 +139,7 @@ nächsten Seite.
 
 ### Aufgabe mitos-pro-zelle
 
-- Aufgabe: Ein Mitochondrium ist etwa 1 µm groß. Eine Muskelzelle ist 100 µm lang. Wie viele Mitochondrien passen höchstens hintereinander in sie? Tippe die Zahl.
+- Aufgabe: Ein Mitochondrium ist etwa 1 µm groß. Eine Muskelzelle ist, sagen wir, 100 µm lang. Wie viele Mitochondrien passen höchstens hintereinander in sie? Tippe die Zahl.
 - Antwortformat: eine Zahl eintippen
 - Lösung: 100
 - Erklärung: 100 : 1 = 100 Mitochondrien in einer Reihe. In der Zelle liegen viel mehr, sie liegen auch nebeneinander.
