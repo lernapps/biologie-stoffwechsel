@@ -206,8 +206,8 @@ page, which a link. -->
 - [x] Bilder für die Musterseite besorgen: freie Bilder und Zeichnungen aus der Bilderliste (iNaturalist, Commons über Web-Fetch, Servier) ansehen, ins Repo mit Nachweis; Fable-Aufträge (Bilanz-Kasten Blatt, Versuchsaufbau Wasserpest, Stärkenachweis-Schema, Figuren Klasse 6b) mit Vermerk der geprüften Vorlagen. Zeigt: Bilder bei 360 und 1280 px geprüft.
 - [x] Musterseite fotosynthese bauen (Komponente WasserpestVersuch mit Test, Bilanz-Kasten, Bau-Funktion von Blatt, Spaltöffnung, Chloroplast, Wurzelhaar, Stärkenachweis mit Sicherheitshinweis, 5 Übungen, Struktur-Funktion-Tabelle) und Prüftabelle Übung nach Antworten per Skript. Zeigt: komplette Seite mit Ziel, Einstieg, Erklärung, Merke, Übungen, Ausblick.
 <!-- tasks: pattern (2 added): the one page or screen that is the pattern for the others -->
-- [ ] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
-- [ ] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
+- [x] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
+- [x] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
 - [ ] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
       and wait. A change: change the pattern first.
 - [ ] Kapitel und App anlegen (app.yaml, chapter.yaml mit Selbsteinschätzung), recap-Seite das-brauchst-du (tierzelle-pflanzenzelle, pflanzenorgane, naehrstoffe), LICENSE, LICENSE-CONTENT.md, README mit Lizenzsatz, Urheber Oliver Jägle, Inhaltsleitfaden.
