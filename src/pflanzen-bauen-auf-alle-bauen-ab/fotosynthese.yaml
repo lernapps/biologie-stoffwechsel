@@ -16,8 +16,7 @@ blocks:
         licence: CC-BY-SA-4.0
       - type: text
         text: |
-          Aus den Blättern der Wasserpest steigen Bläschen auf. Was ist das? Danach kannst du die Fotosynthese als
-          Wortgleichung aufschreiben.
+          Was sind die Bläschen? Danach kannst du die Fotosynthese als Wortgleichung aufschreiben.
   - type: section
     id: einstieg
     title: Bläschen zählen
@@ -46,7 +45,7 @@ blocks:
         licence: CC-BY-SA-4.0
       - type: text
         text: |
-          Jona stellt eine Lampe neben das Aquarium, Selin zählt die Bläschen einer Minute.
+          Jona stellt eine Lampe neben das Aquarium, Selin zählt die Bläschen einer Minute. Gleiches Wasser, gleiche Pflanze, nur der Abstand ändert sich. Die Zahlen hier sind ausgedacht, aber so ähnlich misst man es.
       - type: note
         title: Zum Mitmachen, in der Klasse oder zu Hause
         blocks:
@@ -187,7 +186,7 @@ blocks:
           - text: "Im Dunkeln steigen mehr Bläschen auf als im Licht, denn dann ruht die Pflanze und gibt Gas ab."
             correct: false
             info: "Bei ausgeschalteter Lampe steigt keins auf."
-          - text: "Je mehr Licht ankommt, desto mehr Bläschen. Ohne Licht gibt es keine."
+          - text: "Je mehr Licht ankommt, desto mehr Bläschen. Ohne Licht steigt keins auf."
             correct: true
             info: "Näher an der Lampe sind es mehr, ohne Lampe 0."
           - text: "Von 10 bis 80 cm sinkt die Zahl bei jedem Schritt um gleich viele Bläschen."
@@ -198,7 +197,7 @@ blocks:
         id: jona-waerme
         text: "Jona bemerkt: Bei 10 cm Abstand wird das Wasser warm. Er fragt sich, ob die Bläschen vom Licht kommen oder von der Wärme. Wie kann er das prüfen?"
         options:
-          - text: "Er zählt noch einmal mit einer Lampe, die kaum wärmt."
+          - text: "Er zählt noch einmal mit einer Lampe, die das Wasser kaum erwärmt."
             correct: true
             info: "So ändert sich nur die Wärme, das Licht bleibt gleich."
           - text: "Er lässt die Lampe weg und zählt stattdessen in einem warmen Zimmer."
@@ -215,13 +214,13 @@ blocks:
         id: folien
         text: "Drei gleiche Gläser mit Wasserpest stehen gleich weit vor gleich hellen Lampen. Vor jeder Lampe hängt eine Folie: grün, rot oder blau. Sie lässt nur Licht ihrer Farbe durch. In welchem Glas steigen die wenigsten Bläschen auf?"
         options:
-          - text: "Im Glas mit roter Folie, denn rotes Licht ist das Licht der Wärme, nicht der Pflanzen."
+          - text: "Im Glas mit roter Folie, denn rotes Licht ist das Licht der Wärme."
             correct: false
             info: "Rotes Licht nimmt das Blattgrün gut auf."
-          - text: "Im Glas mit blauer Folie, denn blaues Licht ist kalt und treibt die Pflanze nicht an."
+          - text: "Im Glas mit blauer Folie, denn blaues Licht ist kalt und treibt nicht an."
             correct: false
             info: "Blaues Licht nimmt das Blattgrün gut auf."
-          - text: "In allen gleich viele, denn die Lampen sind gleich hell und die Gläser gleich."
+          - text: "In allen gleich viele, denn alle Lampen sind gleich hell."
             correct: false
             info: "Das Blattgrün nutzt nicht jede Farbe gleich gut."
           - text: "Im Glas mit grüner Folie, denn das Blattgrün wirft grünes Licht zurück."
@@ -235,7 +234,7 @@ blocks:
           - text: "Genauso viele Bläschen wie vorher, denn Licht und Wasser sind da."
             correct: false
             info: "Ein Pfeil fehlt jetzt im Kasten."
-          - text: "Kaum Bläschen, denn im Wasser fehlt Kohlenstoffdioxid."
+          - text: "Kaum Bläschen, denn im Wasser fehlt jetzt das Kohlenstoffdioxid."
             correct: true
             info: "Ohne Kohlenstoffdioxid kann das Blatt nur wenig Zucker herstellen."
           - text: "Mehr Bläschen, denn im abgekochten Wasser wird die Pflanze nicht gestört."
@@ -271,5 +270,4 @@ blocks:
         blocks:
           - type: text
             text: |
-              Du weißt, was ein Blatt braucht und herstellt. Aber wie kommen Kohlenstoffdioxid und Sauerstoff durch ein flaches
-              Blatt, und wo sitzt das Blattgrün? Das siehst du auf der nächsten Seite.
+              Wo sitzt das Blattgrün, und wie ist ein flaches Blatt von innen gebaut? Das siehst du auf der nächsten Seite.
