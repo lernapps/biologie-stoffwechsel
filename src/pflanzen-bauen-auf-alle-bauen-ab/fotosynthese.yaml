@@ -1,0 +1,249 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Fotosynthese
+description: "Die Fotosynthese als Wortgleichung angeben: was ein Blatt braucht und was es herstellt."
+competencies: [fotosynthese]
+blocks:
+  - type: section
+    id: ziel
+    title: Was sind die Bläschen?
+    blocks:
+      - type: figure
+        image: images/klasse-6b-aquarium.svg
+        alt: "Die Klasse 6b steht hinter einem Tisch mit einem Aquarium. Darin wächst Wasserpest, kleine Bläschen steigen auf. Links richtet Jona eine Schreibtischlampe auf das Becken, rechts beugt sich Mia vor, ganz rechts hält Selin ein Notizheft, in der Mitte steht Frau Berg."
+        caption: Die Klasse 6b beobachtet die Wasserpest im Aquarium.
+        source: eigene Zeichnung (Figuren aus lernapps/biologie-koerper)
+        author: Oliver Jägle
+        licence: CC-BY-SA-4.0
+      - type: text
+        text: |
+          Aus den Blättern der Wasserpest steigen Bläschen auf. Was ist das? Danach kannst du sagen, was ein Blatt braucht und
+          herstellt, und die Fotosynthese als Wortgleichung aufschreiben.
+  - type: section
+    id: einstieg
+    title: Bläschen zählen
+    blocks:
+      - type: figure
+        image: images/wasserpest.jpg
+        alt: "Mehrere Sprosse der Wasserpest liegen unter klarem Wasser auf hellem Sand. Um jeden Stängel sitzen viele kleine grüne Blätter in Kränzen."
+        caption: Wasserpest unter Wasser. Du erkennst die Kränze aus kleinen Blättern.
+        source: https://www.inaturalist.org/observations/414052917 (Foto von dorota_wronska, verkleinert)
+        author: dorota_wronska
+        licence: CC0-1.0
+      - type: labelled-figure
+        image: images/versuch-wasserpest.svg
+        alt: "Zeichnung des Versuchs. Links steht eine Lampe, ein Doppelpfeil unter ihr zeigt den Abstand zum Glas. Im Glas mit Wasser liegt ein Spross Wasserpest, darüber steht ein umgedrehter Trichter und über dessen Rohr ein umgedrehtes Reagenzglas. Aus der Pflanze steigen Bläschen auf. Marken: 1 Lampe, 2 Abstand, 3 Wasserpest, 4 Trichter, 5 Reagenzglas, 6 Gasblase."
+        caption: So misst die Klasse 6b. Das Gas steigt durch den Trichter ins Reagenzglas.
+        legend: true
+        labels:
+          - { marker: "1", x: 19, y: 41, text: Lampe }
+          - { marker: "2", x: 30, y: 75, text: Abstand zwischen Lampe und Glas }
+          - { marker: "3", x: 66, y: 81, text: Wasserpest }
+          - { marker: "4", x: 75, y: 71, text: Trichter }
+          - { marker: "5", x: 58, y: 32, text: Reagenzglas }
+          - { marker: "6", x: 74, y: 20, text: Gasblase }
+        source: eigene Zeichnung
+        author: Oliver Jägle
+        licence: CC-BY-SA-4.0
+      - type: text
+        text: |
+          Jona stellt eine Lampe neben das Aquarium, Selin zählt die Bläschen einer Minute. Zähle mit: Wähle den Abstand der Lampe
+          oder schalte sie aus.
+      - type: note
+        title: Zum Mitmachen, in der Klasse oder zu Hause
+        blocks:
+          - type: text
+            text: |
+              Du brauchst ein Glas mit Leitungswasser, einen Spross Wasserpest (Zoohandel) und eine Lampe. Zähle bei nahem und fernem
+              Abstand und bei ausgeschalteter Lampe je eine Minute lang. Die **Vermutung** sagt, was du glaubst. Die **Variable**
+              ist das, was du änderst, hier der Abstand. Alles andere bleibt gleich. Die **Kontrolle** ist der Ansatz ohne
+              Lampe. Das **Ergebnis** hältst du in einer Tabelle fest. Halte Lampe und Stecker trocken. Wirf Wasserpest nie in
+              einen Teich, sondern in den Hausmüll.
+          - type: definition
+            term: Variable
+            explanation: Das, was du bei einem Versuch änderst. Alles andere bleibt gleich.
+      - type: vue-component
+        component: WasserpestVersuch
+        props:
+          abstaende: [10, 20, 40, 80]
+          titel: Wasserpest im Licht
+          lampeLabel: Wo steht die Lampe?
+          abstandText: "{n} cm entfernt"
+          dunkelText: Lampe aus
+          zaehlenText: Eine Minute zählen
+          ergebnisText: "In einer Minute steigen {n} Bläschen auf."
+          startText: Wähle die Lampe und zähle eine Minute lang.
+          leerenText: Tabelle leeren
+          tabelleText: Deine Messwerte
+          spalteAbstand: Lampe
+          spalteBlasen: Bläschen in einer Minute
+        nojs: |
+          Ein Messgerät für die Wasserpest. Die Messreihe der Klasse 6b, Bläschen in einer Minute:
+
+          - Lampe 10 cm entfernt: 30
+          - Lampe 20 cm entfernt: 16
+          - Lampe 40 cm entfernt: 8
+          - Lampe 80 cm entfernt: 5
+          - Lampe aus: 0
+  - type: section
+    id: erklaerung
+    title: Was hineingeht und was herauskommt
+    blocks:
+      - type: text
+        text: |
+          Das Blatt der Wasserpest ist wie ein Kasten: Vorne gehen Licht und Stoffe hinein, hinten kommen andere heraus.
+      - type: definition
+        term: Kohlenstoffdioxid
+        explanation: Ein Gas ohne Farbe. Es steckt in der Luft und gelöst im Wasser.
+      - type: definition
+        term: Traubenzucker
+        explanation: Ein Zucker, den die Pflanze selbst herstellt.
+      - type: definition
+        term: Sauerstoff
+        explanation: Ein Gas ohne Farbe. Pflanzen geben es ab, Tiere und Menschen atmen es ein.
+      - type: labelled-figure
+        image: images/bilanz-kasten-blatt.svg
+        alt: "Ein grüner Kasten mit einem Blatt in der Mitte. Von links gehen drei Pfeile hinein: oben ein Wellenpfeil mit Sonne, in der Mitte ein Pfeil mit Tropfen, unten ein Pfeil mit grauem Kreis. Nach rechts gehen zwei Pfeile heraus: oben einer mit rosa Sechseck, unten einer mit rotem Ring. Marken: 1 Licht, 2 Wasser, 3 Kohlenstoffdioxid, 4 Traubenzucker, 5 Sauerstoff."
+        caption: "Der Kasten Blatt. Der Wellenpfeil zeigt Energie, die geraden Pfeile zeigen Stoffe."
+        legend: true
+        labels:
+          - { marker: "1", x: 22, y: 30, text: Licht }
+          - { marker: "2", x: 22, y: 50, text: Wasser }
+          - { marker: "3", x: 22, y: 70, text: Kohlenstoffdioxid }
+          - { marker: "4", x: 78, y: 37.5, text: Traubenzucker }
+          - { marker: "5", x: 78, y: 62.5, text: Sauerstoff }
+        source: eigene Zeichnung
+        author: Oliver Jägle
+        licence: CC-BY-SA-4.0
+      - type: text
+        text: |
+          - **Licht** liefert Energie. Das **Blattgrün** fängt sie ein. Es nimmt rotes und blaues Licht auf und wirft grünes
+            zurück, darum sind Blätter grün. *Warum so?* Ohne Farbstoff bliebe das Licht ungenutzt.
+          - **Wasser** nimmt die Pflanze mit der Wurzel auf, die Wasserpest ringsum. Mineralstoffe darin braucht sie nur wenig,
+            sie sind keine Nahrung.
+          - **Kohlenstoffdioxid** ist ein Gas aus Luft und Wasser.
+          - **Traubenzucker** kommt heraus, Nahrung und Baustoff der Pflanze. Die Energie des Lichts steckt jetzt im Zucker.
+          - **Sauerstoff** kommt auch heraus: die Bläschen. Im Dunkeln fehlt das Licht, darum steigt nichts auf.
+      - type: definition
+        term: Blattgrün
+        explanation: Der grüne Farbstoff im Blatt. Er fängt das Licht ein.
+  - type: section
+    id: merke
+    title: Merke
+    blocks:
+      - type: note
+        title: Die Wortgleichung der Fotosynthese
+        blocks:
+          - type: definition
+            term: Fotosynthese
+            explanation: So heißt der Vorgang im Blatt. Foto heißt Licht, Synthese heißt Zusammensetzen.
+          - type: text
+            text: |
+              **Kohlenstoffdioxid + Wasser**
+
+              ↓ *mit Licht und Blattgrün* ↓
+
+              **Traubenzucker + Sauerstoff**
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: matching
+        id: kasten-benennen
+        text: Ordne jedem Pfeil des Kastens Blatt den richtigen Stoff zu.
+        pairsFrom: material
+        distractors: [Stickstoff]
+        material:
+          - type: labelled-figure
+            image: images/bilanz-kasten-blatt.svg
+            alt: "Ein grüner Kasten mit einem Blatt. Drei Pfeile gehen von links hinein: 1 oben, 2 in der Mitte, 3 unten. Zwei Pfeile gehen nach rechts heraus: 4 oben, 5 unten."
+            legend: false
+            labels:
+              - { marker: "1", x: 22, y: 30, text: Licht }
+              - { marker: "2", x: 22, y: 50, text: Wasser }
+              - { marker: "3", x: 22, y: 70, text: Kohlenstoffdioxid }
+              - { marker: "4", x: 78, y: 37.5, text: Traubenzucker }
+              - { marker: "5", x: 78, y: 62.5, text: Sauerstoff }
+            source: eigene Zeichnung
+            author: Oliver Jägle
+            licence: CC-BY-SA-4.0
+        explanation: Hinein gehen Licht, Wasser und Kohlenstoffdioxid, heraus kommen Traubenzucker und Sauerstoff.
+      - type: single-choice
+        id: messreihe-gruppe-2
+        text: "Die Gruppe 2 hat andere Wasserpest und eine andere Lampe. Sie misst diese Reihe. Was folgt aus den Zahlen?"
+        material:
+          - type: table
+            caption: Messreihe der Gruppe 2
+            header: ["Lampe", "Bläschen in einer Minute"]
+            rows:
+              - ["10 cm entfernt", "31"]
+              - ["20 cm entfernt", "15"]
+              - ["40 cm entfernt", "8"]
+              - ["80 cm entfernt", "3"]
+              - ["Lampe aus", "0"]
+        options:
+          - text: "Ab 40 cm Abstand findet in der Wasserpest keine Fotosynthese mehr statt."
+            correct: false
+            info: "Bei 40 cm sind es noch 8, bei 80 cm noch 3 Bläschen. Mit wenig Licht läuft die Fotosynthese langsamer, sie hört nicht auf."
+          - text: "Im Dunkeln bildet die Wasserpest die meisten Bläschen, weil sie dann nicht gestört wird."
+            correct: false
+            info: "Bei ausgeschalteter Lampe steigt kein Bläschen auf. Dann fehlt das Licht."
+          - text: "Je mehr Licht ankommt, desto mehr Bläschen. Ohne Licht gibt es keine."
+            correct: true
+            info: "Näher an der Lampe sind es mehr, bei 80 cm nur 3, ohne Lampe 0."
+          - text: "Von 10 bis 80 cm sinkt die Zahl bei jedem Schritt um gleich viele Bläschen."
+            correct: false
+            info: "Von 10 auf 20 cm sinkt sie um 16, von 20 auf 40 cm um 7, von 40 auf 80 cm um 5."
+        explanation: Weniger Licht heißt weniger Fotosynthese und damit weniger Sauerstoff.
+      - type: single-choice
+        id: mias-plan
+        text: "Mia vermutet, dass in wärmerem Wasser mehr Bläschen aufsteigen. Sie stellt Glas A mit kaltem Wasser neben die Lampe und Glas B mit warmem Wasser weit weg von der Lampe. Die Wasserpest ist gleich groß. Was ist an dem Plan falsch?"
+        options:
+          - text: "Sie hätte beide Gläser ins Dunkle stellen müssen, denn nur dort bildet Wasserpest Bläschen."
+            correct: false
+            info: "Im Dunkeln steigen keine Bläschen auf, das hast du beim Zählen gesehen."
+          - text: "Sie ändert Temperatur und Licht zugleich, darum weiß man nicht, was die Bläschen verändert."
+            correct: true
+            info: "Es darf nur eine Variable geändert werden. Beide Gläser müssten gleich weit von der Lampe stehen."
+          - text: "Sie braucht für jedes Glas eine andere Art von Wasserpest."
+            correct: false
+            info: "Die Pflanzen sollen gleich sein, sonst käme ein weiterer Unterschied dazu."
+        explanation: Man ändert nur eine Sache. Nur dann zeigt das Ergebnis, woran es liegt.
+      - type: single-choice
+        id: bunte-blaetter
+        text: "Ein Blatt einer Zimmerpflanze hat weiße und grüne Flecken. Das ganze Blatt wird gleich hell beleuchtet. Wo entsteht Traubenzucker?"
+        options:
+          - text: "Überall gleich viel, denn das Licht trifft das ganze Blatt."
+            correct: false
+            info: "Licht allein reicht nicht. Das Blattgrün muss es einfangen."
+          - text: "Nur an den weißen Stellen, weil dort das Licht ungehindert durchkommt."
+            correct: false
+            info: "Weiße Stellen haben kein Blattgrün. Sie fangen das Licht nicht ein."
+          - text: "Nur an den grünen Stellen, denn dort sitzt das Blattgrün."
+            correct: true
+            info: "Das Blattgrün fängt das Licht ein. Ohne Blattgrün keine Fotosynthese."
+        explanation: Wo der grüne Farbstoff fehlt, wird kein Licht eingefangen.
+      - type: single-choice
+        id: wasserpest-zuwachs
+        text: "In einem Aquarium liegt nur Sand ohne Dünger. Die Wasserpest darin wächst im Licht über Wochen. Woraus baut sie ihre neuen Sprosse vor allem?"
+        options:
+          - text: "Aus Sand, aus dem sie Nahrung aufnimmt."
+            correct: false
+            info: "Sand ist kein Nahrungsvorrat. Die Pflanze stellt ihre Nahrung selbst her."
+          - text: "Aus den Mineralstoffen im Wasser, denn das ist ihre Nahrung."
+            correct: false
+            info: "Mineralstoffe braucht sie nur wenig. Den Zucker, ihre Nahrung, stellt sie selbst her."
+          - text: "Aus Kohlenstoffdioxid und Wasser, daraus macht sie im Licht Traubenzucker."
+            correct: true
+            info: "Aus dem Traubenzucker baut die Pflanze ihre neuen Teile."
+        explanation: Pflanzen holen ihre Nahrung nicht aus dem Boden. Sie bauen sie im Licht selbst auf.
+  - type: section
+    id: ausblick
+    title: Wie geht es weiter?
+    blocks:
+      - type: note
+        title: Als Nächstes
+        blocks:
+          - type: text
+            text: |
+              Du weißt, was ein Blatt braucht und herstellt. Aber wie kommen Kohlenstoffdioxid und Sauerstoff durch ein flaches
+              Blatt, und wo sitzt das Blattgrün? Das siehst du auf der nächsten Seite.

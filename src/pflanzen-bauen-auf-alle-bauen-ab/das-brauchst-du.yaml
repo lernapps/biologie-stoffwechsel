@@ -1,0 +1,29 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das brauchst du hier
+description: "Was du aus anderen Kapiteln mitbringst: Zellen, Pflanzenorgane und Nährstoffe."
+recap: [biologie/tierzelle-pflanzenzelle, biologie/pflanzenorgane, biologie/naehrstoffe]
+blocks:
+  - type: text
+    text: |
+      Kannst du das schon? Dann geht es gleich los. Wenn nicht, lies die kurzen Hinweise.
+
+      - **Tierzelle und Pflanzenzelle:** Ich kann Tier- und Pflanzenzellen an Zellmembran, Zellplasma, Zellkern, Zellwand,
+        Vakuole und Chloroplasten unterscheiden. Chloroplasten sind grüne Körperchen, die es nur in Pflanzenzellen gibt.
+      - **Pflanzenorgane:** Ich kann Wurzel, Sprossachse und Blatt einer Samenpflanze benennen und ihre Aufgaben erklären. Die
+        Wurzel nimmt Wasser auf, die Sprossachse leitet es zum Blatt.
+      - **Nährstoffe:** Ich kann Kohlenhydrate, Fette, Eiweiße, Vitamine, Mineralstoffe und Ballaststoffe unterscheiden und ihre
+        Aufgaben im Körper nennen. Traubenzucker gehört zu den Kohlenhydraten und liefert Energie.
+  - type: self-test
+    question: Welche Zellen haben Chloroplasten?
+    options:
+      - text: Nur Pflanzenzellen in grünen Teilen.
+        correct: true
+        info: Chloroplasten fangen Licht ein, darum sitzen sie dort, wo Licht hinkommt.
+      - text: Alle Zellen von Pflanzen und Tieren.
+        correct: false
+        info: Tierzellen haben keine Chloroplasten.
+      - text: Nur die Zellen der Wurzel.
+        correct: false
+        info: In der Wurzel im Dunkeln gibt es keine Chloroplasten.
+    right: Genau, das hilft dir gleich bei der Fotosynthese.
+    wrong: Lies die Hinweise zur Tierzelle und Pflanzenzelle noch einmal.

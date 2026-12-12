@@ -1,10 +1,10 @@
 # yaml-language-server: $schema=../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 format: 2
-# The strand of the learning map the app stays in, <subject>/<strand> (e.g. mathematik/stochastik); then each page
-# names its competencies. none: the app is on no strand, and no page names competencies. A unit app across the strands
-# of a subject whose map allows it names subject: <subject> (e.g. franzoesisch) instead of strand.
-strand: none
-title: Platzhalter
-intro: Dieses Kapitel hält den Platz frei, bis der geplante Inhalt da ist.
+strand: biologie/zellen
+title: "Stoffe und Energie in der Zelle"
+intro: |
+  Die Klasse 6b hält Wasserpest in einem Aquarium. Aus der Pflanze steigen kleine Bläschen auf.
+  Du findest heraus, was die Bläschen sind, was ein Blatt aus Licht, Wasser und Luft macht und wozu jede Zelle Sauerstoff
+  braucht. Mit einem Kasten und Pfeilen hältst du fest, was hineingeht und was herauskommt.
 languages: [de]
-chapters: [thema]
+chapters: [pflanzen-bauen-auf-alle-bauen-ab]
