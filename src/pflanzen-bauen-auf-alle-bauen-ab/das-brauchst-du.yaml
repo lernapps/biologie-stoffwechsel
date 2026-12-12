@@ -8,22 +8,22 @@ blocks:
       Kannst du das schon? Dann geht es gleich los. Wenn nicht, lies die kurzen Hinweise.
 
       - **Tierzelle und Pflanzenzelle:** Ich kann Tier- und Pflanzenzellen an Zellmembran, Zellplasma, Zellkern, Zellwand,
-        Vakuole und Chloroplasten unterscheiden. Chloroplasten sind grüne Körperchen, die es nur in Pflanzenzellen gibt.
+        Vakuole und Chloroplasten unterscheiden. Chloroplasten sind grüne Körperchen in Pflanzenzellen. Nicht jede Pflanzenzelle hat welche.
       - **Pflanzenorgane:** Ich kann Wurzel, Sprossachse und Blatt einer Samenpflanze benennen und ihre Aufgaben erklären. Die
         Wurzel nimmt Wasser auf, die Sprossachse leitet es zum Blatt.
       - **Nährstoffe:** Ich kann Kohlenhydrate, Fette, Eiweiße, Vitamine, Mineralstoffe und Ballaststoffe unterscheiden und ihre
         Aufgaben im Körper nennen. Traubenzucker gehört zu den Kohlenhydraten und liefert Energie.
   - type: self-test
-    question: Welche Zellen haben Chloroplasten?
+    question: "Mia sieht im Blatt der Wasserpest viele grüne Körperchen, in einer Zwiebelhaut aber keine. Was erklärt das?"
     options:
-      - text: Nur Pflanzenzellen in grünen Teilen.
+      - text: Zwiebelzellen sind keine Pflanzenzellen.
+        correct: false
+        info: Die Zwiebel ist eine Pflanze. Ihre Zellen haben Zellwand und Zellkern wie andere Pflanzenzellen.
+      - text: Die Zwiebel wächst im Dunkeln der Erde, dort bilden sich keine Chloroplasten.
         correct: true
-        info: Chloroplasten fangen Licht ein, darum sitzen sie dort, wo Licht hinkommt.
-      - text: Alle Zellen von Pflanzen und Tieren.
+        info: Chloroplasten fangen Licht ein, darum bilden sie sich dort, wo Licht hinkommt.
+      - text: Die Zellen der Zwiebelhaut sind abgestorben.
         correct: false
-        info: Tierzellen haben keine Chloroplasten.
-      - text: Nur die Zellen der Wurzel.
-        correct: false
-        info: In der Wurzel im Dunkeln gibt es keine Chloroplasten.
+        info: Fehlende Chloroplasten sagen nichts darüber, ob eine Zelle lebt.
     right: Genau, das hilft dir gleich bei der Fotosynthese.
     wrong: Lies die Hinweise zur Tierzelle und Pflanzenzelle noch einmal.

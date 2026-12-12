@@ -9,7 +9,7 @@ blocks:
     blocks:
       - type: figure
         image: images/klasse-6b-aquarium.svg
-        alt: "Die Klasse 6b steht hinter einem Tisch mit einem Aquarium. Darin wächst Wasserpest, kleine Bläschen steigen auf. Links richtet Jona eine Schreibtischlampe auf das Becken, rechts beugt sich Mia vor, ganz rechts hält Selin ein Notizheft, in der Mitte steht Frau Berg."
+        alt: "Die Klasse 6b steht hinter einem Tisch mit einem Aquarium. Darin wächst Wasserpest, kleine Bläschen steigen auf. Links richtet Jona eine Schreibtischlampe auf das Becken, rechts beugt sich Mia vor, ganz rechts hält Selin ein Notizheft, hinter Mia und Selin steht Frau Berg."
         caption: Die Klasse 6b beobachtet die Wasserpest im Aquarium.
         source: eigene Zeichnung (Figuren aus lernapps/biologie-koerper)
         author: Oliver Jägle
@@ -32,7 +32,7 @@ blocks:
       - type: labelled-figure
         image: images/versuch-wasserpest.svg
         alt: "Zeichnung des Versuchs. Links steht eine Lampe, ein Doppelpfeil unter ihr zeigt den Abstand zum Glas. Im Glas mit Wasser liegt ein Spross Wasserpest, darüber steht ein umgedrehter Trichter und über dessen Rohr ein umgedrehtes Reagenzglas. Aus der Pflanze steigen Bläschen auf. Marken: 1 Lampe, 2 Abstand, 3 Wasserpest, 4 Trichter, 5 Reagenzglas, 6 Gasblase."
-        caption: "So misst die Klasse 6b. Gas ist leichter als Wasser und steigt auf. Der Trichter leitet die Bläschen in das umgedrehte, mit Wasser gefüllte Reagenzglas, dort sammeln sie sich."
+        caption: "So misst die Klasse 6b. Der Trichter hat unten eine weite Öffnung, die alle Bläschen fängt, und oben ein enges Rohr. Das Reagenzglas steht mit Wasser gefüllt auf dem Kopf: Das Gas verdrängt das Wasser, so sieht man, wie viel es ist."
         legend: true
         labels:
           - { marker: "1", x: 19, y: 41, text: Lampe }
@@ -46,17 +46,17 @@ blocks:
         licence: CC-BY-SA-4.0
       - type: text
         text: |
-          Jona stellt eine Lampe neben das Aquarium, Selin zählt die Bläschen einer Minute. Zähle mit.
+          Jona stellt eine Lampe neben das Aquarium, Selin zählt die Bläschen einer Minute. Je näher die Lampe steht, desto mehr Licht kommt an. Zähle mit.
       - type: note
         title: Zum Mitmachen, in der Klasse oder zu Hause
         blocks:
           - type: text
             text: |
-              Du brauchst ein Glas mit Leitungswasser, einen Spross Wasserpest (Zoohandel) und eine Lampe. Zähle bei nahem und fernem
-              Abstand und bei ausgeschalteter Lampe je eine Minute lang. Die **Vermutung** sagt, was du glaubst. Die **Variable**
-              ist das, was du änderst, hier der Abstand. Alles andere bleibt gleich. Die **Kontrolle** ist der Ansatz ohne
-              Lampe. Das **Ergebnis** hältst du in einer Tabelle fest. Halte Lampe und Stecker trocken. Wirf Wasserpest nie in
-              einen Teich, sondern in den Hausmüll.
+              Du brauchst Leitungswasser, Wasserpest (Zoohandel) und eine LED-Lampe, die das Wasser kaum wärmt. Zähle bei
+              nahem und fernem Abstand je eine Minute. Die **Vermutung** sagt, was du glaubst. Die **Kontrolle** ist der
+              abgedunkelte Ansatz (Karton darüber). Das **Ergebnis** hältst du in einer Tabelle fest. Die Lehrkraft prüft das Gas
+              mit einem glimmenden Holzspan: Er flammt auf. Halte den Stecker trocken. Wasserpest gehört in den Hausmüll, nie in
+              einen Teich.
           - type: definition
             term: Variable
             explanation: Das, was du bei einem Versuch änderst. Alles andere bleibt gleich.
@@ -89,7 +89,7 @@ blocks:
     blocks:
       - type: text
         text: |
-          Das Blatt der Wasserpest ist wie ein Kasten: Vorne gehen Licht und Stoffe hinein, hinten kommen andere heraus. Es ist flach und dünn, denn so trifft viel Licht auf viel Fläche.
+          Das Blatt der Wasserpest ist wie ein Kasten: Links gehen Licht und Stoffe hinein, rechts kommen andere heraus. Es ist flach und dünn, denn so trifft viel Licht auf viel Fläche.
       - type: definition
         term: Kohlenstoffdioxid
         explanation: Ein Gas ohne Farbe. Es steckt in der Luft und gelöst im Wasser.
@@ -117,9 +117,9 @@ blocks:
         text: |
           - **Licht** liefert Energie. Das **Blattgrün** fängt sie ein. Es nimmt rotes und blaues Licht auf und wirft grünes
             zurück, darum sind Blätter grün. *Warum so?* Ohne Farbstoff bliebe das Licht ungenutzt.
-          - **Wasser** nimmt die Pflanze mit den feinen Wurzelhaaren auf, die Wasserpest ringsum. Viele Haare haben viel Fläche. Mineralstoffe darin braucht sie nur wenig,
-            sie sind keine Nahrung.
-          - **Kohlenstoffdioxid** ist ein Gas aus Luft und Wasser.
+          - **Wasser** nimmt eine Landpflanze mit vielen feinen Wurzelhaaren auf, die zusammen viel Fläche haben. Die Wasserpest ist
+            von Wasser umgeben. Mineralstoffe darin braucht sie nur in kleinen Mengen. Zucker ist ihre Nahrung.
+          - **Kohlenstoffdioxid** ist ein Gas.
           - **Traubenzucker** kommt heraus, Nahrung und Baustoff der Pflanze. Die Energie des Lichts steckt jetzt im Zucker.
           - **Sauerstoff** kommt auch heraus: die Bläschen. Im Dunkeln fehlt das Licht, darum steigt nichts auf.
       - type: definition
@@ -139,7 +139,7 @@ blocks:
             text: |
               **Kohlenstoffdioxid + Wasser**
 
-              ↓ *mit Licht und Blattgrün* ↓
+              ↓ *mit Licht und Blattgrün*
 
               **Traubenzucker + Sauerstoff**
   - type: section
@@ -148,7 +148,7 @@ blocks:
     blocks:
       - type: matching
         id: kasten-benennen
-        text: Ordne jedem Pfeil des Kastens Blatt den richtigen Stoff zu.
+        text: Ordne jedem Pfeil des Kastens Blatt zu, was hineingeht oder herauskommt.
         pairsFrom: material
         distractors: [Stickstoff]
         material:
@@ -182,59 +182,68 @@ blocks:
         options:
           - text: "Ab 40 cm Abstand findet in der Wasserpest keine Fotosynthese mehr statt."
             correct: false
-            info: "Bei 40 cm sind es noch 8, bei 80 cm noch 3 Bläschen. Mit wenig Licht läuft die Fotosynthese langsamer, sie hört nicht auf."
-          - text: "Im Dunkeln bildet die Wasserpest die meisten Bläschen, weil sie dann nicht gestört wird."
+            info: "Bei 40 cm sind es noch 8, bei 80 cm noch 3 Bläschen. Mit wenig Licht läuft sie langsamer."
+          - text: "Im Dunkeln steigen mehr Bläschen auf als im Licht, denn dann ruht die Pflanze und gibt Gas ab."
             correct: false
-            info: "Bei ausgeschalteter Lampe steigt kein Bläschen auf. Dann fehlt das Licht."
+            info: "Bei ausgeschalteter Lampe steigt keins auf."
           - text: "Je mehr Licht ankommt, desto mehr Bläschen. Ohne Licht gibt es keine."
             correct: true
-            info: "Näher an der Lampe sind es mehr, bei 80 cm nur 3, ohne Lampe 0."
+            info: "Näher an der Lampe sind es mehr, ohne Lampe 0."
           - text: "Von 10 bis 80 cm sinkt die Zahl bei jedem Schritt um gleich viele Bläschen."
             correct: false
-            info: "Von 10 auf 20 cm sinkt sie um 16, von 20 auf 40 cm um 7, von 40 auf 80 cm um 5."
-        explanation: Weniger Licht heißt weniger Fotosynthese und damit weniger Sauerstoff.
+            info: "Die Schritte sind 16, 7 und 5 Bläschen."
+        explanation: Weniger Licht, weniger Fotosynthese, weniger Sauerstoff.
       - type: single-choice
-        id: mias-plan
-        text: "Mia vermutet, dass in wärmerem Wasser mehr Bläschen aufsteigen. Sie stellt Glas A mit kaltem Wasser neben die Lampe und Glas B mit warmem Wasser weit weg von der Lampe. Die Wasserpest ist gleich groß. Was ist an dem Plan falsch?"
+        id: jona-waerme
+        text: "Jona bemerkt: Bei 10 cm Abstand wird das Wasser warm. Er fragt sich, ob die Bläschen vom Licht kommen oder von der Wärme. Wie kann er das prüfen?"
         options:
-          - text: "Sie hätte beide Gläser ins Dunkle stellen müssen, denn nur dort bildet Wasserpest Bläschen."
-            correct: false
-            info: "Im Dunkeln steigen keine Bläschen auf, das hast du beim Zählen gesehen."
-          - text: "Sie ändert Temperatur und Licht zugleich, darum weiß man nicht, was die Bläschen verändert."
+          - text: "Er zählt noch einmal mit einer Lampe, die kaum wärmt."
             correct: true
-            info: "Es darf nur eine Variable geändert werden. Beide Gläser müssten gleich weit von der Lampe stehen."
-          - text: "Sie braucht für jedes Glas eine andere Art von Wasserpest."
+            info: "So ändert sich nur die Wärme, das Licht bleibt gleich."
+          - text: "Er lässt die Lampe weg und zählt stattdessen in einem warmen Zimmer."
             correct: false
-            info: "Die Pflanzen sollen gleich sein, sonst käme ein weiterer Unterschied dazu."
-        explanation: Man ändert nur eine Sache. Nur dann zeigt das Ergebnis, woran es liegt.
+            info: "Dann ändert er Licht und Wärme zugleich."
+          - text: "Er gibt der Wasserpest mehr Wasser im Glas und zählt noch einmal."
+            correct: false
+            info: "Mehr Wasser ändert weder Licht noch Wärme."
+          - text: "Er wertet die Zahlen aus und lässt die Wärme einfach außer Acht."
+            correct: false
+            info: "Dann bleibt offen, woran es liegt."
+        explanation: Man ändert nur eine Sache. Dann zeigt das Ergebnis, woran es liegt.
       - type: single-choice
-        id: bunte-blaetter
-        text: "Ein Blatt einer Zimmerpflanze hat weiße und grüne Flecken. Das ganze Blatt wird gleich hell beleuchtet. Wo entsteht Traubenzucker?"
+        id: folien
+        text: "Drei gleiche Gläser mit Wasserpest stehen im selben Abstand vor gleich hellen Lampen. Vor Lampe 1 hängt eine grüne Folie, vor Lampe 2 eine rote, vor Lampe 3 eine blaue. Jede Folie lässt nur Licht ihrer Farbe durch. In welchem Glas steigen die wenigsten Bläschen auf?"
         options:
-          - text: "Überall gleich viel, denn das Licht trifft das ganze Blatt."
+          - text: "Im Glas mit roter Folie, denn rotes Licht ist das Licht der Wärme, nicht der Pflanzen."
             correct: false
-            info: "Licht allein reicht nicht. Das Blattgrün muss es einfangen."
-          - text: "Nur an den weißen Stellen, weil dort das Licht ungehindert durchkommt."
+            info: "Rotes Licht nimmt das Blattgrün gut auf."
+          - text: "Im Glas mit blauer Folie, denn blaues Licht ist kalt und treibt die Pflanze nicht an."
             correct: false
-            info: "Weiße Stellen haben kein Blattgrün. Sie fangen das Licht nicht ein."
-          - text: "Nur an den grünen Stellen, denn dort sitzt das Blattgrün."
+            info: "Blaues Licht nimmt das Blattgrün gut auf."
+          - text: "In allen gleich viele, denn die Lampen sind gleich hell und die Gläser gleich."
+            correct: false
+            info: "Das Blattgrün nutzt nicht jede Farbe gleich gut."
+          - text: "Im Glas mit grüner Folie, denn das Blattgrün wirft grünes Licht zurück."
             correct: true
-            info: "Das Blattgrün fängt das Licht ein. Ohne Blattgrün keine Fotosynthese."
-        explanation: Wo der grüne Farbstoff fehlt, wird kein Licht eingefangen.
+            info: "Grünes Licht nimmt das Blattgrün kaum auf."
+        explanation: Das Blattgrün nimmt rotes und blaues Licht auf und wirft grünes zurück.
       - type: single-choice
-        id: wasserpest-zuwachs
-        text: "In einem Aquarium liegt nur Sand ohne Dünger. Die Wasserpest darin wächst im Licht über Wochen. Woraus baut sie ihre neuen Sprosse vor allem?"
+        id: zwei-aquarien
+        text: "Zwei Aquarien haben nur Sand, keinen Dünger, und gleiche Wasserpest. Aquarium A steht im Licht, Aquarium B im Dunkeln. Was erwartest du nach vier Wochen?"
         options:
-          - text: "Aus Sand, aus dem sie Nahrung aufnimmt."
+          - text: "Beide wachsen gleich, denn die Nahrung der Wasserpest kommt aus dem Sand."
             correct: false
-            info: "Sand ist kein Nahrungsvorrat. Die Pflanze stellt ihre Nahrung selbst her."
-          - text: "Aus den Mineralstoffen im Wasser, denn das ist ihre Nahrung."
-            correct: false
-            info: "Mineralstoffe braucht sie nur wenig. Den Zucker, ihre Nahrung, stellt sie selbst her."
-          - text: "Aus Kohlenstoffdioxid und Wasser, daraus macht sie im Licht Traubenzucker."
+            info: "Sand liefert keine Nahrung."
+          - text: "A bildet neue Sprosse, B kaum, denn B stellt keinen Zucker her."
             correct: true
-            info: "Aus dem Traubenzucker baut die Pflanze ihre neuen Teile."
-        explanation: Pflanzen holen ihre Nahrung nicht aus dem Boden. Sie bauen sie im Licht selbst auf.
+            info: "Ohne Licht entsteht kein Zucker."
+          - text: "B wächst stärker, denn im Dunkeln nimmt die Pflanze mehr Mineralstoffe auf."
+            correct: false
+            info: "Mineralstoffe ersetzen den Zucker nicht."
+          - text: "Beide wachsen gleich, denn die Mineralstoffe im Wasser sind ihre Nahrung."
+            correct: false
+            info: "Mineralstoffe sind keine Nahrung."
+        explanation: Pflanzen stellen ihre Nahrung mit Licht selbst her.
   - type: section
     id: ausblick
     title: Wie geht es weiter?
