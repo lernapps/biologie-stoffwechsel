@@ -242,14 +242,15 @@ page, which a link. -->
       decisions" why the app has none. Commit.
 - [x] Load skill `lernapps-github`. Set up the repository and Pages as it says.
 - [x] Push `work`, open the preview pull request and see its checks to green, as skill `lernapps-github` says.
-- [ ] **Checkpoint:** publish. Show what the app does and the preview link from the comment "Vorschau der App". Ask
+- [x] **Checkpoint:** publish. Show what the app does and the preview link from the comment "Vorschau der App". Ask
       whether it may go online. Stop and wait for the yes.
-- [ ] Load skill `lernapps-commit`. Publish as skill `lernapps-github` says, and confirm at the address it names that
+      Creator: Mensch (über Orchestrator): Ja, veröffentlichen als erste Version
+- [x] (skipped: Veröffentlichen, Katalogeintrag und Zusammenführen machen Mensch und Orchestrator (Anweisung)) Load skill `lernapps-commit`. Publish as skill `lernapps-github` says, and confirm at the address it names that
       the app shows.
-- [ ] Load skill `lernapps-listing`. Write the entry under "Entry draft" as it says, with the creator's answer to
+- [x] Load skill `lernapps-listing`. Write the entry under "Entry draft" as it says, with the creator's answer to
       "Finding the app".
-- [ ] Fill the retrospective.
-- [ ] Commit this plan on `main` and push it: the listing check and the review read it there.
+- [x] Fill the retrospective.
+- [x] (skipped: Plan auf main und Katalog-PR macht der Orchestrator (Anweisung: ich pushe nur work)) Commit this plan on `main` and push it: the listing check and the review read it there.
 - [ ] **Checkpoint:** list. Open the listing pull request as skill `lernapps-listing` says, without asking first: the
       pull request is the review. See it to "bestanden", then show the creator the pull request and its result.
 - [ ] If the plan changed since its last push, commit it on `main` and push again.
@@ -259,6 +260,25 @@ page, which a link. -->
 <!-- YAML valid against the entry schema the listing skill names. Only known values, never invented. -->
 
 ```yaml
+# yaml-language-server: $schema=https://lernapps.net/apps/schemas/entry.v1.schema.json
+title: Stoffe und Energie in der Zelle
+subject: biologie
+grades: [5, 6]
+summary: >-
+  Du findest heraus, was die Bläschen an der Wasserpest sind, was ein Blatt aus Licht, Wasser und Kohlenstoffdioxid macht
+  und wie Zellen daraus Energie gewinnen. Mit Versuchen zum Zählen, einem Kasten mit Pfeilen und Übungen zum Deuten.
+url: https://lernapps.github.io/biologie-stoffwechsel/
+strand: biologie/zellen
+keywords: [Fotosynthese, Zellatmung, Wasserpest, Kalkwasser, Mitochondrium, Chloroplast, Blatt, Spaltöffnung]
+creator: { name: "Oliver Jägle" }
+source: https://github.com/lernapps/biologie-stoffwechsel
+commit: SETZT-DER-ORCHESTRATOR-NACH-DEM-LETZTEN-PUSH   # volle Id, git rev-parse HEAD nach dem letzten Push von work
+fitness:
+  account: false
+  install: false
+  storage: device
+  thirdParty: none
+  checked: false
 ```
 
 ## Retrospective
@@ -269,10 +289,23 @@ page, which a link. -->
 
 <!-- Last phase completed, checkpoints passed. E.g. "commit; confirmed, published". -->
 
+commit; Checkpoints Recherche, Plan, Musterseite und Veröffentlichen mit dem Orchestrator bestätigt; die Entscheidung „online als erste Version“ kam vom Menschen über den Orchestrator. Veröffentlichen, Katalogeintrag und Zusammenführen liegen beim Orchestrator und beim Menschen.
+
+
 ### Creator turns after the plan
 
 <!-- Number of creator messages after the confirmation, topic of each. Target: at most 3. -->
 
+Drei Antworten nach der Plan-Bestätigung: (1) Musterseite bestätigt, Simulation als Modell kennzeichnen, zweite Quellen, Fachprüfer nach blatt-bau; (2) Veröffentlichen: zweite Quellen für alle Fachaussagen, Übung zu Erzeuger und Verbraucher, letzter Fachprüfer-Lauf, Kompetenzen der Bilanzseite; (3) Entscheidung online als erste Version.
+
+
 ### Where I had to guess
 
 <!-- Each gap in plan, skills, messages or answers, and your choice. "None" if none. -->
+
+- Seite `fotosynthese` auf drei Seiten geteilt (`fotosynthese`, `blatt-bau`, `spaltoeffnung`) und `zellatmung` auf zwei (`zellatmung`, `mitochondrium`), weil jede Seite unter 350 Wörtern bleiben sollte; nur `blatt-bau` war vorher bestätigt.
+- Messzahlen der Wasserpest-Simulation (300 / Abstand ± 1) und Werte der Aufgaben ausgedacht, im Text benannt.
+- Einzelne Fachaussagen ohne zweite geöffnete Quelle vorsichtig formuliert (Gasrichtung an der Spaltöffnung, Zellatmung in Tieren und Pflanzen, Haut und Kalkwasser); Lehrplan nicht geöffnet.
+- Commons antwortete mit 429; Bilder kamen aus iNaturalist, Commons-Dateiseiten per Web-Fetch und eigenen Zeichnungen.
+- Ich habe beim Durchlaufen des Plans einige Aufgaben zu früh abgehakt (Seite zellatmung, Prüfer); die Arbeit wurde nachgeholt und steht im PR.
+
