@@ -1,0 +1,176 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Bilanz bei Tag und Nacht
+description: "Fotosynthese und Zellatmung in einer Pflanzenzelle verbinden und erklären, warum Pflanzen, Tiere und Menschen auf sie angewiesen sind."
+competencies: [fotosynthese, zellatmung]
+blocks:
+  - type: section
+    id: ziel
+    title: Atmet eine Pflanze?
+    blocks:
+      - type: text
+        text: |
+          Du kennst zwei Kästen: Fotosynthese und Zellatmung. In einer Pflanzenzelle sind beide vereint. Danach kannst du erklären,
+          was die Pflanze am Tag und in der Nacht tut und warum auch Tiere und Menschen auf sie angewiesen sind.
+  - type: section
+    id: einstieg
+    title: Licht an, Licht aus
+    blocks:
+      - type: vue-component
+        component: BilanzKasten
+        props:
+          titel: Eine Pflanzenzelle mit Chloroplasten
+          schalterLabel: Wie ist das Licht?
+          lichtAn: Licht an
+          lichtAus: Licht aus
+          fotosynthese: Fotosynthese
+          zellatmung: Zellatmung
+          licht: Licht
+          wasser: Wasser
+          co2: Kohlenstoffdioxid
+          zucker: Traubenzucker
+          o2: Sauerstoff
+          energie: Energie
+          hinein: "→ hinein"
+          heraus: "heraus →"
+          laeuft: läuft
+          ruht: ruht
+          summeHell: "Von außen gesehen: Die Zelle gibt Sauerstoff ab und nimmt Kohlenstoffdioxid auf."
+          summeDunkel: "Von außen gesehen: Die Zelle nimmt Sauerstoff auf und gibt Kohlenstoffdioxid ab."
+        nojs: |
+          Eine Pflanzenzelle mit zwei Kästen. Bei Licht laufen Fotosynthese und Zellatmung. Im Dunkeln ruht die Fotosynthese,
+          die Zellatmung läuft weiter.
+
+          - Fotosynthese: hinein Licht, Wasser, Kohlenstoffdioxid; heraus Traubenzucker, Sauerstoff.
+          - Zellatmung: hinein Traubenzucker, Sauerstoff; heraus Kohlenstoffdioxid, Wasser, Energie.
+      - type: text
+        text: |
+          Schalte das Licht aus und wieder an. Was läuft, und was ruht? Beachte, was von außen hinein- und herausgeht.
+  - type: section
+    id: erklaerung
+    title: Zwei Vorgänge in einer Zelle
+    blocks:
+      - type: text
+        text: |
+          - **Zellatmung** läuft Tag und Nacht in den Zellen von Tieren und Pflanzen. Auch ein Blatt, eine Wurzel und eine Blüte
+            atmen. Auch Pflanzen brauchen Energie zum Wachsen.
+          - **Fotosynthese** läuft nur im Licht und nur in Zellen mit Chloroplasten. *Warum so?* Nur dort fängt Blattgrün Licht ein.
+          - **Am Tag** ist die Fotosynthese in grünen Blättern meist stärker. Die Pflanze gibt insgesamt Sauerstoff ab. **Nachts** läuft nur
+            die Zellatmung: Sie nimmt Sauerstoff auf und gibt Kohlenstoffdioxid ab.
+      - type: table
+        caption: Welche Zelle hat welchen Vorgang?
+        header: ["Zelle", "Zellatmung", "Fotosynthese"]
+        rows:
+          - ["Pflanzenzelle, grün, im Licht", "ja", "ja"]
+          - ["Pflanzenzelle, in der Wurzel", "ja", "nein"]
+          - ["Tierzelle", "ja", "nein"]
+      - type: text
+        text: |
+          Tiere und Menschen können kein Licht in Zucker verwandeln. Sie essen Pflanzen oder Tiere, die Pflanzen gefressen haben,
+          und atmen den Sauerstoff der Pflanzen. Darum heißen Pflanzen **Erzeuger** und Tiere und Menschen **Verbraucher**.
+      - type: definition
+        term: Erzeuger
+        explanation: Lebewesen, die ihre Nahrung selbst herstellen, zum Beispiel Pflanzen.
+      - type: definition
+        term: Verbraucher
+        explanation: Lebewesen, die Nahrung von anderen brauchen, zum Beispiel Tiere und Menschen.
+  - type: section
+    id: merke
+    title: Merke
+    blocks:
+      - type: note
+        title: Beide Vorgänge im Vergleich
+        blocks:
+          - type: text
+            text: |
+              Fotosynthese baut Traubenzucker auf, die Zellatmung baut ihn ab. Die Pfeile des einen sind die Pfeile des anderen.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: single-choice
+        id: gewaechshaus
+        text: "In einem Gewächshaus voller Pflanzen misst eine Gruppe über den Tag den Gehalt an Kohlenstoffdioxid in der Luft. Die Werte sind ausgedacht, aber ähnlich misst man es. Warum ist der Wert mittags am niedrigsten?"
+        material:
+          - type: table
+            caption: Kohlenstoffdioxid im Gewächshaus (ppm, Teile pro Million)
+            header: ["Uhrzeit", "Gehalt in der Luft"]
+            rows:
+              - ["6 Uhr", "600"]
+              - ["12 Uhr", "380"]
+              - ["18 Uhr", "450"]
+              - ["24 Uhr", "650"]
+        options:
+          - text: "Mittags ruhen die Pflanzen und atmen nicht, sie atmen nur nachts."
+            correct: false
+            info: "Zellatmung läuft Tag und Nacht. Mittags ist die Fotosynthese nur stärker."
+          - text: "Mittags ist es warm, darum löst sich das Gas in der warmen Luft auf."
+            correct: false
+            info: "Das Gas wird von den Pflanzen aufgenommen. Es verschwindet nicht von selbst."
+          - text: "Mittags nehmen die Pflanzen mehr Kohlenstoffdioxid auf, als sie abgeben."
+            correct: true
+            info: "Am Tag überwiegt die Fotosynthese. Nachts steigt der Wert, weil nur die Zellatmung läuft."
+        explanation: Tagsüber überwiegt die Fotosynthese, nachts läuft nur die Zellatmung.
+      - type: matching
+        id: tag-nacht-zuordnen
+        text: "Jona sagt: Pflanzen machen am Tag Fotosynthese und atmen nachts. Das stimmt nicht ganz. Ordne jede Aussage der richtigen Bedingung zu."
+        pairs:
+          - { left: "Die Fotosynthese läuft", right: "nur bei Licht" }
+          - { left: "Die Zellatmung läuft", right: "auch im Dunkeln" }
+          - { left: "Die Pflanze gibt insgesamt Sauerstoff ab", right: "wenn viel Licht da ist" }
+          - { left: "Die Pflanze nimmt insgesamt Sauerstoff auf", right: "wenn es dunkel ist" }
+        distractors: ["nur wenn es kalt ist"]
+        explanation: Die Zellatmung läuft immer. Bei Licht kommt die Fotosynthese dazu und ist meist stärker.
+      - type: single-choice
+        id: drei-tage-dunkel
+        text: "Eine Zimmerpflanze steht drei Tage in einem dunklen Schrank. Was erwartest du?"
+        options:
+          - text: "Sie bildet im Dunkeln mehr Traubenzucker, denn dann ruht sie."
+            correct: false
+            info: "Ohne Licht läuft die Fotosynthese nicht. Es entsteht kein Zucker."
+          - text: "Sie hat dann Traubenzucker verbraucht und keinen neuen gebildet."
+            correct: true
+            info: "Die Zellatmung hat weiter Zucker abgebaut. Ohne Licht kam keiner dazu."
+          - text: "Sie lebt ohne Veränderung weiter, denn Pflanzen brauchen keine Energie."
+            correct: false
+            info: "Auch Pflanzen brauchen Energie, und sie gewinnen sie aus Zucker."
+        explanation: Ohne Licht nimmt der Zuckervorrat ab, weil die Zellatmung weiterläuft.
+      - type: single-choice
+        id: see-im-winter
+        text: "Ein See ist im Winter unter Eis und dichtem Schnee begraben. Nach Wochen fehlt den Fischen der Sauerstoff. Wie erklärst du das?"
+        options:
+          - text: "Das kalte Eis verbraucht den Sauerstoff aus dem Wasser und gibt ihn nicht zurück."
+            correct: false
+            info: "Eis verbraucht keinen Sauerstoff. Es hält nur Licht und Luft vom Wasser ab."
+          - text: "Fische können im Winter nicht mehr atmen, weil das Wasser dann viel zu kalt ist."
+            correct: false
+            info: "Fische atmen auch bei Kälte. Es fehlt der Sauerstoff im Wasser."
+          - text: "Ohne Licht bilden Wasserpflanzen keinen Sauerstoff, doch alle verbrauchen ihn weiter."
+            correct: true
+            info: "Die Fotosynthese braucht Licht. Die Zellatmung läuft ohne Licht weiter und verbraucht Sauerstoff."
+        explanation: Ohne Licht ruht die Fotosynthese, während die Zellatmung weiter Sauerstoff verbraucht.
+      - type: single-choice
+        id: meise-kette
+        text: "Eine Meise frisst Raupen. Die Raupen fressen Kohlblätter. Wenn du der Kette bis zum Anfang folgst: Wovon lebt die Meise am Ende?"
+        options:
+          - text: "Von den Mineralstoffen in der Erde, die der Kohl aufgenommen hat."
+            correct: false
+            info: "Mineralstoffe liefern keine Energie. Die Energie kommt vom Licht."
+          - text: "Vom Kohlenstoffdioxid, das die Meise einatmet und in Zucker umbaut."
+            correct: false
+            info: "Tiere können Kohlenstoffdioxid nicht in Zucker umbauen. Das können nur Erzeuger."
+          - text: "Von der Energie des Lichts, die der Kohl als Zucker gespeichert hat."
+            correct: true
+            info: "Der Kohl hat Licht in Zucker umgewandelt. Die Raupe frisst ihn, die Meise frisst die Raupe."
+        explanation: Die Kette beginnt bei einem Erzeuger. Der Kohl ist der Erzeuger, Raupe und Meise sind Verbraucher.
+  - type: section
+    id: ausblick
+    title: Das hast du geschafft
+    blocks:
+      - type: note
+        title: Rückblick auf das Kapitel
+        blocks:
+          - type: text
+            text: |
+              Zurück zur ersten Frage: Die Bläschen der Wasserpest sind Sauerstoff aus der Fotosynthese. Du erkennst die Wortgleichungen von Fotosynthese und Zellatmung. Der Kasten mit den Pfeilen zeigt, was
+              hineingeht und was herauskommt. Die beiden Vorgänge sind Gegenstücke. Du weißt, wie Blatt, Chloroplast und
+              Mitochondrium gebaut sind und wozu.

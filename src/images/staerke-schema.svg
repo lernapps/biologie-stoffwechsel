@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 260" role="img" aria-labelledby="t2">
+<title id="t2">Stärkenachweis in drei Schritten: Blatt in heißem Wasser, Blatt in Ethanol im Wasserbad, entfärbtes Blatt mit Iodlösung in der Petrischale – teils blauviolett, ein Randstreifen gelbbraun.</title>
+<defs><clipPath id="lc"><path d="M-45,0 C-25,-27 20,-22 45,0 C20,22 -25,27 -45,0Z"/></clipPath>
+<pattern id="dots" width="6" height="6" patternUnits="userSpaceOnUse"><circle cx="1.500" cy="1.500" r="1" fill="#2A1F5C"/><circle cx="4.500" cy="4.500" r="1" fill="#2A1F5C"/></pattern></defs>
+<rect width="640" height="260" fill="#fff"/>
+<path d="M10,223 H602" stroke="#333" stroke-width="2"/>
+<rect x="28" y="205" width="140" height="17" rx="3" fill="#8A929C" stroke="#333" stroke-width="1.5"/><rect x="38" y="198" width="120" height="7" fill="#D9552B" stroke="#333" stroke-width="1.5"/><circle cx="152" cy="213.500" r="4" fill="#fff" stroke="#333" stroke-width="1.2"/><path d="M42,213.500 h30" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+<path d="M45,120 H150 V192 q0,6 -6,6 H51 q-6,0 -6,-6z" fill="#CFE8F7"/>
+<g transform="translate(97,160) rotate(-35) scale(0.82)"><path d="M-45,0 C-25,-27 20,-22 45,0 C20,22 -25,27 -45,0Z" fill="#3FA54A" stroke="#333" stroke-width="1.8"/><path d="M-58,0 H45 M-28,0 l12,-13 M-8,0 l13,-13 M12,0 l11,-9 M-28,0 l12,13 M-8,0 l13,13 M12,0 l11,9" fill="none" stroke="#1E5E28" stroke-width="1.5" stroke-linecap="round"/></g>
+<path d="M40,95 h5 V192 q0,6 6,6 H144 q6,0 6,-6 V95 h5" fill="none" stroke="#333" stroke-width="1.7" stroke-linecap="round"/><path d="M45,120 H150" stroke="#3B7EA6" stroke-width="1.3"/>
+<g fill="#fff" stroke="#333" stroke-width="1"><circle cx="58" cy="186" r="3"/><circle cx="66" cy="168" r="2.2"/><circle cx="134" cy="184" r="2.6"/><circle cx="138" cy="160" r="2"/><circle cx="60" cy="140" r="2.4"/><circle cx="128" cy="135" r="2.8"/></g>
+<g fill="none" stroke="#6B7480" stroke-width="2.4" stroke-linecap="round"><path d="M75,86 q-7,-9 0,-18 t0,-18" /><path d="M97,78 q-7,-9 0,-18 t0,-18" /><path d="M120,86 q-7,-9 0,-18 t0,-18" /></g>
+<path d="M176,150 h20" stroke="#555B66" stroke-width="5" fill="none"/><path d="M194,139 l15,11 -15,11z" fill="#555B66"/>
+<rect x="228" y="205" width="160" height="17" rx="3" fill="#8A929C" stroke="#333" stroke-width="1.5"/><rect x="238" y="198" width="140" height="7" fill="#D9552B" stroke="#333" stroke-width="1.5"/><circle cx="372" cy="213.500" r="4" fill="#fff" stroke="#333" stroke-width="1.2"/><path d="M242,213.500 h30" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+<path d="M243,136 H373 V192 q0,6 -6,6 H249 q-6,0 -6,-6z" fill="#CFE8F7"/>
+<path d="M276,112 H340 V180 q0,6 -6,6 H282 q-6,0 -6,-6z" fill="#E3EFC4"/>
+<g transform="translate(308,150) rotate(-60) scale(0.6)"><path d="M-45,0 C-25,-27 20,-22 45,0 C20,22 -25,27 -45,0Z" fill="#F6F0C4" stroke="#333" stroke-width="2.5"/><path d="M-58,0 H45 M-28,0 l12,-13 M-8,0 l13,-13 M12,0 l11,-9 M-28,0 l12,13 M-8,0 l13,13 M12,0 l11,9" fill="none" stroke="#8A7B3A" stroke-width="2" stroke-linecap="round"/></g>
+<path d="M271,78 h5 V180 q0,6 6,6 H334 q6,0 6,-6 V78 h5" fill="none" stroke="#333" stroke-width="1.7" stroke-linecap="round"/>
+<path d="M276,112 H340" stroke="#5E7A2A" stroke-width="1.3"/>
+<path d="M280,120 l8,-8 M280,132 l20,-20 M316,112 l-10,10 M340,116 l-12,12 M340,172 l-12,12 M280,182 l10,-10" stroke="#5E7A2A" stroke-width="1" opacity=".8"/>
+<path d="M238,112 h5 V192 q0,6 6,6 H367 q6,0 6,-6 V112 h5" fill="none" stroke="#333" stroke-width="1.7" stroke-linecap="round"/><path d="M243,136 H373" stroke="#3B7EA6" stroke-width="1.3"/>
+<g fill="#fff" stroke="#333" stroke-width="1"><circle cx="256" cy="186" r="3"/><circle cx="262" cy="162" r="2.2"/><circle cx="358" cy="184" r="2.6"/><circle cx="362" cy="158" r="2"/><circle cx="352" cy="146" r="2.4"/></g>
+<g fill="none" stroke="#6B7480" stroke-width="2.4" stroke-linecap="round"><path d="M258,104 q-7,-9 0,-18 t0,-18" /><path d="M358,104 q-7,-9 0,-18 t0,-18" /></g>
+<path d="M398,150 h20" stroke="#555B66" stroke-width="5" fill="none"/><path d="M416,139 l15,11 -15,11z" fill="#555B66"/>
+<g stroke="#333" stroke-width="1.6"><path d="M437,172 v9 a60,36 0 0 0 120,0 v-9" fill="#EEF4F8"/><ellipse cx="497" cy="172" rx="60" ry="36" fill="#fff"/><ellipse cx="497" cy="174" rx="53" ry="30" fill="#F7FAFC" stroke-width="1"/></g>
+<g transform="translate(499,173) rotate(-12)"><g clip-path="url(#lc)"><path d="M-45,0 C-25,-27 20,-22 45,0 C20,22 -25,27 -45,0Z" fill="#4B3A8F"/><path d="M-45,0 C-25,-27 20,-22 45,0 C20,22 -25,27 -45,0Z" fill="url(#dots)"/><path d="M-50,6 C-20,9 20,8 50,-2 V30 H-50z" fill="#C9A25E"/><path d="M-50,6 C-20,9 20,8 50,-2" fill="none" stroke="#333" stroke-width="1" stroke-dasharray="4 3"/></g><path d="M-45,0 C-25,-27 20,-22 45,0 C20,22 -25,27 -45,0Z" fill="none" stroke="#333" stroke-width="1.5"/><path d="M-58,0 H-45" stroke="#333" stroke-width="1.6" stroke-linecap="round"/><path d="M-45,0 H45" stroke="#fff" stroke-width="1.2" opacity=".8"/></g>
+<g stroke="#333" stroke-width="1.5" stroke-linejoin="round"><g transform="translate(520,98) rotate(28)"><path d="M-5,-34 h10 v10 h-10z" fill="#333"/><path d="M-3.500,-24 h7 V6 l-2,10 h-3 l-2,-10z" fill="#E9D3A8"/></g><path d="M509,124 q5,8 0,11 q-5,-3 0,-11z" fill="#B0762A"/></g>
+<g stroke="#333" stroke-width="1.5" stroke-linejoin="round"><path d="M568,222 V172 q0,-10 9,-13 V150 h16 v9 q9,3 9,13 V222z" fill="#8A4F1D"/><rect x="573" y="184" width="24" height="22" fill="#fff" stroke-width="1.2"/><path d="M576,150 v-8 h18 v8z" fill="#333"/><path d="M579,142 q-3,-16 6,-20 q9,4 6,20z" fill="#333"/><path d="M579,191 h12 M579,197 h8" stroke-width="1.2"/></g>
+</svg>
